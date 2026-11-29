@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-11-28T13:14:13+00:00",
+ "generated_at": "2026-11-29T13:13:46+00:00",
  "publish_mode": "auto",
  "media_hosting": false,
  "overview": {
-  "total_views": 9832.0,
-  "published": 156,
+  "total_views": 10297.0,
+  "published": 162,
   "followers_gained": 0
  },
  "channels": [
@@ -39,6 +39,69 @@
  ],
  "factory": {
   "sources": [
+   {
+    "id": 221,
+    "title": "WE DID IT WEE D....",
+    "creator": "TheBurntPeanut",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 30.0,
+    "created_at": "2026-11-28T13:14:37+00:00"
+   },
+   {
+    "id": 220,
+    "title": "lol",
+    "creator": "Jynxzi",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 30.0,
+    "created_at": "2026-11-28T13:14:35+00:00"
+   },
+   {
+    "id": 219,
+    "title": "Hutch Try this",
+    "creator": "TheBurntPeanut",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 30.0,
+    "created_at": "2026-11-28T13:14:32+00:00"
+   },
+   {
+    "id": 218,
+    "title": "boobies",
+    "creator": "Jynxzi",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 30.0,
+    "created_at": "2026-11-28T13:14:31+00:00"
+   },
+   {
+    "id": 217,
+    "title": "shut up \ud83d\ude2d",
+    "creator": "KaiCenat",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 60.0,
+    "created_at": "2026-11-28T13:14:29+00:00"
+   },
+   {
+    "id": 216,
+    "title": "Speed steals a car in GTA VI",
+    "creator": "IShowSpeed",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 29.0,
+    "created_at": "2026-11-28T13:14:26+00:00"
+   },
+   {
+    "id": 215,
+    "title": "Take yo ass on",
+    "creator": "IShowSpeed",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 30.0,
+    "created_at": "2026-11-28T13:14:24+00:00"
+   },
    {
     "id": 214,
     "title": "just get job",
@@ -155,72 +218,93 @@
     "status": "processed",
     "duration": 26.0,
     "created_at": "2026-11-26T13:16:34+00:00"
-   },
-   {
-    "id": 201,
-    "title": "a",
-    "creator": "Lacy",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 28.0,
-    "created_at": "2026-11-26T13:16:32+00:00"
-   },
-   {
-    "id": 200,
-    "title": "Goon theft auto",
-    "creator": "xQc",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 23.0,
-    "created_at": "2026-11-26T13:16:30+00:00"
-   },
-   {
-    "id": 199,
-    "title": "Jason what are you even doing",
-    "creator": "jasontheween",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 30.0,
-    "created_at": "2026-11-26T13:16:27+00:00"
-   },
-   {
-    "id": 198,
-    "title": "kyle 4",
-    "creator": "caseoh_",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 59.0,
-    "created_at": "2026-11-26T13:16:25+00:00"
-   },
-   {
-    "id": 197,
-    "title": "oh lord",
-    "creator": "caseoh_",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 26.0,
-    "created_at": "2026-11-26T13:16:22+00:00"
-   },
-   {
-    "id": 196,
-    "title": "Speed catching them in 4k",
-    "creator": "IShowSpeed",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 40.0,
-    "created_at": "2026-11-26T13:16:20+00:00"
-   },
-   {
-    "id": 195,
-    "title": "jj",
-    "creator": "IShowSpeed",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 30.0,
-    "created_at": "2026-11-26T13:16:18+00:00"
    }
   ],
   "clips": [
+   {
+    "id": 362,
+    "source_id": 221,
+    "start": 0.0,
+    "end": 30.0,
+    "score": 840.0,
+    "reasons": "[\"twitch top clip\", \"views:840\"]",
+    "category": "streamer",
+    "hook": "WE DID IT WEE D....",
+    "status": "rejected",
+    "created_at": "2026-11-28T13:14:37+00:00"
+   },
+   {
+    "id": 361,
+    "source_id": 220,
+    "start": 0.0,
+    "end": 30.0,
+    "score": 867.0,
+    "reasons": "[\"twitch top clip\", \"views:867\"]",
+    "category": "streamer",
+    "hook": "lol",
+    "status": "rejected",
+    "created_at": "2026-11-28T13:14:35+00:00"
+   },
+   {
+    "id": 360,
+    "source_id": 219,
+    "start": 0.0,
+    "end": 30.0,
+    "score": 869.0,
+    "reasons": "[\"twitch top clip\", \"views:869\"]",
+    "category": "streamer",
+    "hook": "Hutch Try this",
+    "status": "rejected",
+    "created_at": "2026-11-28T13:14:32+00:00"
+   },
+   {
+    "id": 359,
+    "source_id": 218,
+    "start": 0.0,
+    "end": 30.0,
+    "score": 1800.0,
+    "reasons": "[\"twitch top clip\", \"views:1800\"]",
+    "category": "streamer",
+    "hook": "boobies",
+    "status": "rejected",
+    "created_at": "2026-11-28T13:14:31+00:00"
+   },
+   {
+    "id": 358,
+    "source_id": 217,
+    "start": 0.0,
+    "end": 60.0,
+    "score": 877.0,
+    "reasons": "[\"twitch top clip\", \"views:877\"]",
+    "category": "streamer",
+    "hook": "Kai Cenat took the anime car for a spin \ud83d\ude2d",
+    "status": "scheduled",
+    "created_at": "2026-11-28T13:14:29+00:00"
+   },
+   {
+    "id": 357,
+    "source_id": 216,
+    "start": 0.0,
+    "end": 29.0,
+    "score": 1047.0,
+    "reasons": "[\"twitch top clip\", \"views:1047\"]",
+    "category": "streamer",
+    "hook": "Speed stole a truck in GTA 6\u2026 it got out of hand \ud83d\ude2d",
+    "status": "scheduled",
+    "created_at": "2026-11-28T13:14:26+00:00"
+   },
+   {
+    "id": 356,
+    "source_id": 215,
+    "start": 0.0,
+    "end": 30.0,
+    "score": 1056.0,
+    "reasons": "[\"twitch top clip\", \"views:1056\"]",
+    "category": "streamer",
+    "hook": "Take yo ass on",
+    "status": "rejected",
+    "created_at": "2026-11-28T13:14:24+00:00"
+   },
    {
     "id": 355,
     "source_id": 214,
@@ -736,96 +820,12 @@
     "hook": "CaseOh's chat soft-locked his GTA 6 game\u2026 now he's broke \ud83d\ude2d",
     "status": "rejected",
     "created_at": "2026-11-25T13:18:11+00:00"
-   },
-   {
-    "id": 312,
-    "source_id": 171,
-    "start": 0.0,
-    "end": 60.0,
-    "score": 9511.0,
-    "reasons": "[\"twitch top clip\", \"views:9511\"]",
-    "category": "streamer",
-    "hook": "CaseOh called this 'a slight scratch' \ud83d\ude2d",
-    "status": "rejected",
-    "created_at": "2026-11-25T13:18:08+00:00"
-   },
-   {
-    "id": 311,
-    "source_id": 170,
-    "start": 0.0,
-    "end": 30.0,
-    "score": 10786.0,
-    "reasons": "[\"twitch top clip\", \"views:10786\"]",
-    "category": "streamer",
-    "hook": "CaseOh took the luxury car for a 'careful' drive \ud83d\ude2d",
-    "status": "scheduled",
-    "created_at": "2026-11-25T13:18:06+00:00"
-   },
-   {
-    "id": 310,
-    "source_id": 169,
-    "start": 0.0,
-    "end": 40.0,
-    "score": 2288.0,
-    "reasons": "[\"twitch top clip\", \"views:2288\"]",
-    "category": "streamer",
-    "hook": "ron and marlon?",
-    "status": "rejected",
-    "created_at": "2026-11-25T13:18:03+00:00"
-   },
-   {
-    "id": 309,
-    "source_id": 168,
-    "start": 0.0,
-    "end": 19.0,
-    "score": 10917.0,
-    "reasons": "[\"twitch top clip\", \"views:10917\"]",
-    "category": "streamer",
-    "hook": "Kai Cenat crashed into the cops within seconds \ud83d\ude2d",
-    "status": "scheduled",
-    "created_at": "2026-11-25T13:18:01+00:00"
-   },
-   {
-    "id": 308,
-    "source_id": 167,
-    "start": 0.0,
-    "end": 29.0,
-    "score": 12649.0,
-    "reasons": "[\"twitch top clip\", \"views:12649\"]",
-    "category": "streamer",
-    "hook": "oh well",
-    "status": "rejected",
-    "created_at": "2026-11-24T13:25:50+00:00"
-   },
-   {
-    "id": 307,
-    "source_id": 166,
-    "start": 0.0,
-    "end": 29.0,
-    "score": 15209.0,
-    "reasons": "[\"twitch top clip\", \"views:15209\"]",
-    "category": "streamer",
-    "hook": "whats he doing",
-    "status": "rejected",
-    "created_at": "2026-11-24T13:25:48+00:00"
-   },
-   {
-    "id": 306,
-    "source_id": 165,
-    "start": 0.0,
-    "end": 30.0,
-    "score": 15851.0,
-    "reasons": "[\"twitch top clip\", \"views:15851\"]",
-    "category": "streamer",
-    "hook": "OOOO",
-    "status": "rejected",
-    "created_at": "2026-11-24T13:25:45+00:00"
    }
   ],
   "counts": {
    "held": 56,
-   "rejected": 247,
-   "scheduled": 52
+   "rejected": 252,
+   "scheduled": 54
   }
  },
  "growth": {
@@ -840,15 +840,15 @@
     "category": "streamer",
     "hook": "PlaqueBoyMax found out what 'Y to boost' does \ud83d\ude2d",
     "length": 24.0,
-    "views": 1026.0,
-    "reach": 998.0,
+    "views": 1027.0,
+    "reach": 1002.0,
     "likes": null,
     "comments": 0.0,
     "shares": 1.0,
     "saves": null,
     "follows": null,
-    "avg_watch_sec": 9.3,
-    "hours_after": 92.6989092938889
+    "avg_watch_sec": 9.29,
+    "hours_after": 116.69143737472221
    },
    {
     "post_id": 20,
@@ -895,20 +895,20 @@
     "platform": "tiktok",
     "due_at": "2026-11-27T19:00:00Z",
     "sent_at": "2026-11-27T19:02:42.536Z",
-    "external_link": "https://tiktok.com/@wasteddailyclips8/video/7712928432585297165",
+    "external_link": "https://www.tiktok.com/@wasteddailyclips8/video/7712928432585297165?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
     "clip_id": 348,
     "category": "streamer",
     "hook": "CaseOh tried a wheelie\u2026 it ended exactly how you think \ud83d\ude2d",
     "length": 60.0,
-    "views": 452.0,
-    "reach": 0.0,
+    "views": 454.0,
+    "reach": 392.0,
     "likes": null,
     "comments": 0.0,
     "shares": 0.0,
     "saves": null,
     "follows": null,
-    "avg_watch_sec": 20.76,
-    "hours_after": 18.191828068611112
+    "avg_watch_sec": 20.81,
+    "hours_after": 42.18435637138889
    },
    {
     "post_id": 135,
@@ -935,27 +935,27 @@
     "platform": "tiktok",
     "due_at": "2026-11-27T16:30:00Z",
     "sent_at": "2026-11-27T16:31:20.531Z",
-    "external_link": "https://tiktok.com/@wasteddailyclips8/video/7712889431270706445",
+    "external_link": "https://www.tiktok.com/@wasteddailyclips8/video/7712889431270706445?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
     "clip_id": 347,
     "category": "streamer",
     "hook": "CaseOh's ride got heated real quick \ud83d\ude2d",
     "length": 60.0,
-    "views": 355.0,
-    "reach": 0.0,
+    "views": 356.0,
+    "reach": 337.0,
     "likes": null,
     "comments": 0.0,
     "shares": 0.0,
     "saves": null,
     "follows": null,
-    "avg_watch_sec": 10.34,
-    "hours_after": 20.714607308611114
+    "avg_watch_sec": 10.31,
+    "hours_after": 44.707135558055555
    },
    {
     "post_id": 186,
     "platform": "tiktok",
     "due_at": "2026-11-26T14:00:00Z",
     "sent_at": "2026-11-26T14:01:35.343Z",
-    "external_link": "https://tiktok.com/@wasteddailyclips8/video/7712479560444562701",
+    "external_link": "https://www.tiktok.com/@wasteddailyclips8/video/7712479560444562701?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
     "clip_id": 326,
     "category": "streamer",
     "hook": "Speed spotted a UFO in GTA 6 \ud83d\ude2d",
@@ -968,34 +968,34 @@
     "saves": null,
     "follows": null,
     "avg_watch_sec": 6.11,
-    "hours_after": 47.21049308
+    "hours_after": 71.20302118555556
    },
    {
     "post_id": 192,
     "platform": "tiktok",
     "due_at": "2026-11-26T19:00:00Z",
     "sent_at": "2026-11-26T19:03:05.695Z",
-    "external_link": "https://tiktok.com/@wasteddailyclips8/video/7712557314133314829",
+    "external_link": "https://www.tiktok.com/@wasteddailyclips8/video/7712557314133314829?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
     "clip_id": 322,
     "category": "streamer",
     "hook": "CaseOh's ranch shootout went beyond belief \ud83d\ude2d",
     "length": 60.0,
     "views": 283.0,
-    "reach": 271.0,
+    "reach": 273.0,
     "likes": null,
     "comments": 0.0,
     "shares": 0.0,
     "saves": null,
     "follows": null,
     "avg_watch_sec": 7.26,
-    "hours_after": 42.18539526166667
+    "hours_after": 66.17792336972222
    },
    {
     "post_id": 180,
     "platform": "tiktok",
     "due_at": "2026-11-25T16:30:00Z",
     "sent_at": "2026-11-25T16:31:17.436Z",
-    "external_link": "https://tiktok.com/@wasteddailyclips8/video/7712147317809335566",
+    "external_link": "https://www.tiktok.com/@wasteddailyclips8/video/7712147317809335566?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
     "clip_id": 311,
     "category": "streamer",
     "hook": "CaseOh took the luxury car for a 'careful' drive \ud83d\ude2d",
@@ -1008,7 +1008,7 @@
     "saves": null,
     "follows": null,
     "avg_watch_sec": 11.62,
-    "hours_after": 68.71546727861111
+    "hours_after": 92.70799537611111
    },
    {
     "post_id": 51,
@@ -1032,10 +1032,10 @@
    }
   ],
   "recommendations": [
-   "Double down on 'rp' (median 409 views vs overall 27).",
+   "Double down on 'rp' (median 409 views vs overall 34).",
    "Cut or rework 'gta6' (median 8 views).",
-   "Retention: \u226415s clips keep 59% watched vs 25% for longer clips. Trim harder.",
-   "Best posting hour so far: 22:00 ET. Test moving a weak slot there."
+   "Retention: \u226415s clips keep 59% watched vs 26% for longer clips. Trim harder.",
+   "Best posting hour so far: 9:00 ET. Test moving a weak slot there."
   ]
  },
  "money": {
@@ -1055,6 +1055,66 @@
  },
  "automation": {
   "events": [
+   {
+    "at": "2026-11-29T13:13:46+00:00",
+    "level": "info",
+    "agent": "metrics",
+    "message": "Pulled metrics for 50 post(s)"
+   },
+   {
+    "at": "2026-11-29T13:13:45+00:00",
+    "level": "warn",
+    "agent": "publish",
+    "message": "Nothing to queue (no approved clips with a public video URL)"
+   },
+   {
+    "at": "2026-11-28T13:18:20+00:00",
+    "level": "info",
+    "agent": "publish",
+    "message": "Queued 6 post(s) in mode=auto"
+   },
+   {
+    "at": "2026-11-28T13:18:16+00:00",
+    "level": "info",
+    "agent": "publish",
+    "message": "GTA 6 first: released slots from clips [] for 2 waiting GTA 6 clip(s)"
+   },
+   {
+    "at": "2026-11-28T13:18:08+00:00",
+    "level": "info",
+    "agent": "house",
+    "message": "House-format renders: [357, 358]"
+   },
+   {
+    "at": "2026-11-28T13:14:59+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Rejected clips [356, 359, 360, 361, 362]"
+   },
+   {
+    "at": "2026-11-28T13:14:59+00:00",
+    "level": "info",
+    "agent": "approval",
+    "message": "Approved clips [357, 358]"
+   },
+   {
+    "at": "2026-11-28T13:14:58+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Clip 358 hook -> Kai Cenat took the anime car for a spin \ud83d\ude2d"
+   },
+   {
+    "at": "2026-11-28T13:14:58+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Clip 357 hook -> Speed stole a truck in GTA 6\u2026 it got out of hand \ud83d\ude2d"
+   },
+   {
+    "at": "2026-11-28T13:14:37+00:00",
+    "level": "info",
+    "agent": "twitch",
+    "message": "Downloaded 7 Twitch clip(s) for review (no OpusClip credits)"
+   },
    {
     "at": "2026-11-28T13:14:13+00:00",
     "level": "info",
@@ -1234,66 +1294,6 @@
     "level": "info",
     "agent": "house",
     "message": "House-format renders: [311, 312, 313, 315]"
-   },
-   {
-    "at": "2026-11-25T13:21:28+00:00",
-    "level": "info",
-    "agent": "house",
-    "message": "House-format renders: [309]"
-   },
-   {
-    "at": "2026-11-25T13:21:28+00:00",
-    "level": "info",
-    "agent": "house",
-    "message": "Clip 315 rejected: no stable facecam for the split layout"
-   },
-   {
-    "at": "2026-11-25T13:21:14+00:00",
-    "level": "info",
-    "agent": "house",
-    "message": "Clip 313 rejected: no stable facecam for the split layout"
-   },
-   {
-    "at": "2026-11-25T13:21:03+00:00",
-    "level": "info",
-    "agent": "house",
-    "message": "Clip 312 rejected: no stable facecam for the split layout"
-   },
-   {
-    "at": "2026-11-25T13:20:48+00:00",
-    "level": "info",
-    "agent": "house",
-    "message": "Clip 311 rejected: no stable facecam for the split layout"
-   },
-   {
-    "at": "2026-11-25T13:19:14+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Rejected clips [310, 314, 316, 317, 318, 319, 320, 321]"
-   },
-   {
-    "at": "2026-11-25T13:19:14+00:00",
-    "level": "info",
-    "agent": "approval",
-    "message": "Approved clips [309, 311, 312, 313, 315]"
-   },
-   {
-    "at": "2026-11-25T13:19:13+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Clip 315 hook -> CaseOh's 'slow drive' in a cement truck \ud83d\ude2d"
-   },
-   {
-    "at": "2026-11-25T13:19:13+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Clip 313 hook -> CaseOh's chat soft-locked his GTA 6 game\u2026 now he's broke \ud83d\ude2d"
-   },
-   {
-    "at": "2026-11-25T13:19:13+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Clip 312 hook -> CaseOh called this 'a slight scratch' \ud83d\ude2d"
    }
   ],
   "errors": []

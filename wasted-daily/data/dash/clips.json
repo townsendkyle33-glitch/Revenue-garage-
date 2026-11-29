@@ -1,5 +1,68 @@
 [
  {
+  "clip": 362,
+  "hook": "WE DID IT WEE D....",
+  "category": "streamer",
+  "score": 840.0,
+  "length_sec": 30.0,
+  "why": "twitch top clip, views:840",
+  "status": "rejected"
+ },
+ {
+  "clip": 361,
+  "hook": "lol",
+  "category": "streamer",
+  "score": 867.0,
+  "length_sec": 30.0,
+  "why": "twitch top clip, views:867",
+  "status": "rejected"
+ },
+ {
+  "clip": 360,
+  "hook": "Hutch Try this",
+  "category": "streamer",
+  "score": 869.0,
+  "length_sec": 30.0,
+  "why": "twitch top clip, views:869",
+  "status": "rejected"
+ },
+ {
+  "clip": 359,
+  "hook": "boobies",
+  "category": "streamer",
+  "score": 1800.0,
+  "length_sec": 30.0,
+  "why": "twitch top clip, views:1800",
+  "status": "rejected"
+ },
+ {
+  "clip": 358,
+  "hook": "Kai Cenat took the anime car for a spin \ud83d\ude2d",
+  "category": "streamer",
+  "score": 877.0,
+  "length_sec": 60.0,
+  "why": "twitch top clip, views:877",
+  "status": "scheduled"
+ },
+ {
+  "clip": 357,
+  "hook": "Speed stole a truck in GTA 6\u2026 it got out of hand \ud83d\ude2d",
+  "category": "streamer",
+  "score": 1047.0,
+  "length_sec": 29.0,
+  "why": "twitch top clip, views:1047",
+  "status": "scheduled"
+ },
+ {
+  "clip": 356,
+  "hook": "Take yo ass on",
+  "category": "streamer",
+  "score": 1056.0,
+  "length_sec": 30.0,
+  "why": "twitch top clip, views:1056",
+  "status": "rejected"
+ },
+ {
   "clip": 355,
   "hook": "just get job",
   "category": "streamer",
@@ -384,69 +447,6 @@
   "score": 7400.0,
   "length_sec": 60.0,
   "why": "twitch top clip, views:7400",
-  "status": "rejected"
- },
- {
-  "clip": 312,
-  "hook": "CaseOh called this 'a slight scratch' \ud83d\ude2d",
-  "category": "streamer",
-  "score": 9511.0,
-  "length_sec": 60.0,
-  "why": "twitch top clip, views:9511",
-  "status": "rejected"
- },
- {
-  "clip": 311,
-  "hook": "CaseOh took the luxury car for a 'careful' drive \ud83d\ude2d",
-  "category": "streamer",
-  "score": 10786.0,
-  "length_sec": 30.0,
-  "why": "twitch top clip, views:10786",
-  "status": "scheduled"
- },
- {
-  "clip": 310,
-  "hook": "ron and marlon?",
-  "category": "streamer",
-  "score": 2288.0,
-  "length_sec": 40.0,
-  "why": "twitch top clip, views:2288",
-  "status": "rejected"
- },
- {
-  "clip": 309,
-  "hook": "Kai Cenat crashed into the cops within seconds \ud83d\ude2d",
-  "category": "streamer",
-  "score": 10917.0,
-  "length_sec": 19.0,
-  "why": "twitch top clip, views:10917",
-  "status": "scheduled"
- },
- {
-  "clip": 308,
-  "hook": "oh well",
-  "category": "streamer",
-  "score": 12649.0,
-  "length_sec": 29.0,
-  "why": "twitch top clip, views:12649",
-  "status": "rejected"
- },
- {
-  "clip": 307,
-  "hook": "whats he doing",
-  "category": "streamer",
-  "score": 15209.0,
-  "length_sec": 29.0,
-  "why": "twitch top clip, views:15209",
-  "status": "rejected"
- },
- {
-  "clip": 306,
-  "hook": "OOOO",
-  "category": "streamer",
-  "score": 15851.0,
-  "length_sec": 30.0,
-  "why": "twitch top clip, views:15851",
   "status": "rejected"
  }
 ]

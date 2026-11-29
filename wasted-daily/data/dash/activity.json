@@ -1,5 +1,65 @@
 [
  {
+  "at": "2026-11-29T13:13:46+00:00",
+  "kind": "info",
+  "agent": "metrics",
+  "message": "Pulled metrics for 50 post(s)"
+ },
+ {
+  "at": "2026-11-29T13:13:45+00:00",
+  "kind": "warn",
+  "agent": "publish",
+  "message": "Nothing to queue (no approved clips with a public video URL)"
+ },
+ {
+  "at": "2026-11-28T13:18:20+00:00",
+  "kind": "info",
+  "agent": "publish",
+  "message": "Queued 6 post(s) in mode=auto"
+ },
+ {
+  "at": "2026-11-28T13:18:16+00:00",
+  "kind": "info",
+  "agent": "publish",
+  "message": "GTA 6 first: released slots from clips [] for 2 waiting GTA 6 clip(s)"
+ },
+ {
+  "at": "2026-11-28T13:18:08+00:00",
+  "kind": "info",
+  "agent": "house",
+  "message": "House-format renders: [357, 358]"
+ },
+ {
+  "at": "2026-11-28T13:14:59+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Rejected clips [356, 359, 360, 361, 362]"
+ },
+ {
+  "at": "2026-11-28T13:14:59+00:00",
+  "kind": "info",
+  "agent": "approval",
+  "message": "Approved clips [357, 358]"
+ },
+ {
+  "at": "2026-11-28T13:14:58+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 358 hook -> Kai Cenat took the anime car for a spin \ud83d\ude2d"
+ },
+ {
+  "at": "2026-11-28T13:14:58+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 357 hook -> Speed stole a truck in GTA 6\u2026 it got out of hand \ud83d\ude2d"
+ },
+ {
+  "at": "2026-11-28T13:14:37+00:00",
+  "kind": "info",
+  "agent": "twitch",
+  "message": "Downloaded 7 Twitch clip(s) for review (no OpusClip credits)"
+ },
+ {
   "at": "2026-11-28T13:14:13+00:00",
   "kind": "info",
   "agent": "metrics",
@@ -180,103 +240,43 @@
   "message": "House-format renders: [311, 312, 313, 315]"
  },
  {
-  "at": "2026-11-25T13:21:28+00:00",
-  "kind": "info",
-  "agent": "house",
-  "message": "House-format renders: [309]"
- },
- {
-  "at": "2026-11-25T13:21:28+00:00",
-  "kind": "info",
-  "agent": "house",
-  "message": "Clip 315 rejected: no stable facecam for the split layout"
- },
- {
-  "at": "2026-11-25T13:21:14+00:00",
-  "kind": "info",
-  "agent": "house",
-  "message": "Clip 313 rejected: no stable facecam for the split layout"
- },
- {
-  "at": "2026-11-25T13:21:03+00:00",
-  "kind": "info",
-  "agent": "house",
-  "message": "Clip 312 rejected: no stable facecam for the split layout"
- },
- {
-  "at": "2026-11-25T13:20:48+00:00",
-  "kind": "info",
-  "agent": "house",
-  "message": "Clip 311 rejected: no stable facecam for the split layout"
- },
- {
-  "at": "2026-11-25T13:19:14+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Rejected clips [310, 314, 316, 317, 318, 319, 320, 321]"
- },
- {
-  "at": "2026-11-25T13:19:14+00:00",
-  "kind": "info",
-  "agent": "approval",
-  "message": "Approved clips [309, 311, 312, 313, 315]"
- },
- {
-  "at": "2026-11-25T13:19:13+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 315 hook -> CaseOh's 'slow drive' in a cement truck \ud83d\ude2d"
- },
- {
-  "at": "2026-11-25T13:19:13+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 313 hook -> CaseOh's chat soft-locked his GTA 6 game\u2026 now he's broke \ud83d\ude2d"
- },
- {
-  "at": "2026-11-25T13:19:13+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 312 hook -> CaseOh called this 'a slight scratch' \ud83d\ude2d"
- },
- {
-  "at": "2026-11-28T13:14:13+00:00",
+  "at": "2026-11-29T13:13:46+00:00",
   "kind": "recommendation",
   "agent": "growth",
-  "message": "Double down on 'rp' (median 409 views vs overall 27)."
+  "message": "Double down on 'rp' (median 409 views vs overall 34)."
  },
  {
-  "at": "2026-11-28T13:14:13+00:00",
+  "at": "2026-11-29T13:13:46+00:00",
   "kind": "recommendation",
   "agent": "growth",
   "message": "Cut or rework 'gta6' (median 8 views)."
  },
  {
-  "at": "2026-11-28T13:14:13+00:00",
+  "at": "2026-11-29T13:13:46+00:00",
   "kind": "recommendation",
   "agent": "growth",
-  "message": "Retention: \u226415s clips keep 59% watched vs 25% for longer clips. Trim harder."
+  "message": "Retention: \u226415s clips keep 59% watched vs 26% for longer clips. Trim harder."
  },
  {
-  "at": "2026-11-28T13:14:13+00:00",
+  "at": "2026-11-29T13:13:46+00:00",
   "kind": "recommendation",
   "agent": "growth",
-  "message": "Best posting hour so far: 22:00 ET. Test moving a weak slot there."
+  "message": "Best posting hour so far: 9:00 ET. Test moving a weak slot there."
  },
  {
-  "at": "2026-11-28T13:14:13+00:00",
+  "at": "2026-11-29T13:13:46+00:00",
   "kind": "blocker",
   "agent": "setup",
   "message": "No public video hosting yet, so Buffer can't fetch clips. Needs a storage choice (see ARCHITECTURE.md)."
  },
  {
-  "at": "2026-11-28T13:14:13+00:00",
+  "at": "2026-11-29T13:13:46+00:00",
   "kind": "blocker",
   "agent": "setup",
   "message": "No owned or licensed GTA footage yet. Record gameplay or sign up creators before real clips can be made."
  },
  {
-  "at": "2026-11-28T13:14:13+00:00",
+  "at": "2026-11-29T13:13:46+00:00",
   "kind": "blocker",
   "agent": "setup",
   "message": "YouTube, Facebook and Threads not connected (Buffer free plan allows 3 channels)."
