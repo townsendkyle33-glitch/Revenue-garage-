@@ -46,3 +46,17 @@ Submit with:
    (python3 -m engine twitch lists URLs; skip gyatt/shower/club/seggs/sus titles)
 3. Kai Twitch clips: Gta 6 gone wild, finding skunk ape, wtf is gta bro, kai plays gta 6 first, winner, kai wildn,
    HEY WTF YOOO!, kai bank, Cracked, first baby in gta, his reaction, kai is shocked, kai gets emotional, argues with his new girlfriend
+
+## PRIORITY (owner, Nov 30): GTA 6 ROBBERY / BANK HEIST HOW-TO clips first; after that, off-the-beaten-path activities.
+Blocked: these live on YouTube -> need OpusClip credits (balance 0). Most guides have no facecam (split layout drops them).
+Candidates (YouTube):
+- 5IAL9lWCN-A  GTA 6 Bank Robbery Guide
+- MqFGfn22BmY  Robbing EVERY BANK in GTA 6 Without Stopping
+- IXu4Mxz6hc8  How to Rob a Bank and Vault for Insane Money
+- 8tK2lGWBdGc  Heist Guide: Safe Code Trick + Rob Any Bank Without Getting Caught
+- jKGiBux2Xxs  The EASIEST Banks To Rob In GTA 6
+- ueadsSMxRkE  How to Steal EVERYTHING From a Bank (Vault, Safe, Drawers & Armored Truck)
+- 9O6Zf50_sco  How To ROB A BANK (Full Guide)
+- BU9A751qzEs  You've Been Robbing Banks WRONG in GTA 6
+- (story spoilers, skip: L7clxLcTcRI, XgyE-nKcYac Cartel Bank Heist walkthroughs)
+Viral: Sway's 60-second $160K Lombank robbery (find his upload/clip).
