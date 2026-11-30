@@ -75,3 +75,28 @@ def gta_clips(logins=STREAMERS, days=3, per_user=4, min_views=2000):
             out.append({"login": u["login"], "name": u["display_name"], "url": c["url"], "title": c["title"],
                         "duration": f"{int(c['duration'])}s", "views": c["view_count"], "created": c["created_at"]})
     return out
+
+
+ROBBERY = ("rob", "heist", "bank", "vault", "stick up", "stickup", "safe", "how to", "guide", "tutorial", "jewel",
+           "armored", "atm", "lombank", "fleeca", "score", "money glitch", "cash")
+
+
+def topic_clips(words=ROBBERY, days=7, pages=10, min_views=150):
+    """English GTA VI clips from ANY broadcaster whose title matches a topic (owner, Nov 30: robbery how-tos first)."""
+    import requests
+    g = _get("games", name="Grand Theft Auto VI")[0]["id"]
+    start = (datetime.now(timezone.utc) - timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    params, out = {"game_id": g, "started_at": start, "first": 100}, []
+    for _ in range(pages):
+        r = requests.get("https://api.twitch.tv/helix/clips", headers=_headers(), params=params, timeout=30).json()
+        for c in r.get("data", []):
+            if c.get("language", "en").startswith("en") and c["view_count"] >= min_views \
+                    and any(w in c["title"].lower() for w in words):
+                out.append({"login": c["broadcaster_name"].lower(), "name": c["broadcaster_name"], "url": c["url"],
+                            "title": c["title"], "duration": f"{int(c['duration'])}s", "views": c["view_count"],
+                            "created": c["created_at"]})
+        cur = (r.get("pagination") or {}).get("cursor")
+        if not cur:
+            break
+        params["after"] = cur
+    return sorted(out, key=lambda v: -v["views"])
