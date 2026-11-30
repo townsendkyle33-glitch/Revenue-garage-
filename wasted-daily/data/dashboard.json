@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-11-29T13:13:46+00:00",
+ "generated_at": "2026-11-30T13:18:18+00:00",
  "publish_mode": "auto",
  "media_hosting": false,
  "overview": {
-  "total_views": 10297.0,
-  "published": 162,
+  "total_views": 11695.0,
+  "published": 165,
   "followers_gained": 0
  },
  "channels": [
@@ -39,6 +39,78 @@
  ],
  "factory": {
   "sources": [
+   {
+    "id": 229,
+    "title": "gta 6 rapper robbery",
+    "creator": "ohnePixel",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 60.0,
+    "created_at": "2026-11-30T06:03:57+00:00"
+   },
+   {
+    "id": 228,
+    "title": "our first robbery",
+    "creator": "Loserfruit",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 60.0,
+    "created_at": "2026-11-30T06:03:54+00:00"
+   },
+   {
+    "id": 227,
+    "title": "Clara's The Safest Driver",
+    "creator": "ClaRawrrXD",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 31.0,
+    "created_at": "2026-11-30T06:03:51+00:00"
+   },
+   {
+    "id": 226,
+    "title": "Aleks tried asking his chat how to control the fins of the plane while flying",
+    "creator": "AleksLeVO",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 49.0,
+    "created_at": "2026-11-30T06:03:49+00:00"
+   },
+   {
+    "id": 225,
+    "title": "lmfao",
+    "creator": "TheBurntPeanut",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 22.0,
+    "created_at": "2026-11-29T13:14:02+00:00"
+   },
+   {
+    "id": 224,
+    "title": "out the car",
+    "creator": "caseoh_",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 60.0,
+    "created_at": "2026-11-29T13:14:00+00:00"
+   },
+   {
+    "id": 223,
+    "title": "naked",
+    "creator": "Jynxzi",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 30.0,
+    "created_at": "2026-11-29T13:13:58+00:00"
+   },
+   {
+    "id": 222,
+    "title": "perfect parking",
+    "creator": "Jynxzi",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 30.0,
+    "created_at": "2026-11-29T13:13:56+00:00"
+   },
    {
     "id": 221,
     "title": "WE DID IT WEE D....",
@@ -146,81 +218,105 @@
     "status": "processed",
     "duration": 22.0,
     "created_at": "2026-11-27T13:15:47+00:00"
-   },
-   {
-    "id": 209,
-    "title": "baaaaaaaah",
-    "creator": "Jynxzi",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 18.0,
-    "created_at": "2026-11-27T13:15:44+00:00"
-   },
-   {
-    "id": 208,
-    "title": "That's a whole lot of ASS!!!!",
-    "creator": "TheBurntPeanut",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 15.0,
-    "created_at": "2026-11-27T13:15:42+00:00"
-   },
-   {
-    "id": 207,
-    "title": "wheelie crash",
-    "creator": "caseoh_",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 60.0,
-    "created_at": "2026-11-27T13:15:40+00:00"
-   },
-   {
-    "id": 206,
-    "title": "heated",
-    "creator": "caseoh_",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 60.0,
-    "created_at": "2026-11-27T13:15:37+00:00"
-   },
-   {
-    "id": 205,
-    "title": "Peanut scared",
-    "creator": "TheBurntPeanut",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 17.0,
-    "created_at": "2026-11-26T13:16:41+00:00"
-   },
-   {
-    "id": 204,
-    "title": "xQc loses 2.5 hours of GTA 6 progress after his game crashes",
-    "creator": "xQc",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 28.0,
-    "created_at": "2026-11-26T13:16:39+00:00"
-   },
-   {
-    "id": 203,
-    "title": "lmaooo",
-    "creator": "TheBurntPeanut",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 15.0,
-    "created_at": "2026-11-26T13:16:37+00:00"
-   },
-   {
-    "id": 202,
-    "title": "a",
-    "creator": "Lacy",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 26.0,
-    "created_at": "2026-11-26T13:16:34+00:00"
    }
   ],
   "clips": [
+   {
+    "id": 370,
+    "source_id": 229,
+    "start": 0.0,
+    "end": 60.0,
+    "score": 911.0,
+    "reasons": "[\"twitch top clip\", \"views:911\", \"topic:robbery\"]",
+    "category": "streamer",
+    "hook": "gta 6 rapper robbery",
+    "status": "rejected",
+    "created_at": "2026-11-30T06:03:57+00:00"
+   },
+   {
+    "id": 369,
+    "source_id": 228,
+    "start": 0.0,
+    "end": 60.0,
+    "score": 921.0,
+    "reasons": "[\"twitch top clip\", \"views:921\", \"topic:robbery\"]",
+    "category": "streamer",
+    "hook": "Loserfruit's first jewelry store robbery in GTA 6 \ud83d\ude2d",
+    "status": "scheduled",
+    "created_at": "2026-11-30T06:03:54+00:00"
+   },
+   {
+    "id": 368,
+    "source_id": 227,
+    "start": 0.0,
+    "end": 31.0,
+    "score": 1165.0,
+    "reasons": "[\"twitch top clip\", \"views:1165\", \"topic:robbery\"]",
+    "category": "streamer",
+    "hook": "Clara's The Safest Driver",
+    "status": "rejected",
+    "created_at": "2026-11-30T06:03:51+00:00"
+   },
+   {
+    "id": 367,
+    "source_id": 226,
+    "start": 0.0,
+    "end": 49.0,
+    "score": 1946.0,
+    "reasons": "[\"twitch top clip\", \"views:1946\"]",
+    "category": "streamer",
+    "hook": "Aleks asked chat how to fly the plane\u2026 mid-air \ud83d\ude2d",
+    "status": "scheduled",
+    "created_at": "2026-11-30T06:03:49+00:00"
+   },
+   {
+    "id": 366,
+    "source_id": 225,
+    "start": 0.0,
+    "end": 22.0,
+    "score": 775.0,
+    "reasons": "[\"twitch top clip\", \"views:775\"]",
+    "category": "streamer",
+    "hook": "lmfao",
+    "status": "rejected",
+    "created_at": "2026-11-29T13:14:02+00:00"
+   },
+   {
+    "id": 365,
+    "source_id": 224,
+    "start": 0.0,
+    "end": 60.0,
+    "score": 876.0,
+    "reasons": "[\"twitch top clip\", \"views:876\"]",
+    "category": "streamer",
+    "hook": "out the car",
+    "status": "rejected",
+    "created_at": "2026-11-29T13:14:00+00:00"
+   },
+   {
+    "id": 364,
+    "source_id": 223,
+    "start": 0.0,
+    "end": 30.0,
+    "score": 1055.0,
+    "reasons": "[\"twitch top clip\", \"views:1055\"]",
+    "category": "streamer",
+    "hook": "naked",
+    "status": "rejected",
+    "created_at": "2026-11-29T13:13:58+00:00"
+   },
+   {
+    "id": 363,
+    "source_id": 222,
+    "start": 0.0,
+    "end": 30.0,
+    "score": 1089.0,
+    "reasons": "[\"twitch top clip\", \"views:1089\"]",
+    "category": "streamer",
+    "hook": "Jynxzi called this 'perfect parking' \ud83d\ude2d",
+    "status": "scheduled",
+    "created_at": "2026-11-29T13:13:56+00:00"
+   },
    {
     "id": 362,
     "source_id": 221,
@@ -724,112 +820,36 @@
     "hook": "xQc criticizes GTA 6's story pacing: \"One good big cinematic event every eight hours of play\"",
     "status": "rejected",
     "created_at": "2026-11-25T13:18:33+00:00"
-   },
-   {
-    "id": 320,
-    "source_id": 179,
-    "start": 0.0,
-    "end": 13.0,
-    "score": 1585.0,
-    "reasons": "[\"twitch top clip\", \"views:1585\"]",
-    "category": "streamer",
-    "hook": "AI is Good",
-    "status": "rejected",
-    "created_at": "2026-11-25T13:18:30+00:00"
-   },
-   {
-    "id": 319,
-    "source_id": 178,
-    "start": 0.0,
-    "end": 41.0,
-    "score": 2094.0,
-    "reasons": "[\"twitch top clip\", \"views:2094\"]",
-    "category": "streamer",
-    "hook": "xQc's first GTA 6 Cinematic \"Ending\"",
-    "status": "rejected",
-    "created_at": "2026-11-25T13:18:28+00:00"
-   },
-   {
-    "id": 318,
-    "source_id": 177,
-    "start": 0.0,
-    "end": 60.0,
-    "score": 2588.0,
-    "reasons": "[\"twitch top clip\", \"views:2588\"]",
-    "category": "streamer",
-    "hook": "traffic",
-    "status": "rejected",
-    "created_at": "2026-11-25T13:18:26+00:00"
-   },
-   {
-    "id": 317,
-    "source_id": 176,
-    "start": 0.0,
-    "end": 17.0,
-    "score": 2997.0,
-    "reasons": "[\"twitch top clip\", \"views:2997\"]",
-    "category": "streamer",
-    "hook": "sad incident",
-    "status": "rejected",
-    "created_at": "2026-11-25T13:18:23+00:00"
-   },
-   {
-    "id": 316,
-    "source_id": 175,
-    "start": 0.0,
-    "end": 56.0,
-    "score": 3262.0,
-    "reasons": "[\"twitch top clip\", \"views:3262\"]",
-    "category": "streamer",
-    "hook": "xQc thinks GTA 6's world won't be matched for decades",
-    "status": "rejected",
-    "created_at": "2026-11-25T13:18:21+00:00"
-   },
-   {
-    "id": 315,
-    "source_id": 174,
-    "start": 0.0,
-    "end": 60.0,
-    "score": 3921.0,
-    "reasons": "[\"twitch top clip\", \"views:3921\"]",
-    "category": "streamer",
-    "hook": "CaseOh's 'slow drive' in a cement truck \ud83d\ude2d",
-    "status": "scheduled",
-    "created_at": "2026-11-25T13:18:18+00:00"
-   },
-   {
-    "id": 314,
-    "source_id": 173,
-    "start": 0.0,
-    "end": 37.0,
-    "score": 6396.0,
-    "reasons": "[\"twitch top clip\", \"views:6396\"]",
-    "category": "streamer",
-    "hook": "is it",
-    "status": "rejected",
-    "created_at": "2026-11-25T13:18:13+00:00"
-   },
-   {
-    "id": 313,
-    "source_id": 172,
-    "start": 0.0,
-    "end": 60.0,
-    "score": 7400.0,
-    "reasons": "[\"twitch top clip\", \"views:7400\"]",
-    "category": "streamer",
-    "hook": "CaseOh's chat soft-locked his GTA 6 game\u2026 now he's broke \ud83d\ude2d",
-    "status": "rejected",
-    "created_at": "2026-11-25T13:18:11+00:00"
    }
   ],
   "counts": {
    "held": 56,
-   "rejected": 252,
-   "scheduled": 54
+   "rejected": 257,
+   "scheduled": 57
   }
  },
  "growth": {
   "top": [
+   {
+    "post_id": 213,
+    "platform": "tiktok",
+    "due_at": "2026-11-29T14:00:00Z",
+    "sent_at": "2026-11-29T14:01:08.368Z",
+    "external_link": "https://tiktok.com/@wasteddailyclips8/video/7713592644617669901",
+    "clip_id": 363,
+    "category": "streamer",
+    "hook": "Jynxzi called this 'perfect parking' \ud83d\ude2d",
+    "length": 30.0,
+    "views": 1218.0,
+    "reach": 0.0,
+    "likes": null,
+    "comments": 0.0,
+    "shares": 0.0,
+    "saves": null,
+    "follows": null,
+    "avg_watch_sec": 16.08,
+    "hours_after": 23.28572711972222
+   },
    {
     "post_id": 168,
     "platform": "tiktok",
@@ -840,15 +860,15 @@
     "category": "streamer",
     "hook": "PlaqueBoyMax found out what 'Y to boost' does \ud83d\ude2d",
     "length": 24.0,
-    "views": 1027.0,
-    "reach": 1002.0,
+    "views": 1029.0,
+    "reach": 1004.0,
     "likes": null,
     "comments": 0.0,
     "shares": 1.0,
     "saves": null,
     "follows": null,
     "avg_watch_sec": 9.29,
-    "hours_after": 116.69143737472221
+    "hours_after": 140.76665062527778
    },
    {
     "post_id": 20,
@@ -900,15 +920,15 @@
     "category": "streamer",
     "hook": "CaseOh tried a wheelie\u2026 it ended exactly how you think \ud83d\ude2d",
     "length": 60.0,
-    "views": 454.0,
-    "reach": 392.0,
+    "views": 456.0,
+    "reach": 428.0,
     "likes": null,
     "comments": 0.0,
     "shares": 0.0,
     "saves": null,
     "follows": null,
-    "avg_watch_sec": 20.81,
-    "hours_after": 42.18435637138889
+    "avg_watch_sec": 20.74,
+    "hours_after": 66.2595694861111
    },
    {
     "post_id": 135,
@@ -940,15 +960,15 @@
     "category": "streamer",
     "hook": "CaseOh's ride got heated real quick \ud83d\ude2d",
     "length": 60.0,
-    "views": 356.0,
-    "reach": 337.0,
+    "views": 358.0,
+    "reach": 340.0,
     "likes": null,
     "comments": 0.0,
     "shares": 0.0,
     "saves": null,
     "follows": null,
-    "avg_watch_sec": 10.31,
-    "hours_after": 44.707135558055555
+    "avg_watch_sec": 10.43,
+    "hours_after": 68.78234869555556
    },
    {
     "post_id": 186,
@@ -968,7 +988,7 @@
     "saves": null,
     "follows": null,
     "avg_watch_sec": 6.11,
-    "hours_after": 71.20302118555556
+    "hours_after": 95.27823438055556
    },
    {
     "post_id": 192,
@@ -988,7 +1008,7 @@
     "saves": null,
     "follows": null,
     "avg_watch_sec": 7.26,
-    "hours_after": 66.17792336972222
+    "hours_after": 90.25313654305556
    },
    {
     "post_id": 180,
@@ -1008,31 +1028,11 @@
     "saves": null,
     "follows": null,
     "avg_watch_sec": 11.62,
-    "hours_after": 92.70799537611111
-   },
-   {
-    "post_id": 51,
-    "platform": "tiktok",
-    "due_at": "2026-11-19T16:30:00Z",
-    "sent_at": "2026-11-19T16:32:35.804Z",
-    "external_link": "https://www.tiktok.com/@wasteddailyclips8/video/7709921056601001247?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-    "clip_id": 107,
-    "category": "gta6",
-    "hook": "Ronaldo's first reaction to GTA 6 on PS5 Pro \ud83d\udc40",
-    "length": 5.656000000000006,
-    "views": 213.0,
-    "reach": 172.0,
-    "likes": null,
-    "comments": 0.0,
-    "shares": 0.0,
-    "saves": null,
-    "follows": null,
-    "avg_watch_sec": 9.55,
-    "hours_after": 44.70482824472222
+    "hours_after": 116.78320858277779
    }
   ],
   "recommendations": [
-   "Double down on 'rp' (median 409 views vs overall 34).",
+   "Double down on 'rp' (median 409 views vs overall 41).",
    "Cut or rework 'gta6' (median 8 views).",
    "Retention: \u226415s clips keep 59% watched vs 26% for longer clips. Trim harder.",
    "Best posting hour so far: 9:00 ET. Test moving a weak slot there."
@@ -1055,6 +1055,108 @@
  },
  "automation": {
   "events": [
+   {
+    "at": "2026-11-30T13:18:16+00:00",
+    "level": "info",
+    "agent": "metrics",
+    "message": "Pulled metrics for 50 post(s)"
+   },
+   {
+    "at": "2026-11-30T13:18:16+00:00",
+    "level": "warn",
+    "agent": "publish",
+    "message": "Nothing to queue (no approved clips with a public video URL)"
+   },
+   {
+    "at": "2026-11-30T06:08:36+00:00",
+    "level": "info",
+    "agent": "publish",
+    "message": "Queued 6 post(s) in mode=auto"
+   },
+   {
+    "at": "2026-11-30T06:08:29+00:00",
+    "level": "info",
+    "agent": "publish",
+    "message": "GTA 6 first: released slots from clips [] for 2 waiting GTA 6 clip(s)"
+   },
+   {
+    "at": "2026-11-30T06:08:20+00:00",
+    "level": "info",
+    "agent": "house",
+    "message": "House-format renders: [367, 369]"
+   },
+   {
+    "at": "2026-11-30T06:04:17+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Rejected clips [368, 370]"
+   },
+   {
+    "at": "2026-11-30T06:04:17+00:00",
+    "level": "info",
+    "agent": "approval",
+    "message": "Approved clips [369, 367]"
+   },
+   {
+    "at": "2026-11-30T06:04:17+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Clip 367 hook -> Aleks asked chat how to fly the plane\u2026 mid-air \ud83d\ude2d"
+   },
+   {
+    "at": "2026-11-30T06:04:16+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Clip 369 hook -> Loserfruit's first jewelry store robbery in GTA 6 \ud83d\ude2d"
+   },
+   {
+    "at": "2026-11-30T06:03:57+00:00",
+    "level": "info",
+    "agent": "twitch",
+    "message": "Downloaded 4 Twitch clip(s) for review (no OpusClip credits)"
+   },
+   {
+    "at": "2026-11-29T13:15:40+00:00",
+    "level": "info",
+    "agent": "publish",
+    "message": "Queued 3 post(s) in mode=auto"
+   },
+   {
+    "at": "2026-11-29T13:15:38+00:00",
+    "level": "info",
+    "agent": "publish",
+    "message": "GTA 6 first: released slots from clips [] for 1 waiting GTA 6 clip(s)"
+   },
+   {
+    "at": "2026-11-29T13:15:36+00:00",
+    "level": "info",
+    "agent": "house",
+    "message": "House-format renders: [363]"
+   },
+   {
+    "at": "2026-11-29T13:14:16+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Rejected clips [364, 365, 366]"
+   },
+   {
+    "at": "2026-11-29T13:14:16+00:00",
+    "level": "info",
+    "agent": "approval",
+    "message": "Approved clips [363]"
+   },
+   {
+    "at": "2026-11-29T13:14:16+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Clip 363 hook -> Jynxzi called this 'perfect parking' \ud83d\ude2d"
+   },
+   {
+    "at": "2026-11-29T13:14:02+00:00",
+    "level": "info",
+    "agent": "twitch",
+    "message": "Downloaded 4 Twitch clip(s) for review (no OpusClip credits)"
+   },
    {
     "at": "2026-11-29T13:13:46+00:00",
     "level": "info",
@@ -1192,108 +1294,6 @@
     "level": "info",
     "agent": "publish",
     "message": "Queued 12 post(s) in mode=auto"
-   },
-   {
-    "at": "2026-11-26T13:25:12+00:00",
-    "level": "info",
-    "agent": "publish",
-    "message": "GTA 6 first: released slots from clips [] for 5 waiting GTA 6 clip(s)"
-   },
-   {
-    "at": "2026-11-26T13:25:01+00:00",
-    "level": "info",
-    "agent": "house",
-    "message": "House-format renders: [322, 326, 332, 334, 345]"
-   },
-   {
-    "at": "2026-11-26T13:17:31+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Rejected clips [323, 324, 325, 327, 328, 329, 330, 331, 333, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 346]"
-   },
-   {
-    "at": "2026-11-26T13:17:31+00:00",
-    "level": "info",
-    "agent": "approval",
-    "message": "Approved clips [322, 326, 332, 334, 345]"
-   },
-   {
-    "at": "2026-11-26T13:17:31+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Clip 345 hook -> xQc lost 2.5 hours of GTA 6 progress to one crash \ud83d\ude2d"
-   },
-   {
-    "at": "2026-11-26T13:17:31+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Clip 334 hook -> Speed jumped off a bridge\u2026 then his car got stolen \ud83d\ude2d"
-   },
-   {
-    "at": "2026-11-26T13:17:31+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Clip 332 hook -> Kai found a kid in GTA 6 watching his stream \ud83d\ude2d"
-   },
-   {
-    "at": "2026-11-26T13:17:30+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Clip 326 hook -> Speed spotted a UFO in GTA 6 \ud83d\ude2d"
-   },
-   {
-    "at": "2026-11-26T13:17:30+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Clip 322 hook -> CaseOh's ranch shootout went beyond belief \ud83d\ude2d"
-   },
-   {
-    "at": "2026-11-26T13:16:41+00:00",
-    "level": "info",
-    "agent": "twitch",
-    "message": "Downloaded 24 Twitch clip(s) for review (no OpusClip credits)"
-   },
-   {
-    "at": "2026-11-26T13:15:22+00:00",
-    "level": "info",
-    "agent": "twitch",
-    "message": "Downloaded 1 Twitch clip(s) for review (no OpusClip credits)"
-   },
-   {
-    "at": "2026-11-26T13:15:09+00:00",
-    "level": "info",
-    "agent": "metrics",
-    "message": "Pulled metrics for 50 post(s)"
-   },
-   {
-    "at": "2026-11-26T13:15:08+00:00",
-    "level": "warn",
-    "agent": "publish",
-    "message": "Nothing to queue (no approved clips with a public video URL)"
-   },
-   {
-    "at": "2026-11-25T13:32:17+00:00",
-    "level": "info",
-    "agent": "publish",
-    "message": "Queued 9 post(s) in mode=auto"
-   },
-   {
-    "at": "2026-11-25T13:32:08+00:00",
-    "level": "info",
-    "agent": "publish",
-    "message": "GTA 6 first: released slots from clips [] for 3 waiting GTA 6 clip(s)"
-   },
-   {
-    "at": "2026-11-25T13:32:08+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Rejected clips [312, 313]"
-   },
-   {
-    "at": "2026-11-25T13:31:54+00:00",
-    "level": "info",
-    "agent": "house",
-    "message": "House-format renders: [311, 312, 313, 315]"
    }
   ],
   "errors": []

@@ -1,5 +1,107 @@
 [
  {
+  "at": "2026-11-30T13:18:16+00:00",
+  "kind": "info",
+  "agent": "metrics",
+  "message": "Pulled metrics for 50 post(s)"
+ },
+ {
+  "at": "2026-11-30T13:18:16+00:00",
+  "kind": "warn",
+  "agent": "publish",
+  "message": "Nothing to queue (no approved clips with a public video URL)"
+ },
+ {
+  "at": "2026-11-30T06:08:36+00:00",
+  "kind": "info",
+  "agent": "publish",
+  "message": "Queued 6 post(s) in mode=auto"
+ },
+ {
+  "at": "2026-11-30T06:08:29+00:00",
+  "kind": "info",
+  "agent": "publish",
+  "message": "GTA 6 first: released slots from clips [] for 2 waiting GTA 6 clip(s)"
+ },
+ {
+  "at": "2026-11-30T06:08:20+00:00",
+  "kind": "info",
+  "agent": "house",
+  "message": "House-format renders: [367, 369]"
+ },
+ {
+  "at": "2026-11-30T06:04:17+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Rejected clips [368, 370]"
+ },
+ {
+  "at": "2026-11-30T06:04:17+00:00",
+  "kind": "info",
+  "agent": "approval",
+  "message": "Approved clips [369, 367]"
+ },
+ {
+  "at": "2026-11-30T06:04:17+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 367 hook -> Aleks asked chat how to fly the plane\u2026 mid-air \ud83d\ude2d"
+ },
+ {
+  "at": "2026-11-30T06:04:16+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 369 hook -> Loserfruit's first jewelry store robbery in GTA 6 \ud83d\ude2d"
+ },
+ {
+  "at": "2026-11-30T06:03:57+00:00",
+  "kind": "info",
+  "agent": "twitch",
+  "message": "Downloaded 4 Twitch clip(s) for review (no OpusClip credits)"
+ },
+ {
+  "at": "2026-11-29T13:15:40+00:00",
+  "kind": "info",
+  "agent": "publish",
+  "message": "Queued 3 post(s) in mode=auto"
+ },
+ {
+  "at": "2026-11-29T13:15:38+00:00",
+  "kind": "info",
+  "agent": "publish",
+  "message": "GTA 6 first: released slots from clips [] for 1 waiting GTA 6 clip(s)"
+ },
+ {
+  "at": "2026-11-29T13:15:36+00:00",
+  "kind": "info",
+  "agent": "house",
+  "message": "House-format renders: [363]"
+ },
+ {
+  "at": "2026-11-29T13:14:16+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Rejected clips [364, 365, 366]"
+ },
+ {
+  "at": "2026-11-29T13:14:16+00:00",
+  "kind": "info",
+  "agent": "approval",
+  "message": "Approved clips [363]"
+ },
+ {
+  "at": "2026-11-29T13:14:16+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 363 hook -> Jynxzi called this 'perfect parking' \ud83d\ude2d"
+ },
+ {
+  "at": "2026-11-29T13:14:02+00:00",
+  "kind": "info",
+  "agent": "twitch",
+  "message": "Downloaded 4 Twitch clip(s) for review (no OpusClip credits)"
+ },
+ {
   "at": "2026-11-29T13:13:46+00:00",
   "kind": "info",
   "agent": "metrics",
@@ -138,145 +240,43 @@
   "message": "Queued 12 post(s) in mode=auto"
  },
  {
-  "at": "2026-11-26T13:25:12+00:00",
-  "kind": "info",
-  "agent": "publish",
-  "message": "GTA 6 first: released slots from clips [] for 5 waiting GTA 6 clip(s)"
- },
- {
-  "at": "2026-11-26T13:25:01+00:00",
-  "kind": "info",
-  "agent": "house",
-  "message": "House-format renders: [322, 326, 332, 334, 345]"
- },
- {
-  "at": "2026-11-26T13:17:31+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Rejected clips [323, 324, 325, 327, 328, 329, 330, 331, 333, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 346]"
- },
- {
-  "at": "2026-11-26T13:17:31+00:00",
-  "kind": "info",
-  "agent": "approval",
-  "message": "Approved clips [322, 326, 332, 334, 345]"
- },
- {
-  "at": "2026-11-26T13:17:31+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 345 hook -> xQc lost 2.5 hours of GTA 6 progress to one crash \ud83d\ude2d"
- },
- {
-  "at": "2026-11-26T13:17:31+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 334 hook -> Speed jumped off a bridge\u2026 then his car got stolen \ud83d\ude2d"
- },
- {
-  "at": "2026-11-26T13:17:31+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 332 hook -> Kai found a kid in GTA 6 watching his stream \ud83d\ude2d"
- },
- {
-  "at": "2026-11-26T13:17:30+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 326 hook -> Speed spotted a UFO in GTA 6 \ud83d\ude2d"
- },
- {
-  "at": "2026-11-26T13:17:30+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 322 hook -> CaseOh's ranch shootout went beyond belief \ud83d\ude2d"
- },
- {
-  "at": "2026-11-26T13:16:41+00:00",
-  "kind": "info",
-  "agent": "twitch",
-  "message": "Downloaded 24 Twitch clip(s) for review (no OpusClip credits)"
- },
- {
-  "at": "2026-11-26T13:15:22+00:00",
-  "kind": "info",
-  "agent": "twitch",
-  "message": "Downloaded 1 Twitch clip(s) for review (no OpusClip credits)"
- },
- {
-  "at": "2026-11-26T13:15:09+00:00",
-  "kind": "info",
-  "agent": "metrics",
-  "message": "Pulled metrics for 50 post(s)"
- },
- {
-  "at": "2026-11-26T13:15:08+00:00",
-  "kind": "warn",
-  "agent": "publish",
-  "message": "Nothing to queue (no approved clips with a public video URL)"
- },
- {
-  "at": "2026-11-25T13:32:17+00:00",
-  "kind": "info",
-  "agent": "publish",
-  "message": "Queued 9 post(s) in mode=auto"
- },
- {
-  "at": "2026-11-25T13:32:08+00:00",
-  "kind": "info",
-  "agent": "publish",
-  "message": "GTA 6 first: released slots from clips [] for 3 waiting GTA 6 clip(s)"
- },
- {
-  "at": "2026-11-25T13:32:08+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Rejected clips [312, 313]"
- },
- {
-  "at": "2026-11-25T13:31:54+00:00",
-  "kind": "info",
-  "agent": "house",
-  "message": "House-format renders: [311, 312, 313, 315]"
- },
- {
-  "at": "2026-11-29T13:13:46+00:00",
+  "at": "2026-11-30T13:18:18+00:00",
   "kind": "recommendation",
   "agent": "growth",
-  "message": "Double down on 'rp' (median 409 views vs overall 34)."
+  "message": "Double down on 'rp' (median 409 views vs overall 41)."
  },
  {
-  "at": "2026-11-29T13:13:46+00:00",
+  "at": "2026-11-30T13:18:18+00:00",
   "kind": "recommendation",
   "agent": "growth",
   "message": "Cut or rework 'gta6' (median 8 views)."
  },
  {
-  "at": "2026-11-29T13:13:46+00:00",
+  "at": "2026-11-30T13:18:18+00:00",
   "kind": "recommendation",
   "agent": "growth",
   "message": "Retention: \u226415s clips keep 59% watched vs 26% for longer clips. Trim harder."
  },
  {
-  "at": "2026-11-29T13:13:46+00:00",
+  "at": "2026-11-30T13:18:18+00:00",
   "kind": "recommendation",
   "agent": "growth",
   "message": "Best posting hour so far: 9:00 ET. Test moving a weak slot there."
  },
  {
-  "at": "2026-11-29T13:13:46+00:00",
+  "at": "2026-11-30T13:18:18+00:00",
   "kind": "blocker",
   "agent": "setup",
   "message": "No public video hosting yet, so Buffer can't fetch clips. Needs a storage choice (see ARCHITECTURE.md)."
  },
  {
-  "at": "2026-11-29T13:13:46+00:00",
+  "at": "2026-11-30T13:18:18+00:00",
   "kind": "blocker",
   "agent": "setup",
   "message": "No owned or licensed GTA footage yet. Record gameplay or sign up creators before real clips can be made."
  },
  {
-  "at": "2026-11-29T13:13:46+00:00",
+  "at": "2026-11-30T13:18:18+00:00",
   "kind": "blocker",
   "agent": "setup",
   "message": "YouTube, Facebook and Threads not connected (Buffer free plan allows 3 channels)."
