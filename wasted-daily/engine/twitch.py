@@ -7,7 +7,11 @@ from datetime import datetime, timedelta, timezone
 import requests
 
 STREAMERS = ["lacy", "kaicenat", "xqc", "jynxzi", "plaqueboymax", "stableronaldo",
-             "theburntpeanut", "marlon", "ishowspeed", "caseoh_", "zackrawrr", "jasontheween"]
+             "theburntpeanut", "marlon", "ishowspeed", "caseoh_", "zackrawrr", "jasontheween",
+             # Dec 1: wider pool so the queue never runs dry
+             "summit1g", "shroud", "moistcr1tikal", "sodapoppin", "lirik", "timthetatman", "nickmercs", "ludwig",
+             "fanum", "dukedennis", "agent00", "sketch", "valkyrae", "emiru", "cohhcarnage", "nmplol", "tarik",
+             "typicalgamer", "loserfruit", "alekslevo", "nickeh30", "clarawrrxd"]
 GTA_WORDS = ("gta", "grand theft", "vice city", "leonida")
 _token = None
 

@@ -120,6 +120,7 @@ def queue(con, platforms=("x", "instagram", "tiktok"), limit=None, within_hours=
             speed_days.add(day(s))
         pairs.append((pick, s))
     clips, slots = [c for c, _ in pairs], [s for _, s in pairs]
+    within_hours = None   # Dec 1: house clips have permanent links -> book days ahead so Buffer never runs empty
     if within_hours:   # signed media URLs expire; only use slots inside the window
         cutoff = datetime.now(ZoneInfo("UTC")) + timedelta(hours=within_hours)
         keep = [(c, s) for c, s in zip(clips, slots) if datetime.fromisoformat(s.replace("Z", "+00:00")) <= cutoff]
