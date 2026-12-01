@@ -1,5 +1,23 @@
 [
  {
+  "clip": 372,
+  "hook": "Marlon tried GTA 6's dating app\u2026 his matches were 82 \ud83d\ude2d",
+  "category": "streamer",
+  "score": 795.0,
+  "length_sec": 40.0,
+  "why": "twitch top clip, views:795",
+  "status": "scheduled"
+ },
+ {
+  "clip": 371,
+  "hook": "Gta clip penis",
+  "category": "streamer",
+  "score": 987.0,
+  "length_sec": 14.0,
+  "why": "twitch top clip, views:987",
+  "status": "rejected"
+ },
+ {
   "clip": 370,
   "hook": "gta 6 rapper robbery",
   "category": "streamer",
@@ -429,24 +447,6 @@
   "score": 1938.0,
   "length_sec": 30.0,
   "why": "twitch top clip, views:1938",
-  "status": "rejected"
- },
- {
-  "clip": 322,
-  "hook": "CaseOh's ranch shootout went beyond belief \ud83d\ude2d",
-  "category": "streamer",
-  "score": 3407.0,
-  "length_sec": 60.0,
-  "why": "twitch top clip, views:3407",
-  "status": "scheduled"
- },
- {
-  "clip": 321,
-  "hook": "xQc criticizes GTA 6's story pacing: \"One good big cinematic event every eight hours of play\"",
-  "category": "streamer",
-  "score": 1510.0,
-  "length_sec": 55.0,
-  "why": "twitch top clip, views:1510",
   "status": "rejected"
  }
 ]

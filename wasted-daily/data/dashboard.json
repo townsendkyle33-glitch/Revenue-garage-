@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-11-30T13:18:18+00:00",
+ "generated_at": "2026-12-01T13:16:48+00:00",
  "publish_mode": "auto",
  "media_hosting": false,
  "overview": {
-  "total_views": 11695.0,
-  "published": 165,
+  "total_views": 12818.0,
+  "published": 174,
   "followers_gained": 0
  },
  "channels": [
@@ -39,6 +39,24 @@
  ],
  "factory": {
   "sources": [
+   {
+    "id": 231,
+    "title": "shirley",
+    "creator": "Marlon",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 40.0,
+    "created_at": "2026-11-30T13:18:42+00:00"
+   },
+   {
+    "id": 230,
+    "title": "Gta clip penis",
+    "creator": "Jynxzi",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 14.0,
+    "created_at": "2026-11-30T13:18:40+00:00"
+   },
    {
     "id": 229,
     "title": "gta 6 rapper robbery",
@@ -200,27 +218,33 @@
     "status": "processed",
     "duration": 30.0,
     "created_at": "2026-11-27T13:15:52+00:00"
-   },
-   {
-    "id": 211,
-    "title": "OMG STRAIGHT CHEEKS ACTION LMAO",
-    "creator": "caseoh_",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 60.0,
-    "created_at": "2026-11-27T13:15:49+00:00"
-   },
-   {
-    "id": 210,
-    "title": "Did Lucia Get In?",
-    "creator": "TheBurntPeanut",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 22.0,
-    "created_at": "2026-11-27T13:15:47+00:00"
    }
   ],
   "clips": [
+   {
+    "id": 372,
+    "source_id": 231,
+    "start": 0.0,
+    "end": 40.0,
+    "score": 795.0,
+    "reasons": "[\"twitch top clip\", \"views:795\"]",
+    "category": "streamer",
+    "hook": "Marlon tried GTA 6's dating app\u2026 his matches were 82 \ud83d\ude2d",
+    "status": "scheduled",
+    "created_at": "2026-11-30T13:18:42+00:00"
+   },
+   {
+    "id": 371,
+    "source_id": 230,
+    "start": 0.0,
+    "end": 14.0,
+    "score": 987.0,
+    "reasons": "[\"twitch top clip\", \"views:987\"]",
+    "category": "streamer",
+    "hook": "Gta clip penis",
+    "status": "rejected",
+    "created_at": "2026-11-30T13:18:40+00:00"
+   },
    {
     "id": 370,
     "source_id": 229,
@@ -796,36 +820,12 @@
     "hook": "Kai GTA VI Final Scene",
     "status": "rejected",
     "created_at": "2026-11-26T13:15:50+00:00"
-   },
-   {
-    "id": 322,
-    "source_id": 181,
-    "start": 0.0,
-    "end": 60.0,
-    "score": 3407.0,
-    "reasons": "[\"twitch top clip\", \"views:3407\"]",
-    "category": "streamer",
-    "hook": "CaseOh's ranch shootout went beyond belief \ud83d\ude2d",
-    "status": "scheduled",
-    "created_at": "2026-11-26T13:15:22+00:00"
-   },
-   {
-    "id": 321,
-    "source_id": 180,
-    "start": 0.0,
-    "end": 55.0,
-    "score": 1510.0,
-    "reasons": "[\"twitch top clip\", \"views:1510\"]",
-    "category": "streamer",
-    "hook": "xQc criticizes GTA 6's story pacing: \"One good big cinematic event every eight hours of play\"",
-    "status": "rejected",
-    "created_at": "2026-11-25T13:18:33+00:00"
    }
   ],
   "counts": {
    "held": 56,
-   "rejected": 257,
-   "scheduled": 57
+   "rejected": 258,
+   "scheduled": 58
   }
  },
  "growth": {
@@ -840,15 +840,15 @@
     "category": "streamer",
     "hook": "Jynxzi called this 'perfect parking' \ud83d\ude2d",
     "length": 30.0,
-    "views": 1218.0,
-    "reach": 0.0,
+    "views": 1231.0,
+    "reach": 915.0,
     "likes": null,
     "comments": 0.0,
     "shares": 0.0,
     "saves": null,
     "follows": null,
-    "avg_watch_sec": 16.08,
-    "hours_after": 23.28572711972222
+    "avg_watch_sec": 16.16,
+    "hours_after": 47.26110176722222
    },
    {
     "post_id": 168,
@@ -869,6 +869,26 @@
     "follows": null,
     "avg_watch_sec": 9.29,
     "hours_after": 140.76665062527778
+   },
+   {
+    "post_id": 216,
+    "platform": "tiktok",
+    "due_at": "2026-11-30T14:00:00Z",
+    "sent_at": "2026-11-30T14:03:35.412Z",
+    "external_link": "https://tiktok.com/@wasteddailyclips8/video/7713964597341883662",
+    "clip_id": 369,
+    "category": "streamer",
+    "hook": "Loserfruit's first jewelry store robbery in GTA 6 \ud83d\ude2d",
+    "length": 60.0,
+    "views": 812.0,
+    "reach": 0.0,
+    "likes": null,
+    "comments": 0.0,
+    "shares": 0.0,
+    "saves": null,
+    "follows": null,
+    "avg_watch_sec": 19.12,
+    "hours_after": 23.220256190277777
    },
    {
     "post_id": 20,
@@ -928,7 +948,7 @@
     "saves": null,
     "follows": null,
     "avg_watch_sec": 20.74,
-    "hours_after": 66.2595694861111
+    "hours_after": 90.23494405222222
    },
    {
     "post_id": 135,
@@ -960,15 +980,15 @@
     "category": "streamer",
     "hook": "CaseOh's ride got heated real quick \ud83d\ude2d",
     "length": 60.0,
-    "views": 358.0,
-    "reach": 340.0,
+    "views": 359.0,
+    "reach": 341.0,
     "likes": null,
     "comments": 0.0,
     "shares": 0.0,
     "saves": null,
     "follows": null,
-    "avg_watch_sec": 10.43,
-    "hours_after": 68.78234869555556
+    "avg_watch_sec": 10.4,
+    "hours_after": 92.75772324444445
    },
    {
     "post_id": 186,
@@ -988,7 +1008,7 @@
     "saves": null,
     "follows": null,
     "avg_watch_sec": 6.11,
-    "hours_after": 95.27823438055556
+    "hours_after": 119.25360890500001
    },
    {
     "post_id": 192,
@@ -1008,27 +1028,7 @@
     "saves": null,
     "follows": null,
     "avg_watch_sec": 7.26,
-    "hours_after": 90.25313654305556
-   },
-   {
-    "post_id": 180,
-    "platform": "tiktok",
-    "due_at": "2026-11-25T16:30:00Z",
-    "sent_at": "2026-11-25T16:31:17.436Z",
-    "external_link": "https://www.tiktok.com/@wasteddailyclips8/video/7712147317809335566?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-    "clip_id": 311,
-    "category": "streamer",
-    "hook": "CaseOh took the luxury car for a 'careful' drive \ud83d\ude2d",
-    "length": 30.0,
-    "views": 217.0,
-    "reach": 207.0,
-    "likes": null,
-    "comments": 0.0,
-    "shares": 0.0,
-    "saves": null,
-    "follows": null,
-    "avg_watch_sec": 11.62,
-    "hours_after": 116.78320858277779
+    "hours_after": 114.22851106666667
    }
   ],
   "recommendations": [
@@ -1039,7 +1039,7 @@
   ]
  },
  "money": {
-  "month": "2026-11",
+  "month": "2026-12",
   "revenue_by_stream": {},
   "revenue": 0,
   "costs": 0.0,
@@ -1055,6 +1055,66 @@
  },
  "automation": {
   "events": [
+   {
+    "at": "2026-12-01T13:16:48+00:00",
+    "level": "info",
+    "agent": "metrics",
+    "message": "Pulled metrics for 50 post(s)"
+   },
+   {
+    "at": "2026-12-01T13:16:47+00:00",
+    "level": "warn",
+    "agent": "publish",
+    "message": "Nothing to queue (no approved clips with a public video URL)"
+   },
+   {
+    "at": "2026-11-30T13:20:41+00:00",
+    "level": "info",
+    "agent": "publish",
+    "message": "Queued 3 post(s) in mode=auto"
+   },
+   {
+    "at": "2026-11-30T13:20:37+00:00",
+    "level": "info",
+    "agent": "publish",
+    "message": "GTA 6 first: released slots from clips [] for 1 waiting GTA 6 clip(s)"
+   },
+   {
+    "at": "2026-11-30T13:20:31+00:00",
+    "level": "info",
+    "agent": "house",
+    "message": "House-format renders: [372]"
+   },
+   {
+    "at": "2026-11-30T13:18:59+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Rejected clips [371]"
+   },
+   {
+    "at": "2026-11-30T13:18:59+00:00",
+    "level": "info",
+    "agent": "approval",
+    "message": "Approved clips [372]"
+   },
+   {
+    "at": "2026-11-30T13:18:59+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Clip 372 hook -> Marlon tried GTA 6's dating app\u2026 his matches were 82 \ud83d\ude2d"
+   },
+   {
+    "at": "2026-11-30T13:18:42+00:00",
+    "level": "info",
+    "agent": "twitch",
+    "message": "Downloaded 2 Twitch clip(s) for review (no OpusClip credits)"
+   },
+   {
+    "at": "2026-11-30T13:18:28+00:00",
+    "level": "info",
+    "agent": "twitch",
+    "message": "Downloaded 0 Twitch clip(s) for review (no OpusClip credits)"
+   },
    {
     "at": "2026-11-30T13:18:16+00:00",
     "level": "info",
@@ -1234,66 +1294,6 @@
     "level": "info",
     "agent": "publish",
     "message": "Queued 6 post(s) in mode=auto"
-   },
-   {
-    "at": "2026-11-27T13:20:23+00:00",
-    "level": "info",
-    "agent": "publish",
-    "message": "GTA 6 first: released slots from clips [] for 2 waiting GTA 6 clip(s)"
-   },
-   {
-    "at": "2026-11-27T13:20:16+00:00",
-    "level": "info",
-    "agent": "house",
-    "message": "House-format renders: [347, 348]"
-   },
-   {
-    "at": "2026-11-27T13:16:15+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Rejected clips [349, 350, 351, 352, 353, 354, 355]"
-   },
-   {
-    "at": "2026-11-27T13:16:15+00:00",
-    "level": "info",
-    "agent": "approval",
-    "message": "Approved clips [347, 348]"
-   },
-   {
-    "at": "2026-11-27T13:16:15+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Clip 348 hook -> CaseOh tried a wheelie\u2026 it ended exactly how you think \ud83d\ude2d"
-   },
-   {
-    "at": "2026-11-27T13:16:15+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Clip 347 hook -> CaseOh's ride got heated real quick \ud83d\ude2d"
-   },
-   {
-    "at": "2026-11-27T13:15:55+00:00",
-    "level": "info",
-    "agent": "twitch",
-    "message": "Downloaded 9 Twitch clip(s) for review (no OpusClip credits)"
-   },
-   {
-    "at": "2026-11-27T13:15:24+00:00",
-    "level": "info",
-    "agent": "metrics",
-    "message": "Pulled metrics for 50 post(s)"
-   },
-   {
-    "at": "2026-11-27T13:15:24+00:00",
-    "level": "info",
-    "agent": "publish",
-    "message": "Queued 3 post(s) in mode=auto"
-   },
-   {
-    "at": "2026-11-26T13:25:22+00:00",
-    "level": "info",
-    "agent": "publish",
-    "message": "Queued 12 post(s) in mode=auto"
    }
   ],
   "errors": []
