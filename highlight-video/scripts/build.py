@@ -3,6 +3,8 @@
 Segments -> cut/slow-mo/caption -> crossfaded together -> title + end cards ->
 audio mix (game sound + music + voiceover, with music/game sound ducked under the voice)."""
 import json, subprocess, pathlib, sys, tempfile
+sys.path.insert(0, str(pathlib.Path(__file__).parent))
+from framing import find_raw, probe, fit_filter
 root = pathlib.Path(__file__).resolve().parent.parent
 import argparse
 ap = argparse.ArgumentParser(); ap.add_argument("edl", nargs="?", default="edl.json")
@@ -41,16 +43,27 @@ def card(name, text, sub, d):
     return out
 
 def segment(i, s):
+    """Cut straight from the original file: stabilize + frame only the chosen moment."""
     out = seg_dir / f"seg{i:03d}.mp4"; sp = s.get("speed", 1.0)
     s = dict(s); s["out"] = s["in"] + snap((s["out"] - s["in"]) / sp) * sp
-    vf = [f"setpts=PTS/{sp}"]
+    src = find_raw(s["clip"]); info = probe(src)
+    cut = ["-ss", str(s["in"]), "-to", str(s["out"]), "-i", str(src)]
+    trf = None
+    if s.get("stabilize", True):
+        trf = str(seg_dir / f"seg{i:03d}.trf")
+        run(["ffmpeg","-hide_banner","-loglevel","error","-y",*cut,"-vf",f"vidstabdetect=shakiness=6:accuracy=12:result={trf}","-f","null","-"])
+    post = [f"setpts=PTS/{sp}"]
     if s.get("zoom"):  # punch-in, e.g. 1.3
-        z = s["zoom"]; vf.append(f"scale=iw*{z}:-2,crop={W}:{H}")
-    if s.get("caption"): vf.append(caption_filter(s["caption"], int(W*0.055), "h*0.78"))
-    vf.append("format=yuv420p")
-    af = f"atempo={max(0.5, min(2.0, sp))},volume={s.get('volume', 1.0)}"
-    run(["ffmpeg","-hide_banner","-loglevel","error","-y","-ss",str(s["in"]),"-to",str(s["out"]),
-         "-i",str(root/"work"/FMT/f"{s['clip']}.mp4"),"-vf",",".join(vf),"-af",af,"-r","30",
+        z = s["zoom"]; post.append(f"scale=iw*{z}:-2,crop={W}:{H}")
+    if s.get("caption"): post.append(caption_filter(s["caption"], int(W*0.055), "h*0.78"))
+    post.append("format=yuv420p")
+    fc = fit_filter(info, W, H, trf).replace("[v]", "[f]") + ";[f]" + ",".join(post) + "[v]"
+    vol = s.get("volume", 1.0)
+    if info["audio"]:
+        amap = ["-map", "0:a:0", "-af", f"atempo={max(0.5, min(2.0, sp))},volume={vol}"]
+    else:
+        cut += ["-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo"]; amap = ["-map", "1:a", "-shortest"]
+    run(["ffmpeg","-hide_banner","-loglevel","error","-y",*cut,"-filter_complex",fc,"-map","[v]",*amap,"-r","30",
          "-c:v","libx264","-preset","veryfast","-crf","18","-c:a","aac","-ar","48000","-ac","2","-b:a","192k",str(out)])
     return out
 
