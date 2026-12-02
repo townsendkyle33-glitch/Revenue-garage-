@@ -1,0 +1,6 @@
+# keep big media out of git
+raw/
+work/
+analysis/
+audio/
+output/
