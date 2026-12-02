@@ -18,15 +18,25 @@ def probe(p):
     rot = abs(int(next((d.get("rotation", 0) for d in v.get("side_data_list", []) if "rotation" in d), 0)))
     if rot in (90, 270): w, h = h, w
     has_audio = any(s["codec_type"] == "audio" and s.get("codec_name") not in (None, "unknown") for s in j["streams"])
-    return {"w": w, "h": h, "dur": float(j["format"]["duration"]), "audio": has_audio,
+    transfer = v.get("color_transfer", "")
+    return {"w": w, "h": h, "hdr": transfer in ("arib-std-b67", "smpte2084"), "dur": float(j["format"]["duration"]), "audio": has_audio,
             "created": j["format"].get("tags", {}).get("creation_time", "")}
+
+TONEMAP = ("zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=mobius:desat=0,"
+           "zscale=t=bt709:m=bt709:r=tv,format=yuv420p")
+
+def pre_filter(info):
+    """iPhone and Meta glasses shoot HDR (HLG). Convert to standard video first:
+    keeps colors right on social apps and stops vid.stab from garbling the chroma."""
+    return (TONEMAP if info.get("hdr") else "format=yuv420p")
 
 def fit_filter(info, W, H, stab_trf=None):
     """Return a filtergraph [0:v] -> [v] that stabilizes (optional) and fits the clip to WxH.
     Close aspect ratios (e.g. Meta glasses 3:4 into 9:16) crop-fill; far ones get a blurred fill."""
     s, t = info["w"] / info["h"], W / H
     keep = min(s, t) / max(s, t)
-    pre = f"vidstabtransform=input={stab_trf}:smoothing=20:zoom=4:optzoom=0,unsharp=5:5:0.6," if stab_trf else ""
+    pre = pre_filter(info) + ","
+    if stab_trf: pre += f"vidstabtransform=input={stab_trf}:smoothing=20:zoom=4:optzoom=0,unsharp=5:5:0.6,"
     if keep >= 0.70:
         return f"[0:v]{pre}scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps=30,format=yuv420p[v]"
     return (f"[0:v]{pre}split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"

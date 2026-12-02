@@ -1,0 +1,102 @@
+{
+  "format": "vertical",
+  "output": "preview_v2_anton_vertical.mp4",
+  "font": "Anton-Regular",
+  "bpm": 128,
+  "crossfade": 0.25,
+  "game_audio_level": 0.9,
+  "segments": [
+    {
+      "clip": "meta_vandy_program",
+      "in": 0.3,
+      "out": 3.6
+    },
+    {
+      "clip": "meta_vandy_program",
+      "in": 4.6,
+      "out": 7.4,
+      "caption": "Game day",
+      "sub": "from the stands"
+    },
+    {
+      "clip": "2026-09-12_IMG_6831",
+      "in": 0.8,
+      "out": 3.0
+    },
+    {
+      "clip": "2026-09-12_IMG_6852",
+      "in": 3.0,
+      "out": 7.0
+    },
+    {
+      "clip": "2026-09-12_IMG_6853",
+      "in": 4.0,
+      "out": 8.2
+    },
+    {
+      "clip": "meta_vandy_field",
+      "in": 2.2,
+      "out": 5.8
+    },
+    {
+      "clip": "2026-09-12_IMG_6840",
+      "in": 0.0,
+      "out": 1.3
+    },
+    {
+      "clip": "2026-09-12_IMG_6840",
+      "in": 11.2,
+      "out": 15.2
+    },
+    {
+      "clip": "2026-10-03_IMG_7311",
+      "in": 0.0,
+      "out": 1.6
+    },
+    {
+      "clip": "2026-09-12_IMG_6845",
+      "in": 0.8,
+      "out": 3.3,
+      "caption": "Justin Williams",
+      "sub": "#19 \u00b7 Georgia"
+    },
+    {
+      "clip": "2026-09-12_IMG_6863",
+      "in": 1.3,
+      "out": 4.3,
+      "speed": 0.6
+    },
+    {
+      "clip": "2026-10-03_IMG_7316",
+      "in": 3.0,
+      "out": 11.0
+    },
+    {
+      "clip": "2026-10-03_IMG_7316",
+      "in": 12.0,
+      "out": 15.6
+    },
+    {
+      "clip": "2026-10-03_IMG_7316",
+      "in": 17.2,
+      "out": 21.0
+    },
+    {
+      "clip": "2026-09-12_IMG_6865",
+      "in": 10.0,
+      "out": 14.6
+    },
+    {
+      "clip": "2026-09-12_IMG_6867",
+      "in": 0.0,
+      "out": 3.4,
+      "caption": "Final whistle"
+    }
+  ],
+  "end": {
+    "text": "From the stands",
+    "sub": "#19 \u00b7 every Saturday",
+    "dur": 3
+  },
+  "font_scale": 1.4
+}

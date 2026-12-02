@@ -4,7 +4,7 @@ Segments -> cut/slow-mo/caption -> crossfaded together -> title + end cards ->
 audio mix (game sound + music + voiceover, with music/game sound ducked under the voice)."""
 import json, subprocess, pathlib, sys, tempfile
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-from framing import find_raw, probe, fit_filter
+from framing import find_raw, probe, fit_filter, pre_filter
 root = pathlib.Path(__file__).resolve().parent.parent
 import argparse
 ap = argparse.ArgumentParser(); ap.add_argument("edl", nargs="?", default="edl.json")
@@ -15,8 +15,10 @@ if args.format: edl["format"] = args.format
 if args.output: edl["output"] = args.output
 FMT = edl.get("format", "vertical")
 W, H = (1080, 1920) if FMT == "vertical" else (1920, 1080)
-BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
-seg_dir = root / "work" / f"segments_{FMT}"; seg_dir.mkdir(parents=True, exist_ok=True)
+BOLD = str(root / "fonts" / (edl.get("font", "BebasNeue-Regular") + ".ttf"))
+RED = edl.get("accent", "0xE4002B")
+SCALE = edl.get("font_scale", 1.45)  # condensed sports fonts need to be larger than DejaVu
+seg_dir = root / "work" / ("segments_" + pathlib.Path(edl.get("output", "highlight.mp4")).stem); seg_dir.mkdir(parents=True, exist_ok=True)
 XF = edl.get("crossfade", 0.35)
 BEAT = 60.0 / edl["bpm"] if edl.get("bpm") else None
 def snap(d):
@@ -28,15 +30,16 @@ def run(cmd): subprocess.run(cmd, check=True)
 def dur(p): return float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",str(p)]).decode())
 def textfile(s):
     f = tempfile.NamedTemporaryFile("w", suffix=".txt", delete=False, dir=seg_dir); f.write(s); f.close(); return f.name
-def caption_filter(text, size, y, start=0.2):
-    return (f"drawtext=fontfile={BOLD}:textfile='{textfile(text)}':fontsize={size}:fontcolor=white:"
+def caption_filter(text, size, y, start=0.2, color="white"):
+    size = int(size * SCALE)
+    return (f"drawtext=fontfile={BOLD}:textfile='{textfile(text.upper())}':fontsize={size}:fontcolor={color}:"
             f"borderw=4:bordercolor=black@0.8:x=(w-text_w)/2:y={y}:alpha='min(1,max(0,(t-{start})*3))'")
 
 def card(name, text, sub, d):
     d = snap(d)
     out = seg_dir / f"{name}.mp4"
     vf = [caption_filter(text, int(W*0.075), "(h/2)-text_h", 0.3)]
-    if sub: vf.append(caption_filter(sub, int(W*0.042), "(h/2)+40", 0.8))
+    if sub: vf.append(caption_filter(sub, int(W*0.042), "(h/2)+40", 0.8, RED))
     run(["ffmpeg","-hide_banner","-loglevel","error","-y","-f","lavfi","-i",f"color=c=0x0b0b0b:s={W}x{H}:r=30:d={d}",
          "-f","lavfi","-i","anullsrc=r=48000:cl=stereo","-t",str(d),"-vf",",".join(vf)+",format=yuv420p",
          "-c:v","libx264","-preset","veryfast","-crf","18","-c:a","aac","-b:a","192k",str(out)])
@@ -51,11 +54,12 @@ def segment(i, s):
     trf = None
     if s.get("stabilize", True):
         trf = str(seg_dir / f"seg{i:03d}.trf")
-        run(["ffmpeg","-hide_banner","-loglevel","error","-y",*cut,"-vf",f"vidstabdetect=shakiness=6:accuracy=12:result={trf}","-f","null","-"])
+        run(["ffmpeg","-hide_banner","-loglevel","error","-y",*cut,"-vf",pre_filter(info)+f",vidstabdetect=shakiness=6:accuracy=12:result={trf}","-f","null","-"])
     post = [f"setpts=PTS/{sp}"]
     if s.get("zoom"):  # punch-in, e.g. 1.3
         z = s["zoom"]; post.append(f"scale=iw*{z}:-2,crop={W}:{H}")
-    if s.get("caption"): post.append(caption_filter(s["caption"], int(W*0.055), "h*0.78"))
+    if s.get("caption"): post.append(caption_filter(s["caption"], int(W*0.055), "h*0.74"))
+    if s.get("sub"): post.append(caption_filter(s["sub"], int(W*0.036), f"h*0.74+{int(W*0.055*SCALE)+8}", 0.5, RED))
     post.append("format=yuv420p")
     fc = fit_filter(info, W, H, trf).replace("[v]", "[f]") + ";[f]" + ",".join(post) + "[v]"
     vol = s.get("volume", 1.0)
