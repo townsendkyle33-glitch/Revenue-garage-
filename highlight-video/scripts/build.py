@@ -4,11 +4,23 @@ Segments -> cut/slow-mo/caption -> crossfaded together -> title + end cards ->
 audio mix (game sound + music + voiceover, with music/game sound ducked under the voice)."""
 import json, subprocess, pathlib, sys, tempfile
 root = pathlib.Path(__file__).resolve().parent.parent
-edl = json.loads((root / (sys.argv[1] if len(sys.argv) > 1 else "edl.json")).read_text())
-W, H = (1080, 1920) if edl.get("format", "vertical") == "vertical" else (1920, 1080)
+import argparse
+ap = argparse.ArgumentParser(); ap.add_argument("edl", nargs="?", default="edl.json")
+ap.add_argument("--format", choices=["vertical", "horizontal"]); ap.add_argument("--output")
+args = ap.parse_args()
+edl = json.loads((root / args.edl).read_text())
+if args.format: edl["format"] = args.format
+if args.output: edl["output"] = args.output
+FMT = edl.get("format", "vertical")
+W, H = (1080, 1920) if FMT == "vertical" else (1920, 1080)
 BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
-seg_dir = root / "work" / "segments"; seg_dir.mkdir(parents=True, exist_ok=True)
+seg_dir = root / "work" / f"segments_{FMT}"; seg_dir.mkdir(parents=True, exist_ok=True)
 XF = edl.get("crossfade", 0.35)
+BEAT = 60.0 / edl["bpm"] if edl.get("bpm") else None
+def snap(d):
+    """With a bpm set, stretch/trim a part so every cut lands on a beat (whole beats + crossfade)."""
+    if not BEAT: return d
+    return max(1, round((d - XF) / BEAT)) * BEAT + XF
 
 def run(cmd): subprocess.run(cmd, check=True)
 def dur(p): return float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",str(p)]).decode())
@@ -19,6 +31,7 @@ def caption_filter(text, size, y, start=0.2):
             f"borderw=4:bordercolor=black@0.8:x=(w-text_w)/2:y={y}:alpha='min(1,max(0,(t-{start})*3))'")
 
 def card(name, text, sub, d):
+    d = snap(d)
     out = seg_dir / f"{name}.mp4"
     vf = [caption_filter(text, int(W*0.075), "(h/2)-text_h", 0.3)]
     if sub: vf.append(caption_filter(sub, int(W*0.042), "(h/2)+40", 0.8))
@@ -29,6 +42,7 @@ def card(name, text, sub, d):
 
 def segment(i, s):
     out = seg_dir / f"seg{i:03d}.mp4"; sp = s.get("speed", 1.0)
+    s = dict(s); s["out"] = s["in"] + snap((s["out"] - s["in"]) / sp) * sp
     vf = [f"setpts=PTS/{sp}"]
     if s.get("zoom"):  # punch-in, e.g. 1.3
         z = s["zoom"]; vf.append(f"scale=iw*{z}:-2,crop={W}:{H}")
@@ -36,7 +50,7 @@ def segment(i, s):
     vf.append("format=yuv420p")
     af = f"atempo={max(0.5, min(2.0, sp))},volume={s.get('volume', 1.0)}"
     run(["ffmpeg","-hide_banner","-loglevel","error","-y","-ss",str(s["in"]),"-to",str(s["out"]),
-         "-i",str(root/"work"/f"{s['clip']}.mp4"),"-vf",",".join(vf),"-af",af,"-r","30",
+         "-i",str(root/"work"/FMT/f"{s['clip']}.mp4"),"-vf",",".join(vf),"-af",af,"-r","30",
          "-c:v","libx264","-preset","veryfast","-crf","18","-c:a","aac","-ar","48000","-ac","2","-b:a","192k",str(out)])
     return out
 

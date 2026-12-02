@@ -5,10 +5,10 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 MODE="${1:-vertical}"
 if [ "$MODE" = vertical ]; then W=1080; H=1920; else W=1920; H=1080; fi
-mkdir -p work
+OUTDIR="work/$MODE"; mkdir -p "$OUTDIR"
 shopt -s nullglob nocaseglob
 for f in raw/*.{mp4,mov,m4v,avi,mkv,hevc,3gp}; do
-  base="$(basename "${f%.*}")"; out="work/${base}.mp4"
+  base="$(basename "${f%.*}")"; out="$OUTDIR/${base}.mp4"
   [ -f "$out" ] && { echo "skip $base"; continue; }
   echo "ingest $base"
   has_audio=$(ffprobe -v error -select_streams a -show_entries stream=index -of csv=p=0 "$f" | head -1)

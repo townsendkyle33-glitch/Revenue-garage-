@@ -1,39 +1,86 @@
-# Voiceover Script — "From the Stands"
-*Draft v1. Swap in the [BRACKETS] and change anything so it sounds like you. Read it slowly: aim for about 60–75 seconds.*
+# Voiceover Scripts: "From the Stands" (Justin Williams #19, Georgia)
+
+There are two versions: a **60-second Reel** and a **2–3 minute YouTube** cut. Change any line that doesn't sound like you, and fill in the [BRACKETS].
+Record after you've seen the first cut so your pauses line up with the plays.
 
 ---
 
-**[OPEN — black screen, crowd noise fading in]**
+## A. 60-SECOND REEL (~130 words, read slowly)
+
+**[0:00, black screen, crowd noise rising]**
+People ask me what it's like having a brother who plays D1 football.
+
+**[0:04, title: JUSTIN WILLIAMS #19]**
+To ninety thousand people, he's number nineteen.
+To me, he's still Justin, the kid who [CHILDHOOD MEMORY, e.g. "made me play defense in the backyard until it got dark"].
+
+**[0:15, music drops in, fast cuts]**
+This season I was there for [X] games. Long drives, early mornings, every Saturday.
+
+**[0:25, best plays, slow-mo]**
+When he makes a play and the whole stadium's on its feet…
+I'm screaming his name like he can hear me.
+And somehow, I think he does.
+
+**[0:40, after-game moments, family]**
+Nobody sees the 5 a.m. workouts. The years it took to get here.
+I did.
+
+**[0:50, final play into end card]**
+Proud of you, Justin. Go Dawgs.
+
+---
+
+## B. 2–3 MINUTE YOUTUBE CUT (~330 words)
+
+**[OPEN, black screen, crowd noise]**
 People always ask me what it's like having a brother who plays D1 football.
-Honestly? I don't think I've ever really known how to answer that.
+Honestly? I've never known how to answer that. So this year, I just started filming.
 
-**[FIRST CLIPS — walking in, stadium, warmups]**
-Because to everyone else, he's [#NUMBER]. A name on a roster. A guy on TV.
-To me, he's still the kid who [CHILDHOOD MEMORY, e.g. "made me play quarterback in the backyard until it got dark"].
+**[TITLE: JUSTIN WILLIAMS · #19 · GEORGIA]**
 
-**[BUILD — first big plays]**
-This season I was in the stands for [X] games. [CITY], [CITY], [CITY]…
-Long drives. Early mornings. Cold bleachers.
+**[ARRIVING: tailgates, walking in, warmups]**
+To everybody in that stadium, he's number nineteen. A name on a roster. A guy on TV.
+To me, he's still my [big/little] brother. The kid who [CHILDHOOD MEMORY].
+The kid who [SECOND MEMORY, e.g. "slept in his cleats the night before his first game"].
+
+**[EARLY SEASON: first big plays]**
+This season, I made it to [X] games. [CITY], [CITY], [CITY].
+Long drives. Cold bleachers. Losing my voice by halftime.
 I'd do every mile again.
 
-**[MUSIC BUILDS — best plays, slow-mo]**
-There's a feeling you get when your brother's out there and the whole stadium is on its feet.
-Your heart's in your throat. You're screaming his name like he can hear you.
-And sometimes… I think he can.
+**[SECTION BREAK: quieter, close-ups, sideline]**
+There's a part of this nobody really talks about.
+When it's your brother out there, every hit, you hold your breath.
+You watch him get up before you watch the ball.
 
-**[QUIETER — sideline, after the game, hugs, family]**
-But the moments I'll remember most aren't on the scoreboard.
-It's finding him after the game. Win or lose. Seeing him look up into the crowd for us.
+**[MUSIC BUILDS: biggest plays, slow-mo]**
+And then he makes a play, and the whole place erupts…
+and for a second I'm not in the stands anymore. I'm right there with him.
+I'm screaming his name like he can hear me.
+And I swear, sometimes he does.
 
-**[CLOSE — final big play into end card]**
-Nobody sees the 5 a.m. workouts. The injuries. The years it took to get here.
-I did.
-So yeah — I'm proud of you, [NAME].
-Now go get the next one.
+**[POSTGAME: finding him, hugs, family]**
+But what I'll remember most isn't on the scoreboard.
+It's waiting by the tunnel after the game.
+Win or lose, he looks up into the crowd for us. Every time.
+
+**[REFLECTION: slower clips, the season in pieces]**
+People see the highlights. They don't see the 5 a.m. workouts.
+The injuries. The phone calls when it got hard.
+The years it took to get here.
+I did. We all did.
+
+**[CLOSE: final big play into end card]**
+So yeah, that's what it's like.
+It's the proudest, most nerve-wracking, best seat in the house.
+Proud of you, Justin. Go Dawgs.
+
+**[END CARD: JUSTIN WILLIAMS #19 · "From the stands, every Saturday."]**
 
 ---
 
 ### Recording tips
-- Record on your phone's Voice Memos in a closet or car (soft surfaces kill echo). Hold the phone about a hand's width from your mouth.
-- Talk like you're telling a friend, not reading. Pauses are good; I'll time the cuts to them.
-- Record each section as its own take if that's easier, and send them all over. I'll stitch them together.
+- Use your phone's Voice Memos in a closet or a parked car, where soft surfaces cut the echo. Hold the phone about a hand's width from your mouth.
+- Talk like you're telling a friend, not reading. Leave pauses between sections; I'll cut to them.
+- It's fine to record each section as a separate take. Send them all and I'll stitch them together.

@@ -3,7 +3,7 @@
 sheet of frames so the editor can see what happens. Writes analysis/report.json."""
 import json, subprocess, re, pathlib, sys
 root = pathlib.Path(__file__).resolve().parent.parent
-work, ana = root / "work", root / "analysis"; ana.mkdir(exist_ok=True)
+work, ana = root / "work" / "vertical", root / "analysis"; ana.mkdir(exist_ok=True)
 
 def dur(p):
     return float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",str(p)]).decode().strip() or 0)
