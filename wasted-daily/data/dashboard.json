@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-02T13:15:04+00:00",
+ "generated_at": "2026-12-03T13:14:34+00:00",
  "publish_mode": "auto",
  "media_hosting": false,
  "overview": {
-  "total_views": 14310.0,
-  "published": 189,
+  "total_views": 16167.0,
+  "published": 207,
   "followers_gained": 0
  },
  "channels": [
@@ -40,187 +40,655 @@
  "factory": {
   "sources": [
    {
-    "id": 290,
-    "title": "x",
-    "creator": "TypicalGamer",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 30.0,
-    "created_at": "2026-12-01T16:23:43+00:00"
-   },
-   {
-    "id": 289,
-    "title": "a30",
-    "creator": "NICKMERCS",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 30.0,
-    "created_at": "2026-12-01T16:23:41+00:00"
-   },
-   {
-    "id": 288,
-    "title": "fanum doom scrolling",
-    "creator": "Fanum",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 54.0,
-    "created_at": "2026-12-01T16:23:39+00:00"
-   },
-   {
-    "id": 287,
-    "title": "red-necks",
-    "creator": "Emiru",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 26.0,
-    "created_at": "2026-12-01T16:23:36+00:00"
-   },
-   {
-    "id": 286,
-    "title": "nick",
-    "creator": "NICKMERCS",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 30.0,
-    "created_at": "2026-12-01T16:23:35+00:00"
-   },
-   {
-    "id": 285,
-    "title": "Chat thinks it's big hahahaha",
-    "creator": "zackrawrr",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 23.0,
-    "created_at": "2026-12-01T16:23:32+00:00"
-   },
-   {
-    "id": 284,
-    "title": "pirate tokenn",
-    "creator": "TypicalGamer",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 30.0,
-    "created_at": "2026-12-01T16:23:31+00:00"
-   },
-   {
-    "id": 283,
-    "title": "what happened",
-    "creator": "LIRIK",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 60.0,
-    "created_at": "2026-12-01T16:23:29+00:00"
-   },
-   {
-    "id": 282,
-    "title": "where's Lucia?",
-    "creator": "Emiru",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 60.0,
-    "created_at": "2026-12-01T16:23:26+00:00"
-   },
-   {
-    "id": 281,
-    "title": "groin shots only",
-    "creator": "Loserfruit",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 26.0,
-    "created_at": "2026-12-01T16:23:24+00:00"
-   },
-   {
-    "id": 280,
-    "title": "Fanum and Kai discuss GTA 6 \ud83d\ude01",
-    "creator": "Fanum",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 56.0,
-    "created_at": "2026-12-01T16:23:22+00:00"
-   },
-   {
-    "id": 279,
-    "title": "Bike Bowling",
-    "creator": "moistcr1tikal",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 29.0,
-    "created_at": "2026-12-01T16:23:20+00:00"
-   },
-   {
-    "id": 278,
-    "title": "LMFAOOO",
-    "creator": "TypicalGamer",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 27.0,
-    "created_at": "2026-12-01T16:23:17+00:00"
-   },
-   {
-    "id": 277,
-    "title": "her face om",
+    "id": 329,
+    "title": "ptsd",
     "creator": "Valkyrae",
     "rights": "repost",
     "status": "processed",
-    "duration": 49.0,
-    "created_at": "2026-12-01T16:23:16+00:00"
-   },
-   {
-    "id": 276,
-    "title": "you're behind the glass, sir",
-    "creator": "Loserfruit",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 55.0,
-    "created_at": "2026-12-01T16:23:14+00:00"
-   },
-   {
-    "id": 275,
-    "title": "finale",
-    "creator": "Marlon",
-    "rights": "repost",
-    "status": "processed",
     "duration": 60.0,
-    "created_at": "2026-12-01T16:23:11+00:00"
+    "created_at": "2026-12-02T13:28:14+00:00"
    },
    {
-    "id": 274,
-    "title": "Jason jumping on the bed",
-    "creator": "shroud",
+    "id": 328,
+    "title": "14",
+    "creator": "PlaqueBoyMax",
     "rights": "repost",
     "status": "processed",
     "duration": 30.0,
-    "created_at": "2026-12-01T16:23:09+00:00"
+    "created_at": "2026-12-02T13:28:12+00:00"
    },
    {
-    "id": 273,
-    "title": "Agent reacts to Emily becoming friends with a gator.",
-    "creator": "Agent00",
+    "id": 327,
+    "title": ".",
+    "creator": "Valkyrae",
     "rights": "repost",
     "status": "processed",
-    "duration": 32.0,
-    "created_at": "2026-12-01T16:23:07+00:00"
+    "duration": 60.0,
+    "created_at": "2026-12-02T13:28:10+00:00"
    },
    {
-    "id": 272,
-    "title": "SHII JELLY THO\ud83d\ude0d",
-    "creator": "stableronaldo",
+    "id": 326,
+    "title": "pov Slime getting a scam call",
+    "creator": "Ludwig",
     "rights": "repost",
     "status": "processed",
-    "duration": 19.0,
-    "created_at": "2026-12-01T16:23:05+00:00"
+    "duration": 29.0,
+    "created_at": "2026-12-02T13:28:08+00:00"
    },
    {
-    "id": 271,
-    "title": "Lirik forgot it was Sunday",
-    "creator": "LIRIK",
+    "id": 325,
+    "title": "asmon like his new car",
+    "creator": "zackrawrr",
     "rights": "repost",
     "status": "processed",
-    "duration": 47.0,
-    "created_at": "2026-12-01T16:23:03+00:00"
+    "duration": 35.0,
+    "created_at": "2026-12-02T13:28:04+00:00"
+   },
+   {
+    "id": 324,
+    "title": "Non-lethal BTW",
+    "creator": "Ludwig",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 30.0,
+    "created_at": "2026-12-02T13:28:02+00:00"
+   },
+   {
+    "id": 323,
+    "title": ".",
+    "creator": "Valkyrae",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 60.0,
+    "created_at": "2026-12-02T13:27:59+00:00"
+   },
+   {
+    "id": 322,
+    "title": "w",
+    "creator": "Fanum",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 30.0,
+    "created_at": "2026-12-02T13:27:56+00:00"
+   },
+   {
+    "id": 321,
+    "title": "failed jump",
+    "creator": "Emiru",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 60.0,
+    "created_at": "2026-12-02T13:27:55+00:00"
+   },
+   {
+    "id": 320,
+    "title": "Double fail",
+    "creator": "Ludwig",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 33.0,
+    "created_at": "2026-12-02T13:27:52+00:00"
+   },
+   {
+    "id": 319,
+    "title": "bad ending",
+    "creator": "Marlon",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 50.0,
+    "created_at": "2026-12-02T13:27:50+00:00"
+   },
+   {
+    "id": 318,
+    "title": "Jason Sandwich",
+    "creator": "Ludwig",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 18.0,
+    "created_at": "2026-12-02T13:27:47+00:00"
+   },
+   {
+    "id": 317,
+    "title": "get a girl like her!",
+    "creator": "shroud",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 28.0,
+    "created_at": "2026-12-02T13:27:45+00:00"
+   },
+   {
+    "id": 316,
+    "title": "foot guy",
+    "creator": "NICKMERCS",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 30.0,
+    "created_at": "2026-12-02T13:27:43+00:00"
+   },
+   {
+    "id": 315,
+    "title": "W gta",
+    "creator": "Fanum",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 30.0,
+    "created_at": "2026-12-02T13:27:41+00:00"
+   },
+   {
+    "id": 314,
+    "title": "Pants, too",
+    "creator": "Emiru",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 60.0,
+    "created_at": "2026-12-02T13:27:39+00:00"
+   },
+   {
+    "id": 313,
+    "title": "Lacy finishes the game with the best ending",
+    "creator": "Lacy",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 30.0,
+    "created_at": "2026-12-02T13:27:37+00:00"
+   },
+   {
+    "id": 312,
+    "title": "begar clip",
+    "creator": "Lacy",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 28.0,
+    "created_at": "2026-12-02T13:27:35+00:00"
+   },
+   {
+    "id": 311,
+    "title": "kkkkkkk",
+    "creator": "KaiCenat",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 30.0,
+    "created_at": "2026-12-02T13:27:33+00:00"
+   },
+   {
+    "id": 310,
+    "title": "shocked",
+    "creator": "IShowSpeed",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 17.0,
+    "created_at": "2026-12-02T13:27:31+00:00"
    }
   ],
   "clips": [
+   {
+    "id": 470,
+    "source_id": 329,
+    "start": 0.0,
+    "end": 60.0,
+    "score": 361.0,
+    "reasons": "[\"twitch top clip\", \"views:361\"]",
+    "category": "streamer",
+    "hook": "ptsd",
+    "status": "rejected",
+    "created_at": "2026-12-02T13:28:14+00:00"
+   },
+   {
+    "id": 469,
+    "source_id": 328,
+    "start": 0.0,
+    "end": 30.0,
+    "score": 367.0,
+    "reasons": "[\"twitch top clip\", \"views:367\"]",
+    "category": "streamer",
+    "hook": "14",
+    "status": "rejected",
+    "created_at": "2026-12-02T13:28:12+00:00"
+   },
+   {
+    "id": 468,
+    "source_id": 327,
+    "start": 0.0,
+    "end": 60.0,
+    "score": 480.0,
+    "reasons": "[\"twitch top clip\", \"views:480\"]",
+    "category": "streamer",
+    "hook": ".",
+    "status": "rejected",
+    "created_at": "2026-12-02T13:28:10+00:00"
+   },
+   {
+    "id": 467,
+    "source_id": 326,
+    "start": 0.0,
+    "end": 29.0,
+    "score": 511.0,
+    "reasons": "[\"twitch top clip\", \"views:511\"]",
+    "category": "streamer",
+    "hook": "Ludwig got a scam call in GTA 6 \ud83d\ude2d",
+    "status": "scheduled",
+    "created_at": "2026-12-02T13:28:08+00:00"
+   },
+   {
+    "id": 466,
+    "source_id": 325,
+    "start": 0.0,
+    "end": 35.0,
+    "score": 603.0,
+    "reasons": "[\"twitch top clip\", \"views:603\"]",
+    "category": "streamer",
+    "hook": "Asmongold is in love with his new car \ud83d\ude2d",
+    "status": "scheduled",
+    "created_at": "2026-12-02T13:28:04+00:00"
+   },
+   {
+    "id": 465,
+    "source_id": 324,
+    "start": 0.0,
+    "end": 30.0,
+    "score": 691.0,
+    "reasons": "[\"twitch top clip\", \"views:691\"]",
+    "category": "streamer",
+    "hook": "Ludwig's beatdown was 'non-lethal btw' \ud83d\ude2d",
+    "status": "scheduled",
+    "created_at": "2026-12-02T13:28:02+00:00"
+   },
+   {
+    "id": 464,
+    "source_id": 323,
+    "start": 0.0,
+    "end": 60.0,
+    "score": 767.0,
+    "reasons": "[\"twitch top clip\", \"views:767\"]",
+    "category": "streamer",
+    "hook": ".",
+    "status": "rejected",
+    "created_at": "2026-12-02T13:27:59+00:00"
+   },
+   {
+    "id": 463,
+    "source_id": 322,
+    "start": 0.0,
+    "end": 30.0,
+    "score": 860.0,
+    "reasons": "[\"twitch top clip\", \"views:860\"]",
+    "category": "streamer",
+    "hook": "w",
+    "status": "rejected",
+    "created_at": "2026-12-02T13:27:56+00:00"
+   },
+   {
+    "id": 462,
+    "source_id": 321,
+    "start": 0.0,
+    "end": 60.0,
+    "score": 925.0,
+    "reasons": "[\"twitch top clip\", \"views:925\"]",
+    "category": "streamer",
+    "hook": "Emiru's jump did not go as planned \ud83d\udc80",
+    "status": "scheduled",
+    "created_at": "2026-12-02T13:27:55+00:00"
+   },
+   {
+    "id": 461,
+    "source_id": 320,
+    "start": 0.0,
+    "end": 33.0,
+    "score": 926.0,
+    "reasons": "[\"twitch top clip\", \"views:926\"]",
+    "category": "streamer",
+    "hook": "Ludwig's double fail in GTA 6 \ud83d\udc80",
+    "status": "scheduled",
+    "created_at": "2026-12-02T13:27:52+00:00"
+   },
+   {
+    "id": 460,
+    "source_id": 319,
+    "start": 0.0,
+    "end": 50.0,
+    "score": 1194.0,
+    "reasons": "[\"twitch top clip\", \"views:1194\"]",
+    "category": "streamer",
+    "hook": "bad ending",
+    "status": "rejected",
+    "created_at": "2026-12-02T13:27:50+00:00"
+   },
+   {
+    "id": 459,
+    "source_id": 318,
+    "start": 0.0,
+    "end": 18.0,
+    "score": 1238.0,
+    "reasons": "[\"twitch top clip\", \"views:1238\"]",
+    "category": "streamer",
+    "hook": "Ludwig made a 'Jason sandwich' \ud83d\ude2d",
+    "status": "scheduled",
+    "created_at": "2026-12-02T13:27:47+00:00"
+   },
+   {
+    "id": 458,
+    "source_id": 317,
+    "start": 0.0,
+    "end": 28.0,
+    "score": 1319.0,
+    "reasons": "[\"twitch top clip\", \"views:1319\"]",
+    "category": "streamer",
+    "hook": "get a girl like her!",
+    "status": "rejected",
+    "created_at": "2026-12-02T13:27:45+00:00"
+   },
+   {
+    "id": 457,
+    "source_id": 316,
+    "start": 0.0,
+    "end": 30.0,
+    "score": 1489.0,
+    "reasons": "[\"twitch top clip\", \"views:1489\"]",
+    "category": "streamer",
+    "hook": "foot guy",
+    "status": "rejected",
+    "created_at": "2026-12-02T13:27:43+00:00"
+   },
+   {
+    "id": 456,
+    "source_id": 315,
+    "start": 0.0,
+    "end": 30.0,
+    "score": 1496.0,
+    "reasons": "[\"twitch top clip\", \"views:1496\"]",
+    "category": "streamer",
+    "hook": "W gta",
+    "status": "rejected",
+    "created_at": "2026-12-02T13:27:41+00:00"
+   },
+   {
+    "id": 455,
+    "source_id": 314,
+    "start": 0.0,
+    "end": 60.0,
+    "score": 1513.0,
+    "reasons": "[\"twitch top clip\", \"views:1513\"]",
+    "category": "streamer",
+    "hook": "Pants, too",
+    "status": "rejected",
+    "created_at": "2026-12-02T13:27:39+00:00"
+   },
+   {
+    "id": 454,
+    "source_id": 313,
+    "start": 0.0,
+    "end": 30.0,
+    "score": 2500.0,
+    "reasons": "[\"twitch top clip\", \"views:2500\"]",
+    "category": "streamer",
+    "hook": "Lacy finishes the game with the best ending",
+    "status": "rejected",
+    "created_at": "2026-12-02T13:27:37+00:00"
+   },
+   {
+    "id": 453,
+    "source_id": 312,
+    "start": 0.0,
+    "end": 28.0,
+    "score": 3484.0,
+    "reasons": "[\"twitch top clip\", \"views:3484\"]",
+    "category": "streamer",
+    "hook": "begar clip",
+    "status": "rejected",
+    "created_at": "2026-12-02T13:27:35+00:00"
+   },
+   {
+    "id": 452,
+    "source_id": 311,
+    "start": 0.0,
+    "end": 30.0,
+    "score": 4141.0,
+    "reasons": "[\"twitch top clip\", \"views:4141\"]",
+    "category": "streamer",
+    "hook": "kkkkkkk",
+    "status": "rejected",
+    "created_at": "2026-12-02T13:27:33+00:00"
+   },
+   {
+    "id": 451,
+    "source_id": 310,
+    "start": 0.0,
+    "end": 17.0,
+    "score": 4903.0,
+    "reasons": "[\"twitch top clip\", \"views:4903\"]",
+    "category": "streamer",
+    "hook": "shocked",
+    "status": "rejected",
+    "created_at": "2026-12-02T13:27:31+00:00"
+   },
+   {
+    "id": 450,
+    "source_id": 309,
+    "start": 0.0,
+    "end": 24.0,
+    "score": 527.0,
+    "reasons": "[\"twitch top clip\", \"views:527\"]",
+    "category": "streamer",
+    "hook": "z",
+    "status": "rejected",
+    "created_at": "2026-12-02T13:16:25+00:00"
+   },
+   {
+    "id": 449,
+    "source_id": 308,
+    "start": 0.0,
+    "end": 60.0,
+    "score": 722.0,
+    "reasons": "[\"twitch top clip\", \"views:722\"]",
+    "category": "streamer",
+    "hook": "what an apartment (view)",
+    "status": "rejected",
+    "created_at": "2026-12-02T13:16:23+00:00"
+   },
+   {
+    "id": 448,
+    "source_id": 307,
+    "start": 0.0,
+    "end": 19.0,
+    "score": 803.0,
+    "reasons": "[\"twitch top clip\", \"views:803\"]",
+    "category": "streamer",
+    "hook": "Saved this for Sophie",
+    "status": "rejected",
+    "created_at": "2026-12-02T13:16:21+00:00"
+   },
+   {
+    "id": 447,
+    "source_id": 306,
+    "start": 0.0,
+    "end": 60.0,
+    "score": 880.0,
+    "reasons": "[\"twitch top clip\", \"views:880\"]",
+    "category": "streamer",
+    "hook": "Cohh about to become a ...star of some sort",
+    "status": "rejected",
+    "created_at": "2026-12-02T13:16:19+00:00"
+   },
+   {
+    "id": 446,
+    "source_id": 305,
+    "start": 0.0,
+    "end": 21.0,
+    "score": 881.0,
+    "reasons": "[\"twitch top clip\", \"views:881\"]",
+    "category": "streamer",
+    "hook": "Aint No Way",
+    "status": "rejected",
+    "created_at": "2026-12-02T13:16:15+00:00"
+   },
+   {
+    "id": 445,
+    "source_id": 304,
+    "start": 0.0,
+    "end": 60.0,
+    "score": 914.0,
+    "reasons": "[\"twitch top clip\", \"views:914\"]",
+    "category": "streamer",
+    "hook": "Jason finds the special yoga set",
+    "status": "rejected",
+    "created_at": "2026-12-02T13:16:13+00:00"
+   },
+   {
+    "id": 444,
+    "source_id": 303,
+    "start": 0.0,
+    "end": 30.0,
+    "score": 1197.0,
+    "reasons": "[\"twitch top clip\", \"views:1197\"]",
+    "category": "streamer",
+    "hook": "Fanum \u00b7 Grand Theft Auto VI",
+    "status": "rejected",
+    "created_at": "2026-12-02T13:16:10+00:00"
+   },
+   {
+    "id": 443,
+    "source_id": 302,
+    "start": 0.0,
+    "end": 60.0,
+    "score": 1208.0,
+    "reasons": "[\"twitch top clip\", \"views:1208\"]",
+    "category": "streamer",
+    "hook": "NickEh30 got the Breakup + Failed Penthouse Ending",
+    "status": "rejected",
+    "created_at": "2026-12-02T13:16:08+00:00"
+   },
+   {
+    "id": 442,
+    "source_id": 301,
+    "start": 0.0,
+    "end": 60.0,
+    "score": 1267.0,
+    "reasons": "[\"twitch top clip\", \"views:1267\"]",
+    "category": "streamer",
+    "hook": "CohhCarnage dropped in from the roof\u2026 and got wasted \ud83d\udc80",
+    "status": "scheduled",
+    "created_at": "2026-12-02T13:16:06+00:00"
+   },
+   {
+    "id": 441,
+    "source_id": 300,
+    "start": 0.0,
+    "end": 23.0,
+    "score": 1282.0,
+    "reasons": "[\"twitch top clip\", \"views:1282\"]",
+    "category": "streamer",
+    "hook": "Z",
+    "status": "rejected",
+    "created_at": "2026-12-02T13:16:04+00:00"
+   },
+   {
+    "id": 440,
+    "source_id": 299,
+    "start": 0.0,
+    "end": 47.0,
+    "score": 1510.0,
+    "reasons": "[\"twitch top clip\", \"views:1510\"]",
+    "category": "streamer",
+    "hook": "PSYCHO NICK",
+    "status": "rejected",
+    "created_at": "2026-12-02T13:16:01+00:00"
+   },
+   {
+    "id": 439,
+    "source_id": 298,
+    "start": 0.0,
+    "end": 60.0,
+    "score": 1783.0,
+    "reasons": "[\"twitch top clip\", \"views:1783\"]",
+    "category": "streamer",
+    "hook": "Cohh's Opinion on the Latest Twitch Drama.",
+    "status": "rejected",
+    "created_at": "2026-12-02T13:15:59+00:00"
+   },
+   {
+    "id": 438,
+    "source_id": 297,
+    "start": 0.0,
+    "end": 31.0,
+    "score": 2134.0,
+    "reasons": "[\"twitch top clip\", \"views:2134\"]",
+    "category": "streamer",
+    "hook": "family friendly gta6",
+    "status": "rejected",
+    "created_at": "2026-12-02T13:15:56+00:00"
+   },
+   {
+    "id": 437,
+    "source_id": 296,
+    "start": 0.0,
+    "end": 29.0,
+    "score": 2154.0,
+    "reasons": "[\"twitch top clip\", \"views:2154\"]",
+    "category": "streamer",
+    "hook": "NickEh30's 'most sane' GTA 6 moment \ud83d\ude2d",
+    "status": "scheduled",
+    "created_at": "2026-12-02T13:15:54+00:00"
+   },
+   {
+    "id": 436,
+    "source_id": 295,
+    "start": 0.0,
+    "end": 60.0,
+    "score": 2263.0,
+    "reasons": "[\"twitch top clip\", \"views:2263\"]",
+    "category": "streamer",
+    "hook": "Valid Crashout",
+    "status": "rejected",
+    "created_at": "2026-12-02T13:15:51+00:00"
+   },
+   {
+    "id": 435,
+    "source_id": 294,
+    "start": 0.0,
+    "end": 60.0,
+    "score": 8027.0,
+    "reasons": "[\"twitch top clip\", \"views:8027\"]",
+    "category": "streamer",
+    "hook": "CohhCarnage witnessed the most Florida Man moment in GTA 6 \ud83d\ude2d",
+    "status": "scheduled",
+    "created_at": "2026-12-02T13:15:49+00:00"
+   },
+   {
+    "id": 434,
+    "source_id": 293,
+    "start": 0.0,
+    "end": 36.0,
+    "score": 771.0,
+    "reasons": "[\"twitch top clip\", \"views:771\", \"topic:robbery\"]",
+    "category": "streamer",
+    "hook": "LuckyChamu called Yasmani for a bank vault job \ud83d\udcb0",
+    "status": "scheduled",
+    "created_at": "2026-12-02T13:15:25+00:00"
+   },
+   {
+    "id": 433,
+    "source_id": 292,
+    "start": 0.0,
+    "end": 59.0,
+    "score": 999.0,
+    "reasons": "[\"twitch top clip\", \"views:999\", \"topic:robbery\"]",
+    "category": "streamer",
+    "hook": "shroud pulled off the easiest robbery of the century \ud83d\udcb0\ud83d\ude2d",
+    "status": "rejected",
+    "created_at": "2026-12-02T13:15:23+00:00"
+   },
+   {
+    "id": 432,
+    "source_id": 291,
+    "start": 0.0,
+    "end": 21.0,
+    "score": 1006.0,
+    "reasons": "[\"twitch top clip\", \"views:1006\", \"topic:robbery\"]",
+    "category": "streamer",
+    "hook": "BanksAtkin found a bank robbery glitch in GTA 6 \ud83d\udcb0\ud83d\ude2d",
+    "status": "scheduled",
+    "created_at": "2026-12-02T13:15:19+00:00"
+   },
    {
     "id": 431,
     "source_id": 290,
@@ -352,480 +820,12 @@
     "hook": "Fanum and Kai discuss GTA 6 \ud83d\ude01",
     "status": "rejected",
     "created_at": "2026-12-01T16:23:22+00:00"
-   },
-   {
-    "id": 420,
-    "source_id": 279,
-    "start": 0.0,
-    "end": 29.0,
-    "score": 3036.0,
-    "reasons": "[\"twitch top clip\", \"views:3036\"]",
-    "category": "streamer",
-    "hook": "MoistCr1TiKaL invented bike bowling in GTA 6 \ud83c\udfb3\ud83d\ude2d",
-    "status": "rejected",
-    "created_at": "2026-12-01T16:23:20+00:00"
-   },
-   {
-    "id": 419,
-    "source_id": 278,
-    "start": 0.0,
-    "end": 27.0,
-    "score": 3299.0,
-    "reasons": "[\"twitch top clip\", \"views:3299\"]",
-    "category": "streamer",
-    "hook": "LMFAOOO",
-    "status": "rejected",
-    "created_at": "2026-12-01T16:23:17+00:00"
-   },
-   {
-    "id": 418,
-    "source_id": 277,
-    "start": 0.0,
-    "end": 49.0,
-    "score": 3307.0,
-    "reasons": "[\"twitch top clip\", \"views:3307\"]",
-    "category": "streamer",
-    "hook": "her face om",
-    "status": "rejected",
-    "created_at": "2026-12-01T16:23:16+00:00"
-   },
-   {
-    "id": 417,
-    "source_id": 276,
-    "start": 0.0,
-    "end": 55.0,
-    "score": 3327.0,
-    "reasons": "[\"twitch top clip\", \"views:3327\"]",
-    "category": "streamer",
-    "hook": "Loserfruit: 'you're behind the glass, sir' \ud83d\ude2d",
-    "status": "scheduled",
-    "created_at": "2026-12-01T16:23:14+00:00"
-   },
-   {
-    "id": 416,
-    "source_id": 275,
-    "start": 0.0,
-    "end": 60.0,
-    "score": 3489.0,
-    "reasons": "[\"twitch top clip\", \"views:3489\"]",
-    "category": "streamer",
-    "hook": "finale",
-    "status": "rejected",
-    "created_at": "2026-12-01T16:23:11+00:00"
-   },
-   {
-    "id": 415,
-    "source_id": 274,
-    "start": 0.0,
-    "end": 30.0,
-    "score": 3528.0,
-    "reasons": "[\"twitch top clip\", \"views:3528\"]",
-    "category": "streamer",
-    "hook": "Jason jumping on the bed",
-    "status": "rejected",
-    "created_at": "2026-12-01T16:23:09+00:00"
-   },
-   {
-    "id": 414,
-    "source_id": 273,
-    "start": 0.0,
-    "end": 32.0,
-    "score": 3690.0,
-    "reasons": "[\"twitch top clip\", \"views:3690\"]",
-    "category": "streamer",
-    "hook": "Emily made friends with a gator in GTA 6 \ud83d\udc0a\ud83d\ude2d",
-    "status": "scheduled",
-    "created_at": "2026-12-01T16:23:07+00:00"
-   },
-   {
-    "id": 413,
-    "source_id": 272,
-    "start": 0.0,
-    "end": 19.0,
-    "score": 3700.0,
-    "reasons": "[\"twitch top clip\", \"views:3700\"]",
-    "category": "streamer",
-    "hook": "SHII JELLY THO\ud83d\ude0d",
-    "status": "rejected",
-    "created_at": "2026-12-01T16:23:05+00:00"
-   },
-   {
-    "id": 412,
-    "source_id": 271,
-    "start": 0.0,
-    "end": 47.0,
-    "score": 3726.0,
-    "reasons": "[\"twitch top clip\", \"views:3726\"]",
-    "category": "streamer",
-    "hook": "Lirik forgot it was Sunday",
-    "status": "rejected",
-    "created_at": "2026-12-01T16:23:03+00:00"
-   },
-   {
-    "id": 411,
-    "source_id": 270,
-    "start": 0.0,
-    "end": 39.0,
-    "score": 3813.0,
-    "reasons": "[\"twitch top clip\", \"views:3813\"]",
-    "category": "streamer",
-    "hook": "Emily said her goodbyes to the car\u2026 way too soon \ud83d\ude2d",
-    "status": "scheduled",
-    "created_at": "2026-12-01T16:23:01+00:00"
-   },
-   {
-    "id": 410,
-    "source_id": 269,
-    "start": 0.0,
-    "end": 39.0,
-    "score": 4170.0,
-    "reasons": "[\"twitch top clip\", \"views:4170\"]",
-    "category": "streamer",
-    "hook": "after gym workout (NSFW)",
-    "status": "rejected",
-    "created_at": "2026-12-01T16:22:58+00:00"
-   },
-   {
-    "id": 409,
-    "source_id": 268,
-    "start": 0.0,
-    "end": 27.0,
-    "score": 4185.0,
-    "reasons": "[\"twitch top clip\", \"views:4185\"]",
-    "category": "streamer",
-    "hook": "LIRIK found a Lambo in GTA 6\u2026 and it would not start \ud83d\ude2d",
-    "status": "rejected",
-    "created_at": "2026-12-01T16:22:57+00:00"
-   },
-   {
-    "id": 408,
-    "source_id": 267,
-    "start": 0.0,
-    "end": 32.0,
-    "score": 4257.0,
-    "reasons": "[\"twitch top clip\", \"views:4257\"]",
-    "category": "streamer",
-    "hook": "MoistCr1TiKaL does not negotiate with terrorists \ud83d\ude2d",
-    "status": "rejected",
-    "created_at": "2026-12-01T16:22:54+00:00"
-   },
-   {
-    "id": 407,
-    "source_id": 266,
-    "start": 0.0,
-    "end": 60.0,
-    "score": 5064.0,
-    "reasons": "[\"twitch top clip\", \"views:5064\"]",
-    "category": "streamer",
-    "hook": "lacy gets good ending",
-    "status": "rejected",
-    "created_at": "2026-12-01T16:22:52+00:00"
-   },
-   {
-    "id": 406,
-    "source_id": 265,
-    "start": 0.0,
-    "end": 35.0,
-    "score": 9807.0,
-    "reasons": "[\"twitch top clip\", \"views:9807\"]",
-    "category": "streamer",
-    "hook": "xQc's reaction",
-    "status": "rejected",
-    "created_at": "2026-12-01T16:22:49+00:00"
-   },
-   {
-    "id": 405,
-    "source_id": 264,
-    "start": 0.0,
-    "end": 60.0,
-    "score": 10474.0,
-    "reasons": "[\"twitch top clip\", \"views:10474\"]",
-    "category": "streamer",
-    "hook": "\ud83e\udda9GTA 6 PLAYTHROUGH\ud83e\udda960 FPS GAMEPLAY\ud83e\udda9I LIKE THE GAME\ud83e\udda9SHUT UP\ud83e\udda9EXCLUSIVE BADGE\ud83e\udda9GOOD VIBES\ud83e\udda9[twitter/insta stableronaldo] !sub !com !ultra",
-    "status": "rejected",
-    "created_at": "2026-12-01T16:22:47+00:00"
-   },
-   {
-    "id": 404,
-    "source_id": 263,
-    "start": 0.0,
-    "end": 30.0,
-    "score": 11138.0,
-    "reasons": "[\"twitch top clip\", \"views:11138\"]",
-    "category": "streamer",
-    "hook": "bad ending",
-    "status": "rejected",
-    "created_at": "2026-12-01T16:22:45+00:00"
-   },
-   {
-    "id": 403,
-    "source_id": 262,
-    "start": 0.0,
-    "end": 34.0,
-    "score": 3173.0,
-    "reasons": "[\"twitch top clip\", \"views:3173\"]",
-    "category": "streamer",
-    "hook": "The end left Speed speechless",
-    "status": "rejected",
-    "created_at": "2026-12-01T16:22:43+00:00"
-   },
-   {
-    "id": 402,
-    "source_id": 261,
-    "start": 0.0,
-    "end": 30.0,
-    "score": 19721.0,
-    "reasons": "[\"twitch top clip\", \"views:19721\"]",
-    "category": "streamer",
-    "hook": "bro's cant believed what he just saw",
-    "status": "rejected",
-    "created_at": "2026-12-01T16:22:41+00:00"
-   },
-   {
-    "id": 401,
-    "source_id": 260,
-    "start": 0.0,
-    "end": 59.0,
-    "score": 5354.0,
-    "reasons": "[\"twitch top clip\", \"views:5354\"]",
-    "category": "streamer",
-    "hook": "in game store (extra context before)",
-    "status": "rejected",
-    "created_at": "2026-12-01T16:08:57+00:00"
-   },
-   {
-    "id": 400,
-    "source_id": 259,
-    "start": 0.0,
-    "end": 25.0,
-    "score": 6289.0,
-    "reasons": "[\"twitch top clip\", \"views:6289\"]",
-    "category": "streamer",
-    "hook": "\"Nick Eh 30 Classic\"",
-    "status": "rejected",
-    "created_at": "2026-12-01T16:08:53+00:00"
-   },
-   {
-    "id": 399,
-    "source_id": 258,
-    "start": 0.0,
-    "end": 24.0,
-    "score": 6399.0,
-    "reasons": "[\"twitch top clip\", \"views:6399\"]",
-    "category": "streamer",
-    "hook": "Ludwig assaulted the barber over a haircut \ud83d\ude2d",
-    "status": "scheduled",
-    "created_at": "2026-12-01T16:08:50+00:00"
-   },
-   {
-    "id": 398,
-    "source_id": 257,
-    "start": 0.0,
-    "end": 30.0,
-    "score": 6518.0,
-    "reasons": "[\"twitch top clip\", \"views:6518\", \"topic:robbery\"]",
-    "category": "streamer",
-    "hook": "Fanum cracked the bank vault\u2026 then it went sideways \ud83d\ude2d",
-    "status": "scheduled",
-    "created_at": "2026-12-01T16:08:48+00:00"
-   },
-   {
-    "id": 397,
-    "source_id": 256,
-    "start": 0.0,
-    "end": 50.0,
-    "score": 6799.0,
-    "reasons": "[\"twitch top clip\", \"views:6799\"]",
-    "category": "streamer",
-    "hook": "how",
-    "status": "rejected",
-    "created_at": "2026-12-01T16:08:46+00:00"
-   },
-   {
-    "id": 396,
-    "source_id": 255,
-    "start": 0.0,
-    "end": 30.0,
-    "score": 7174.0,
-    "reasons": "[\"twitch top clip\", \"views:7174\"]",
-    "category": "streamer",
-    "hook": "mayhem",
-    "status": "rejected",
-    "created_at": "2026-12-01T16:08:43+00:00"
-   },
-   {
-    "id": 395,
-    "source_id": 254,
-    "start": 0.0,
-    "end": 60.0,
-    "score": 7314.0,
-    "reasons": "[\"twitch top clip\", \"views:7314\"]",
-    "category": "streamer",
-    "hook": "lucia is a baddie",
-    "status": "rejected",
-    "created_at": "2026-12-01T16:08:41+00:00"
-   },
-   {
-    "id": 394,
-    "source_id": 253,
-    "start": 0.0,
-    "end": 30.0,
-    "score": 7365.0,
-    "reasons": "[\"twitch top clip\", \"views:7365\"]",
-    "category": "streamer",
-    "hook": "MoistCr1TiKaL: 'he went out the back!!' \ud83d\ude2d",
-    "status": "rejected",
-    "created_at": "2026-12-01T16:08:38+00:00"
-   },
-   {
-    "id": 393,
-    "source_id": 252,
-    "start": 0.0,
-    "end": 30.0,
-    "score": 7616.0,
-    "reasons": "[\"twitch top clip\", \"views:7616\"]",
-    "category": "streamer",
-    "hook": "pirate token in gta 6",
-    "status": "rejected",
-    "created_at": "2026-12-01T16:08:36+00:00"
-   },
-   {
-    "id": 392,
-    "source_id": 251,
-    "start": 0.0,
-    "end": 30.0,
-    "score": 7853.0,
-    "reasons": "[\"twitch top clip\", \"views:7853\"]",
-    "category": "streamer",
-    "hook": "disgusting",
-    "status": "rejected",
-    "created_at": "2026-12-01T16:08:33+00:00"
-   },
-   {
-    "id": 391,
-    "source_id": 250,
-    "start": 0.0,
-    "end": 42.0,
-    "score": 8108.0,
-    "reasons": "[\"twitch top clip\", \"views:8108\"]",
-    "category": "streamer",
-    "hook": "GTA 6 is a well made game",
-    "status": "rejected",
-    "created_at": "2026-12-01T16:08:31+00:00"
-   },
-   {
-    "id": 390,
-    "source_id": 249,
-    "start": 0.0,
-    "end": 60.0,
-    "score": 9409.0,
-    "reasons": "[\"twitch top clip\", \"views:9409\"]",
-    "category": "streamer",
-    "hook": "GTA NPCs",
-    "status": "rejected",
-    "created_at": "2026-12-01T16:08:29+00:00"
-   },
-   {
-    "id": 389,
-    "source_id": 248,
-    "start": 0.0,
-    "end": 29.0,
-    "score": 10306.0,
-    "reasons": "[\"twitch top clip\", \"views:10306\"]",
-    "category": "streamer",
-    "hook": "family friendly btw",
-    "status": "rejected",
-    "created_at": "2026-12-01T16:08:27+00:00"
-   },
-   {
-    "id": 388,
-    "source_id": 247,
-    "start": 0.0,
-    "end": 20.0,
-    "score": 10752.0,
-    "reasons": "[\"twitch top clip\", \"views:10752\"]",
-    "category": "streamer",
-    "hook": "Nicks having too much fun",
-    "status": "rejected",
-    "created_at": "2026-12-01T16:08:25+00:00"
-   },
-   {
-    "id": 387,
-    "source_id": 246,
-    "start": 0.0,
-    "end": 31.0,
-    "score": 11530.0,
-    "reasons": "[\"twitch top clip\", \"views:11530\"]",
-    "category": "streamer",
-    "hook": "really nice car",
-    "status": "rejected",
-    "created_at": "2026-12-01T16:08:23+00:00"
-   },
-   {
-    "id": 386,
-    "source_id": 245,
-    "start": 0.0,
-    "end": 20.0,
-    "score": 18623.0,
-    "reasons": "[\"twitch top clip\", \"views:18623\"]",
-    "category": "streamer",
-    "hook": "NickEh30's beach stunt was 'EHHMAZING' \ud83d\ude2d",
-    "status": "scheduled",
-    "created_at": "2026-12-01T16:08:20+00:00"
-   },
-   {
-    "id": 385,
-    "source_id": 244,
-    "start": 0.0,
-    "end": 13.0,
-    "score": 20705.0,
-    "reasons": "[\"twitch top clip\", \"views:20705\"]",
-    "category": "streamer",
-    "hook": "NOT FAMILY FRIENDLY",
-    "status": "rejected",
-    "created_at": "2026-12-01T16:08:18+00:00"
-   },
-   {
-    "id": 384,
-    "source_id": 243,
-    "start": 0.0,
-    "end": 60.0,
-    "score": 21082.0,
-    "reasons": "[\"twitch top clip\", \"views:21082\"]",
-    "category": "streamer",
-    "hook": "Ludwig found a side hustle: insurance fraud \ud83d\ude2d",
-    "status": "scheduled",
-    "created_at": "2026-12-01T16:08:16+00:00"
-   },
-   {
-    "id": 383,
-    "source_id": 242,
-    "start": 0.0,
-    "end": 60.0,
-    "score": 29651.0,
-    "reasons": "[\"twitch top clip\", \"views:29651\"]",
-    "category": "streamer",
-    "hook": "Charlie Getting Handsy",
-    "status": "rejected",
-    "created_at": "2026-12-01T16:08:13+00:00"
-   },
-   {
-    "id": 382,
-    "source_id": 241,
-    "start": 0.0,
-    "end": 60.0,
-    "score": 31763.0,
-    "reasons": "[\"twitch top clip\", \"views:31763\"]",
-    "category": "streamer",
-    "hook": "CohhCarnage figured out the GTA 6 UFO Easter egg \ud83d\udc7d",
-    "status": "scheduled",
-    "created_at": "2026-12-01T16:08:11+00:00"
    }
   ],
   "counts": {
    "held": 56,
-   "rejected": 307,
-   "scheduled": 68
+   "rejected": 335,
+   "scheduled": 79
   }
  },
  "growth": {
@@ -848,7 +848,7 @@
     "saves": null,
     "follows": null,
     "avg_watch_sec": 16.13,
-    "hours_after": 71.23204645972221
+    "hours_after": 95.22365092416668
    },
    {
     "post_id": 168,
@@ -871,6 +871,26 @@
     "hours_after": 140.76665062527778
    },
    {
+    "post_id": 237,
+    "platform": "tiktok",
+    "due_at": "2026-12-02T03:00:00Z",
+    "sent_at": "2026-12-02T03:02:37.411Z",
+    "external_link": "https://www.tiktok.com/@wasteddailyclips8/video/7714536297615904013?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+    "clip_id": 384,
+    "category": "streamer",
+    "hook": "Ludwig found a side hustle: insurance fraud \ud83d\ude2d",
+    "length": 60.0,
+    "views": 826.0,
+    "reach": 0.0,
+    "likes": null,
+    "comments": 0.0,
+    "shares": 0.0,
+    "saves": null,
+    "follows": null,
+    "avg_watch_sec": 15.35,
+    "hours_after": 34.198916599722224
+   },
+   {
     "post_id": 216,
     "platform": "tiktok",
     "due_at": "2026-11-30T14:00:00Z",
@@ -881,14 +901,14 @@
     "hook": "Loserfruit's first jewelry store robbery in GTA 6 \ud83d\ude2d",
     "length": 60.0,
     "views": 815.0,
-    "reach": 628.0,
+    "reach": 781.0,
     "likes": null,
     "comments": 0.0,
     "shares": 0.0,
     "saves": null,
     "follows": null,
     "avg_watch_sec": 19.06,
-    "hours_after": 47.191200889166666
+    "hours_after": 71.18280534916667
    },
    {
     "post_id": 20,
@@ -951,6 +971,26 @@
     "hours_after": 114.2058887338889
    },
    {
+    "post_id": 243,
+    "platform": "tiktok",
+    "due_at": "2026-12-02T16:30:00Z",
+    "sent_at": "2026-12-02T16:32:42.421Z",
+    "external_link": "https://tiktok.com/@wasteddailyclips8/video/7714745269069384974",
+    "clip_id": 399,
+    "category": "streamer",
+    "hook": "Ludwig assaulted the barber over a haircut \ud83d\ude2d",
+    "length": 24.0,
+    "views": 437.0,
+    "reach": 0.0,
+    "likes": null,
+    "comments": 0.0,
+    "shares": 0.0,
+    "saves": null,
+    "follows": null,
+    "avg_watch_sec": 8.44,
+    "hours_after": 20.69752488972222
+   },
+   {
     "post_id": 135,
     "platform": "tiktok",
     "due_at": "2026-11-22T19:00:00Z",
@@ -971,70 +1011,30 @@
     "hours_after": 90.20280703416667
    },
    {
-    "post_id": 201,
+    "post_id": 252,
     "platform": "tiktok",
-    "due_at": "2026-11-27T16:30:00Z",
-    "sent_at": "2026-11-27T16:31:20.531Z",
-    "external_link": "https://www.tiktok.com/@wasteddailyclips8/video/7712889431270706445?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-    "clip_id": 347,
+    "due_at": "2026-12-03T00:30:00Z",
+    "sent_at": "2026-12-03T00:32:19.898Z",
+    "external_link": "https://tiktok.com/@wasteddailyclips8/video/7714868576951291150",
+    "clip_id": 417,
     "category": "streamer",
-    "hook": "CaseOh's ride got heated real quick \ud83d\ude2d",
-    "length": 60.0,
-    "views": 359.0,
-    "reach": 343.0,
-    "likes": null,
-    "comments": 0.0,
-    "shares": 0.0,
-    "saves": null,
-    "follows": null,
-    "avg_watch_sec": 10.4,
-    "hours_after": 116.72866792111111
-   },
-   {
-    "post_id": 237,
-    "platform": "tiktok",
-    "due_at": "2026-12-02T03:00:00Z",
-    "sent_at": "2026-12-02T03:02:37.411Z",
-    "external_link": "https://www.tiktok.com/@wasteddailyclips8/video/7714536297615904013?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-    "clip_id": 384,
-    "category": "streamer",
-    "hook": "Ludwig found a side hustle: insurance fraud \ud83d\ude2d",
-    "length": 60.0,
-    "views": 340.0,
+    "hook": "Loserfruit: 'you're behind the glass, sir' \ud83d\ude2d",
+    "length": 55.0,
+    "views": 396.0,
     "reach": 0.0,
     "likes": null,
     "comments": 0.0,
     "shares": 0.0,
     "saves": null,
     "follows": null,
-    "avg_watch_sec": 14.66,
-    "hours_after": 10.207311884166668
-   },
-   {
-    "post_id": 186,
-    "platform": "tiktok",
-    "due_at": "2026-11-26T14:00:00Z",
-    "sent_at": "2026-11-26T14:01:35.343Z",
-    "external_link": "https://www.tiktok.com/@wasteddailyclips8/video/7712479560444562701?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-    "clip_id": 326,
-    "category": "streamer",
-    "hook": "Speed spotted a UFO in GTA 6 \ud83d\ude2d",
-    "length": 30.0,
-    "views": 333.0,
-    "reach": 325.0,
-    "likes": null,
-    "comments": 0.0,
-    "shares": 0.0,
-    "saves": null,
-    "follows": null,
-    "avg_watch_sec": 6.11,
-    "hours_after": 119.25360890500001
+    "avg_watch_sec": 15.14,
+    "hours_after": 12.703781180555556
    }
   ],
   "recommendations": [
    "Double down on 'rp' (median 409 views vs overall 74).",
    "Cut or rework 'gta6' (median 8 views).",
-   "Retention: \u226415s clips keep 59% watched vs 27% for longer clips. Trim harder.",
+   "Retention: \u226415s clips keep 59% watched vs 28% for longer clips. Trim harder.",
    "Best posting hour so far: 22:00 ET. Test moving a weak slot there."
   ]
  },
@@ -1055,6 +1055,174 @@
  },
  "automation": {
   "events": [
+   {
+    "at": "2026-12-03T13:14:33+00:00",
+    "level": "info",
+    "agent": "metrics",
+    "message": "Pulled metrics for 50 post(s)"
+   },
+   {
+    "at": "2026-12-03T13:14:32+00:00",
+    "level": "warn",
+    "agent": "publish",
+    "message": "Nothing to queue (no approved clips with a public video URL)"
+   },
+   {
+    "at": "2026-12-02T13:37:39+00:00",
+    "level": "info",
+    "agent": "publish",
+    "message": "Queued 18 post(s) in mode=auto"
+   },
+   {
+    "at": "2026-12-02T13:37:23+00:00",
+    "level": "info",
+    "agent": "publish",
+    "message": "GTA 6 first: released slots from clips [] for 6 waiting GTA 6 clip(s)"
+   },
+   {
+    "at": "2026-12-02T13:37:03+00:00",
+    "level": "info",
+    "agent": "house",
+    "message": "House-format renders: [459, 461, 462, 465, 466, 467]"
+   },
+   {
+    "at": "2026-12-02T13:28:50+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Rejected clips [451, 452, 453, 454, 455, 456, 457, 458, 460, 463, 464, 468, 469, 470]"
+   },
+   {
+    "at": "2026-12-02T13:28:49+00:00",
+    "level": "info",
+    "agent": "approval",
+    "message": "Approved clips [459, 461, 462, 465, 466, 467]"
+   },
+   {
+    "at": "2026-12-02T13:28:49+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Clip 462 hook -> Emiru's jump did not go as planned \ud83d\udc80"
+   },
+   {
+    "at": "2026-12-02T13:28:49+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Clip 467 hook -> Ludwig got a scam call in GTA 6 \ud83d\ude2d"
+   },
+   {
+    "at": "2026-12-02T13:28:49+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Clip 466 hook -> Asmongold is in love with his new car \ud83d\ude2d"
+   },
+   {
+    "at": "2026-12-02T13:28:49+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Clip 465 hook -> Ludwig's beatdown was 'non-lethal btw' \ud83d\ude2d"
+   },
+   {
+    "at": "2026-12-02T13:28:48+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Clip 459 hook -> Ludwig made a 'Jason sandwich' \ud83d\ude2d"
+   },
+   {
+    "at": "2026-12-02T13:28:48+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Clip 461 hook -> Ludwig's double fail in GTA 6 \ud83d\udc80"
+   },
+   {
+    "at": "2026-12-02T13:28:14+00:00",
+    "level": "info",
+    "agent": "twitch",
+    "message": "Downloaded 20 Twitch clip(s) for review (no OpusClip credits)"
+   },
+   {
+    "at": "2026-12-02T13:27:07+00:00",
+    "level": "info",
+    "agent": "publish",
+    "message": "Queued 15 post(s) in mode=auto"
+   },
+   {
+    "at": "2026-12-02T13:26:55+00:00",
+    "level": "info",
+    "agent": "publish",
+    "message": "GTA 6 first: released slots from clips [] for 5 waiting GTA 6 clip(s)"
+   },
+   {
+    "at": "2026-12-02T13:26:55+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Rejected clips [433]"
+   },
+   {
+    "at": "2026-12-02T13:26:38+00:00",
+    "level": "info",
+    "agent": "house",
+    "message": "House-format renders: [432, 433, 434, 435, 437, 442]"
+   },
+   {
+    "at": "2026-12-02T13:16:59+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Rejected clips [436, 438, 439, 440, 441, 443, 444, 445, 446, 447, 448, 449, 450]"
+   },
+   {
+    "at": "2026-12-02T13:16:59+00:00",
+    "level": "info",
+    "agent": "approval",
+    "message": "Approved clips [432, 433, 434, 435, 437, 442]"
+   },
+   {
+    "at": "2026-12-02T13:16:59+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Clip 442 hook -> CohhCarnage dropped in from the roof\u2026 and got wasted \ud83d\udc80"
+   },
+   {
+    "at": "2026-12-02T13:16:59+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Clip 437 hook -> NickEh30's 'most sane' GTA 6 moment \ud83d\ude2d"
+   },
+   {
+    "at": "2026-12-02T13:16:59+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Clip 435 hook -> CohhCarnage witnessed the most Florida Man moment in GTA 6 \ud83d\ude2d"
+   },
+   {
+    "at": "2026-12-02T13:16:59+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Clip 434 hook -> LuckyChamu called Yasmani for a bank vault job \ud83d\udcb0"
+   },
+   {
+    "at": "2026-12-02T13:16:58+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Clip 433 hook -> shroud pulled off the easiest robbery of the century \ud83d\udcb0\ud83d\ude2d"
+   },
+   {
+    "at": "2026-12-02T13:16:58+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Clip 432 hook -> BanksAtkin found a bank robbery glitch in GTA 6 \ud83d\udcb0\ud83d\ude2d"
+   },
+   {
+    "at": "2026-12-02T13:16:25+00:00",
+    "level": "info",
+    "agent": "twitch",
+    "message": "Downloaded 16 Twitch clip(s) for review (no OpusClip credits)"
+   },
+   {
+    "at": "2026-12-02T13:15:25+00:00",
+    "level": "info",
+    "agent": "twitch",
+    "message": "Downloaded 3 Twitch clip(s) for review (no OpusClip credits)"
+   },
    {
     "at": "2026-12-02T13:15:03+00:00",
     "level": "info",
@@ -1126,174 +1294,6 @@
     "level": "info",
     "agent": "editor",
     "message": "Clip 417 hook -> Loserfruit: 'you're behind the glass, sir' \ud83d\ude2d"
-   },
-   {
-    "at": "2026-12-01T16:24:30+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Clip 414 hook -> Emily made friends with a gator in GTA 6 \ud83d\udc0a\ud83d\ude2d"
-   },
-   {
-    "at": "2026-12-01T16:24:30+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Clip 411 hook -> Agent00 reacts to Emily speaking way too soon \ud83d\ude2d"
-   },
-   {
-    "at": "2026-12-01T16:24:29+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Clip 409 hook -> LIRIK found a Lambo in GTA 6\u2026 and it would not start \ud83d\ude2d"
-   },
-   {
-    "at": "2026-12-01T16:24:29+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Clip 408 hook -> MoistCr1TiKaL does not negotiate with terrorists \ud83d\ude2d"
-   },
-   {
-    "at": "2026-12-01T16:23:43+00:00",
-    "level": "info",
-    "agent": "twitch",
-    "message": "Downloaded 30 Twitch clip(s) for review (no OpusClip credits)"
-   },
-   {
-    "at": "2026-12-01T16:21:56+00:00",
-    "level": "info",
-    "agent": "publish",
-    "message": "Queued 18 post(s) in mode=auto"
-   },
-   {
-    "at": "2026-12-01T16:21:42+00:00",
-    "level": "info",
-    "agent": "publish",
-    "message": "GTA 6 first: released slots from clips [] for 6 waiting GTA 6 clip(s)"
-   },
-   {
-    "at": "2026-12-01T16:21:41+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Rejected clips [381, 394]"
-   },
-   {
-    "at": "2026-12-01T16:20:48+00:00",
-    "level": "info",
-    "agent": "house",
-    "message": "House-format renders: [380, 381, 382, 384, 386, 394, 398, 399]"
-   },
-   {
-    "at": "2026-12-01T16:09:57+00:00",
-    "level": "info",
-    "agent": "house",
-    "message": "Clip 377 rejected: no stable facecam for the split layout"
-   },
-   {
-    "at": "2026-12-01T16:09:49+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Rejected clips [378, 379, 383, 385, 387, 388, 389, 390, 391, 392, 393, 395, 396, 397, 400, 401]"
-   },
-   {
-    "at": "2026-12-01T16:09:49+00:00",
-    "level": "info",
-    "agent": "approval",
-    "message": "Approved clips [377, 398, 380, 381, 382, 384, 386, 394, 399]"
-   },
-   {
-    "at": "2026-12-01T16:09:49+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Clip 399 hook -> Ludwig assaulted the barber over a haircut \ud83d\ude2d"
-   },
-   {
-    "at": "2026-12-01T16:09:48+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Clip 394 hook -> MoistCr1TiKaL: 'he went out the back!!' \ud83d\ude2d"
-   },
-   {
-    "at": "2026-12-01T16:09:48+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Clip 386 hook -> NickEh30's beach stunt was 'EHHMAZING' \ud83d\ude2d"
-   },
-   {
-    "at": "2026-12-01T16:09:48+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Clip 384 hook -> Ludwig found a side hustle: insurance fraud \ud83d\ude2d"
-   },
-   {
-    "at": "2026-12-01T16:09:48+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Clip 382 hook -> CohhCarnage figured out the GTA 6 UFO Easter egg \ud83d\udc7d"
-   },
-   {
-    "at": "2026-12-01T16:09:47+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Clip 381 hook -> LIRIK and the most perfectly timed NPC line ever \ud83d\ude2d"
-   },
-   {
-    "at": "2026-12-01T16:09:47+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Clip 380 hook -> NickEh30 went full psycho in GTA 6 \ud83d\ude2d"
-   },
-   {
-    "at": "2026-12-01T16:09:47+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Clip 398 hook -> Fanum cracked the bank vault\u2026 then it went sideways \ud83d\ude2d"
-   },
-   {
-    "at": "2026-12-01T16:09:47+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Clip 377 hook -> TypicalGamer's first heist in GTA 6 \ud83d\ude2d"
-   },
-   {
-    "at": "2026-12-01T16:08:57+00:00",
-    "level": "info",
-    "agent": "twitch",
-    "message": "Downloaded 24 Twitch clip(s) for review (no OpusClip credits)"
-   },
-   {
-    "at": "2026-12-01T16:07:35+00:00",
-    "level": "info",
-    "agent": "twitch",
-    "message": "Downloaded 1 Twitch clip(s) for review (no OpusClip credits)"
-   },
-   {
-    "at": "2026-12-01T13:18:59+00:00",
-    "level": "info",
-    "agent": "publish",
-    "message": "Queued 3 post(s) in mode=auto"
-   },
-   {
-    "at": "2026-12-01T13:18:57+00:00",
-    "level": "info",
-    "agent": "publish",
-    "message": "GTA 6 first: released slots from clips [] for 1 waiting GTA 6 clip(s)"
-   },
-   {
-    "at": "2026-12-01T13:18:50+00:00",
-    "level": "info",
-    "agent": "house",
-    "message": "House-format renders: [374]"
-   },
-   {
-    "at": "2026-12-01T13:17:32+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Rejected clips [373, 375, 376]"
-   },
-   {
-    "at": "2026-12-01T13:17:31+00:00",
-    "level": "info",
-    "agent": "approval",
-    "message": "Approved clips [374]"
    }
   ],
   "errors": []
