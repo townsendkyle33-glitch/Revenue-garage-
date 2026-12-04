@@ -1,5 +1,113 @@
 [
  {
+  "at": "2026-12-04T13:13:48+00:00",
+  "kind": "info",
+  "agent": "metrics",
+  "message": "Pulled metrics for 50 post(s)"
+ },
+ {
+  "at": "2026-12-04T13:13:47+00:00",
+  "kind": "warn",
+  "agent": "publish",
+  "message": "Nothing to queue (no approved clips with a public video URL)"
+ },
+ {
+  "at": "2026-12-03T13:27:14+00:00",
+  "kind": "info",
+  "agent": "publish",
+  "message": "Queued 21 post(s) in mode=auto"
+ },
+ {
+  "at": "2026-12-03T13:26:44+00:00",
+  "kind": "info",
+  "agent": "publish",
+  "message": "Queued 12 post(s) in mode=auto"
+ },
+ {
+  "at": "2026-12-03T13:26:34+00:00",
+  "kind": "info",
+  "agent": "publish",
+  "message": "GTA 6 first: released slots from clips [] for 4 waiting GTA 6 clip(s)"
+ },
+ {
+  "at": "2026-12-03T13:26:34+00:00",
+  "kind": "info",
+  "agent": "house",
+  "message": "House-format renders: [471]"
+ },
+ {
+  "at": "2026-12-03T13:24:31+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 471 hook -> He went to rob the store\u2026 someone was already robbing it \ud83d\ude2d"
+ },
+ {
+  "at": "2026-12-03T13:24:31+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Rejected clips [477]"
+ },
+ {
+  "at": "2026-12-03T13:24:12+00:00",
+  "kind": "info",
+  "agent": "house",
+  "message": "House-format renders: [471, 472, 473, 477, 478]"
+ },
+ {
+  "at": "2026-12-03T13:16:06+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Rejected clips [474, 475, 476, 479, 480, 481, 482]"
+ },
+ {
+  "at": "2026-12-03T13:16:05+00:00",
+  "kind": "info",
+  "agent": "approval",
+  "message": "Approved clips [471, 472, 473, 477, 478]"
+ },
+ {
+  "at": "2026-12-03T13:16:05+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 478 hook -> NickEh30's new trick in GTA 6 \ud83d\ude2d"
+ },
+ {
+  "at": "2026-12-03T13:16:05+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 477 hook -> NickEh30 vs a granny in GTA 6 \ud83d\udc80"
+ },
+ {
+  "at": "2026-12-03T13:16:05+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 473 hook -> Deansocool robbed a bank\u2026 the getaway did not go well \ud83d\udc80"
+ },
+ {
+  "at": "2026-12-03T13:16:05+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 472 hook -> Swagg pulled off a $100K heist in GTA 6 \ud83d\udcb0"
+ },
+ {
+  "at": "2026-12-03T13:16:04+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 471 hook -> Kai Cenat went to rob the store\u2026 someone was already robbing it \ud83d\ude2d"
+ },
+ {
+  "at": "2026-12-03T13:15:50+00:00",
+  "kind": "info",
+  "agent": "twitch",
+  "message": "Downloaded 6 Twitch clip(s) for review (no OpusClip credits)"
+ },
+ {
+  "at": "2026-12-03T13:15:04+00:00",
+  "kind": "info",
+  "agent": "twitch",
+  "message": "Downloaded 6 Twitch clip(s) for review (no OpusClip credits)"
+ },
+ {
   "at": "2026-12-03T13:14:33+00:00",
   "kind": "info",
   "agent": "metrics",
@@ -132,151 +240,43 @@
   "message": "Clip 437 hook -> NickEh30's 'most sane' GTA 6 moment \ud83d\ude2d"
  },
  {
-  "at": "2026-12-02T13:16:59+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 435 hook -> CohhCarnage witnessed the most Florida Man moment in GTA 6 \ud83d\ude2d"
- },
- {
-  "at": "2026-12-02T13:16:59+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 434 hook -> LuckyChamu called Yasmani for a bank vault job \ud83d\udcb0"
- },
- {
-  "at": "2026-12-02T13:16:58+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 433 hook -> shroud pulled off the easiest robbery of the century \ud83d\udcb0\ud83d\ude2d"
- },
- {
-  "at": "2026-12-02T13:16:58+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 432 hook -> BanksAtkin found a bank robbery glitch in GTA 6 \ud83d\udcb0\ud83d\ude2d"
- },
- {
-  "at": "2026-12-02T13:16:25+00:00",
-  "kind": "info",
-  "agent": "twitch",
-  "message": "Downloaded 16 Twitch clip(s) for review (no OpusClip credits)"
- },
- {
-  "at": "2026-12-02T13:15:25+00:00",
-  "kind": "info",
-  "agent": "twitch",
-  "message": "Downloaded 3 Twitch clip(s) for review (no OpusClip credits)"
- },
- {
-  "at": "2026-12-02T13:15:03+00:00",
-  "kind": "info",
-  "agent": "metrics",
-  "message": "Pulled metrics for 50 post(s)"
- },
- {
-  "at": "2026-12-02T13:15:02+00:00",
-  "kind": "warn",
-  "agent": "publish",
-  "message": "Nothing to queue (no approved clips with a public video URL)"
- },
- {
-  "at": "2026-12-01T16:31:38+00:00",
-  "kind": "info",
-  "agent": "publish",
-  "message": "Queued 9 post(s) in mode=auto"
- },
- {
-  "at": "2026-12-01T16:31:29+00:00",
-  "kind": "info",
-  "agent": "publish",
-  "message": "GTA 6 first: released slots from clips [] for 3 waiting GTA 6 clip(s)"
- },
- {
-  "at": "2026-12-01T16:31:29+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 411 hook -> Emily said her goodbyes to the car\u2026 way too soon \ud83d\ude2d"
- },
- {
-  "at": "2026-12-01T16:31:29+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Rejected clips [408, 409]"
- },
- {
-  "at": "2026-12-01T16:31:09+00:00",
-  "kind": "info",
-  "agent": "house",
-  "message": "House-format renders: [408, 409, 411, 414, 417]"
- },
- {
-  "at": "2026-12-01T16:31:09+00:00",
-  "kind": "info",
-  "agent": "house",
-  "message": "Clip 420 rejected: no stable facecam for the split layout"
- },
- {
-  "at": "2026-12-01T16:24:31+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Rejected clips [402, 403, 404, 405, 406, 407, 410, 412, 413, 415, 416, 418, 419, 421, 422, 423, 424, 425, 426, 427, 428, 429, 430, 431]"
- },
- {
-  "at": "2026-12-01T16:24:30+00:00",
-  "kind": "info",
-  "agent": "approval",
-  "message": "Approved clips [408, 409, 411, 414, 417, 420]"
- },
- {
-  "at": "2026-12-01T16:24:30+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 420 hook -> MoistCr1TiKaL invented bike bowling in GTA 6 \ud83c\udfb3\ud83d\ude2d"
- },
- {
-  "at": "2026-12-01T16:24:30+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 417 hook -> Loserfruit: 'you're behind the glass, sir' \ud83d\ude2d"
- },
- {
-  "at": "2026-12-03T13:14:34+00:00",
+  "at": "2026-12-04T13:13:48+00:00",
   "kind": "recommendation",
   "agent": "growth",
-  "message": "Double down on 'rp' (median 409 views vs overall 74)."
+  "message": "Double down on 'rp' (median 409 views vs overall 106)."
  },
  {
-  "at": "2026-12-03T13:14:34+00:00",
+  "at": "2026-12-04T13:13:48+00:00",
   "kind": "recommendation",
   "agent": "growth",
   "message": "Cut or rework 'gta6' (median 8 views)."
  },
  {
-  "at": "2026-12-03T13:14:34+00:00",
+  "at": "2026-12-04T13:13:48+00:00",
   "kind": "recommendation",
   "agent": "growth",
   "message": "Retention: \u226415s clips keep 59% watched vs 28% for longer clips. Trim harder."
  },
  {
-  "at": "2026-12-03T13:14:34+00:00",
+  "at": "2026-12-04T13:13:48+00:00",
   "kind": "recommendation",
   "agent": "growth",
   "message": "Best posting hour so far: 22:00 ET. Test moving a weak slot there."
  },
  {
-  "at": "2026-12-03T13:14:34+00:00",
+  "at": "2026-12-04T13:13:48+00:00",
   "kind": "blocker",
   "agent": "setup",
   "message": "No public video hosting yet, so Buffer can't fetch clips. Needs a storage choice (see ARCHITECTURE.md)."
  },
  {
-  "at": "2026-12-03T13:14:34+00:00",
+  "at": "2026-12-04T13:13:48+00:00",
   "kind": "blocker",
   "agent": "setup",
   "message": "No owned or licensed GTA footage yet. Record gameplay or sign up creators before real clips can be made."
  },
  {
-  "at": "2026-12-03T13:14:34+00:00",
+  "at": "2026-12-04T13:13:48+00:00",
   "kind": "blocker",
   "agent": "setup",
   "message": "YouTube, Facebook and Threads not connected (Buffer free plan allows 3 channels)."
