@@ -1,5 +1,95 @@
 [
  {
+  "at": "2026-12-05T13:13:43+00:00",
+  "kind": "info",
+  "agent": "metrics",
+  "message": "Pulled metrics for 50 post(s)"
+ },
+ {
+  "at": "2026-12-05T13:13:43+00:00",
+  "kind": "warn",
+  "agent": "publish",
+  "message": "Nothing to queue (no approved clips with a public video URL)"
+ },
+ {
+  "at": "2026-12-04T13:25:40+00:00",
+  "kind": "info",
+  "agent": "publish",
+  "message": "Queued 12 post(s) in mode=auto"
+ },
+ {
+  "at": "2026-12-04T13:25:29+00:00",
+  "kind": "info",
+  "agent": "publish",
+  "message": "GTA 6 first: released slots from clips [] for 4 waiting GTA 6 clip(s)"
+ },
+ {
+  "at": "2026-12-04T13:25:29+00:00",
+  "kind": "info",
+  "agent": "house",
+  "message": "House-format renders: [491]"
+ },
+ {
+  "at": "2026-12-04T13:23:02+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 491 hook -> NickEh30 sent a flamingo flying in GTA 6 \ud83e\udda9\ud83d\ude2d"
+ },
+ {
+  "at": "2026-12-04T13:22:44+00:00",
+  "kind": "info",
+  "agent": "house",
+  "message": "House-format renders: [486, 489, 490, 491]"
+ },
+ {
+  "at": "2026-12-04T13:15:29+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Rejected clips [483, 484, 485, 487, 488, 492, 493, 494, 495]"
+ },
+ {
+  "at": "2026-12-04T13:15:28+00:00",
+  "kind": "info",
+  "agent": "approval",
+  "message": "Approved clips [486, 489, 490, 491]"
+ },
+ {
+  "at": "2026-12-04T13:15:28+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 491 hook -> NickEh30 sent him flying\u2026 'at least it wasn't him' \ud83d\ude2d"
+ },
+ {
+  "at": "2026-12-04T13:15:28+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 490 hook -> NickEh30's buggy had zero brakes \ud83d\ude2d"
+ },
+ {
+  "at": "2026-12-04T13:15:28+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 489 hook -> There goes the truck\u2026 and NickEh30 with it \ud83d\udc80"
+ },
+ {
+  "at": "2026-12-04T13:15:27+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 486 hook -> NickEh30 took the wrong elevator \ud83d\ude2d"
+ },
+ {
+  "at": "2026-12-04T13:14:57+00:00",
+  "kind": "info",
+  "agent": "twitch",
+  "message": "Downloaded 11 Twitch clip(s) for review (no OpusClip credits)"
+ },
+ {
+  "at": "2026-12-04T13:14:02+00:00",
+  "kind": "info",
+  "agent": "twitch",
+  "message": "Downloaded 2 Twitch clip(s) for review (no OpusClip credits)"
+ },
+ {
   "at": "2026-12-04T13:13:48+00:00",
   "kind": "info",
   "agent": "metrics",
@@ -150,133 +240,43 @@
   "message": "Approved clips [459, 461, 462, 465, 466, 467]"
  },
  {
-  "at": "2026-12-02T13:28:49+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 462 hook -> Emiru's jump did not go as planned \ud83d\udc80"
- },
- {
-  "at": "2026-12-02T13:28:49+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 467 hook -> Ludwig got a scam call in GTA 6 \ud83d\ude2d"
- },
- {
-  "at": "2026-12-02T13:28:49+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 466 hook -> Asmongold is in love with his new car \ud83d\ude2d"
- },
- {
-  "at": "2026-12-02T13:28:49+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 465 hook -> Ludwig's beatdown was 'non-lethal btw' \ud83d\ude2d"
- },
- {
-  "at": "2026-12-02T13:28:48+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 459 hook -> Ludwig made a 'Jason sandwich' \ud83d\ude2d"
- },
- {
-  "at": "2026-12-02T13:28:48+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 461 hook -> Ludwig's double fail in GTA 6 \ud83d\udc80"
- },
- {
-  "at": "2026-12-02T13:28:14+00:00",
-  "kind": "info",
-  "agent": "twitch",
-  "message": "Downloaded 20 Twitch clip(s) for review (no OpusClip credits)"
- },
- {
-  "at": "2026-12-02T13:27:07+00:00",
-  "kind": "info",
-  "agent": "publish",
-  "message": "Queued 15 post(s) in mode=auto"
- },
- {
-  "at": "2026-12-02T13:26:55+00:00",
-  "kind": "info",
-  "agent": "publish",
-  "message": "GTA 6 first: released slots from clips [] for 5 waiting GTA 6 clip(s)"
- },
- {
-  "at": "2026-12-02T13:26:55+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Rejected clips [433]"
- },
- {
-  "at": "2026-12-02T13:26:38+00:00",
-  "kind": "info",
-  "agent": "house",
-  "message": "House-format renders: [432, 433, 434, 435, 437, 442]"
- },
- {
-  "at": "2026-12-02T13:16:59+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Rejected clips [436, 438, 439, 440, 441, 443, 444, 445, 446, 447, 448, 449, 450]"
- },
- {
-  "at": "2026-12-02T13:16:59+00:00",
-  "kind": "info",
-  "agent": "approval",
-  "message": "Approved clips [432, 433, 434, 435, 437, 442]"
- },
- {
-  "at": "2026-12-02T13:16:59+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 442 hook -> CohhCarnage dropped in from the roof\u2026 and got wasted \ud83d\udc80"
- },
- {
-  "at": "2026-12-02T13:16:59+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 437 hook -> NickEh30's 'most sane' GTA 6 moment \ud83d\ude2d"
- },
- {
-  "at": "2026-12-04T13:13:48+00:00",
+  "at": "2026-12-05T13:13:44+00:00",
   "kind": "recommendation",
   "agent": "growth",
-  "message": "Double down on 'rp' (median 409 views vs overall 106)."
+  "message": "Double down on 'rp' (median 409 views vs overall 112)."
  },
  {
-  "at": "2026-12-04T13:13:48+00:00",
+  "at": "2026-12-05T13:13:44+00:00",
   "kind": "recommendation",
   "agent": "growth",
   "message": "Cut or rework 'gta6' (median 8 views)."
  },
  {
-  "at": "2026-12-04T13:13:48+00:00",
+  "at": "2026-12-05T13:13:44+00:00",
   "kind": "recommendation",
   "agent": "growth",
   "message": "Retention: \u226415s clips keep 59% watched vs 28% for longer clips. Trim harder."
  },
  {
-  "at": "2026-12-04T13:13:48+00:00",
+  "at": "2026-12-05T13:13:44+00:00",
   "kind": "recommendation",
   "agent": "growth",
   "message": "Best posting hour so far: 22:00 ET. Test moving a weak slot there."
  },
  {
-  "at": "2026-12-04T13:13:48+00:00",
+  "at": "2026-12-05T13:13:44+00:00",
   "kind": "blocker",
   "agent": "setup",
   "message": "No public video hosting yet, so Buffer can't fetch clips. Needs a storage choice (see ARCHITECTURE.md)."
  },
  {
-  "at": "2026-12-04T13:13:48+00:00",
+  "at": "2026-12-05T13:13:44+00:00",
   "kind": "blocker",
   "agent": "setup",
   "message": "No owned or licensed GTA footage yet. Record gameplay or sign up creators before real clips can be made."
  },
  {
-  "at": "2026-12-04T13:13:48+00:00",
+  "at": "2026-12-05T13:13:44+00:00",
   "kind": "blocker",
   "agent": "setup",
   "message": "YouTube, Facebook and Threads not connected (Buffer free plan allows 3 channels)."
