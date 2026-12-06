@@ -1,5 +1,179 @@
 [
  {
+  "at": "2026-12-06T13:13:35+00:00",
+  "kind": "info",
+  "agent": "metrics",
+  "message": "Pulled metrics for 50 post(s)"
+ },
+ {
+  "at": "2026-12-06T13:13:35+00:00",
+  "kind": "warn",
+  "agent": "publish",
+  "message": "Nothing to queue (no approved clips with a public video URL)"
+ },
+ {
+  "at": "2026-12-05T13:31:53+00:00",
+  "kind": "info",
+  "agent": "publish",
+  "message": "Queued 9 post(s) in mode=auto"
+ },
+ {
+  "at": "2026-12-05T13:31:46+00:00",
+  "kind": "info",
+  "agent": "publish",
+  "message": "GTA 6 first: released slots from clips [] for 3 waiting GTA 6 clip(s)"
+ },
+ {
+  "at": "2026-12-05T13:31:45+00:00",
+  "kind": "info",
+  "agent": "house",
+  "message": "House-format renders: [508]"
+ },
+ {
+  "at": "2026-12-05T13:30:16+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 508 hook -> He was up $500K in GTA 6\u2026 then died \ud83d\udc80"
+ },
+ {
+  "at": "2026-12-05T13:30:01+00:00",
+  "kind": "info",
+  "agent": "house",
+  "message": "House-format renders: [506, 507, 508]"
+ },
+ {
+  "at": "2026-12-05T13:30:01+00:00",
+  "kind": "info",
+  "agent": "house",
+  "message": "Clip 516 rejected: no stable facecam for the split layout"
+ },
+ {
+  "at": "2026-12-05T13:25:11+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Rejected clips [509, 510, 511, 512, 513, 514, 515, 517]"
+ },
+ {
+  "at": "2026-12-05T13:25:11+00:00",
+  "kind": "info",
+  "agent": "approval",
+  "message": "Approved clips [506, 507, 508, 516]"
+ },
+ {
+  "at": "2026-12-05T13:25:11+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 516 hook -> TypicalGamer took on the cops bare-handed \ud83d\ude2d"
+ },
+ {
+  "at": "2026-12-05T13:25:11+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 508 hook -> Kai Cenat was up $500K\u2026 then died \ud83d\udc80"
+ },
+ {
+  "at": "2026-12-05T13:25:11+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 507 hook -> Speed almost got eaten by a gator in GTA 6 \ud83d\udc0a\ud83d\ude2d"
+ },
+ {
+  "at": "2026-12-05T13:25:10+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 506 hook -> A witness called the cops\u2026 and got flying-kicked \ud83d\ude2d"
+ },
+ {
+  "at": "2026-12-05T13:24:44+00:00",
+  "kind": "info",
+  "agent": "twitch",
+  "message": "Downloaded 12 Twitch clip(s) for review (no OpusClip credits)"
+ },
+ {
+  "at": "2026-12-05T13:23:52+00:00",
+  "kind": "info",
+  "agent": "publish",
+  "message": "Queued 15 post(s) in mode=auto"
+ },
+ {
+  "at": "2026-12-05T13:23:42+00:00",
+  "kind": "info",
+  "agent": "publish",
+  "message": "GTA 6 first: released slots from clips [] for 5 waiting GTA 6 clip(s)"
+ },
+ {
+  "at": "2026-12-05T13:23:41+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Rejected clips [498]"
+ },
+ {
+  "at": "2026-12-05T13:23:26+00:00",
+  "kind": "info",
+  "agent": "house",
+  "message": "House-format renders: [496, 498, 499, 500, 502, 505]"
+ },
+ {
+  "at": "2026-12-05T13:15:13+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Rejected clips [497, 501, 503, 504]"
+ },
+ {
+  "at": "2026-12-05T13:15:13+00:00",
+  "kind": "info",
+  "agent": "approval",
+  "message": "Approved clips [496, 498, 499, 500, 502, 505]"
+ },
+ {
+  "at": "2026-12-05T13:15:12+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 505 hook -> CohhCarnage swears it wasn't there a second ago \ud83d\ude2d"
+ },
+ {
+  "at": "2026-12-05T13:15:12+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 502 hook -> NickEh30 threw him off the balcony\u2026 into the pool \ud83d\ude2d"
+ },
+ {
+  "at": "2026-12-05T13:15:12+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 499 hook -> NickEh30 has no idea what just happened \ud83d\ude2d"
+ },
+ {
+  "at": "2026-12-05T13:15:12+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 500 hook -> Jynxzi climbed to the top of the radio tower in GTA 6 \ud83d\ude2d"
+ },
+ {
+  "at": "2026-12-05T13:15:12+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 498 hook -> Kai Cenat's seaplane escape did not go as planned \ud83d\ude2d"
+ },
+ {
+  "at": "2026-12-05T13:15:11+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 496 hook -> MissMikkaa pulled off 'the perfect robbery' \ud83d\udcb0\ud83d\ude2d"
+ },
+ {
+  "at": "2026-12-05T13:14:43+00:00",
+  "kind": "info",
+  "agent": "twitch",
+  "message": "Downloaded 8 Twitch clip(s) for review (no OpusClip credits)"
+ },
+ {
+  "at": "2026-12-05T13:13:57+00:00",
+  "kind": "info",
+  "agent": "twitch",
+  "message": "Downloaded 2 Twitch clip(s) for review (no OpusClip credits)"
+ },
+ {
   "at": "2026-12-05T13:13:43+00:00",
   "kind": "info",
   "agent": "metrics",
@@ -66,217 +240,43 @@
   "message": "Clip 490 hook -> NickEh30's buggy had zero brakes \ud83d\ude2d"
  },
  {
-  "at": "2026-12-04T13:15:28+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 489 hook -> There goes the truck\u2026 and NickEh30 with it \ud83d\udc80"
- },
- {
-  "at": "2026-12-04T13:15:27+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 486 hook -> NickEh30 took the wrong elevator \ud83d\ude2d"
- },
- {
-  "at": "2026-12-04T13:14:57+00:00",
-  "kind": "info",
-  "agent": "twitch",
-  "message": "Downloaded 11 Twitch clip(s) for review (no OpusClip credits)"
- },
- {
-  "at": "2026-12-04T13:14:02+00:00",
-  "kind": "info",
-  "agent": "twitch",
-  "message": "Downloaded 2 Twitch clip(s) for review (no OpusClip credits)"
- },
- {
-  "at": "2026-12-04T13:13:48+00:00",
-  "kind": "info",
-  "agent": "metrics",
-  "message": "Pulled metrics for 50 post(s)"
- },
- {
-  "at": "2026-12-04T13:13:47+00:00",
-  "kind": "warn",
-  "agent": "publish",
-  "message": "Nothing to queue (no approved clips with a public video URL)"
- },
- {
-  "at": "2026-12-03T13:27:14+00:00",
-  "kind": "info",
-  "agent": "publish",
-  "message": "Queued 21 post(s) in mode=auto"
- },
- {
-  "at": "2026-12-03T13:26:44+00:00",
-  "kind": "info",
-  "agent": "publish",
-  "message": "Queued 12 post(s) in mode=auto"
- },
- {
-  "at": "2026-12-03T13:26:34+00:00",
-  "kind": "info",
-  "agent": "publish",
-  "message": "GTA 6 first: released slots from clips [] for 4 waiting GTA 6 clip(s)"
- },
- {
-  "at": "2026-12-03T13:26:34+00:00",
-  "kind": "info",
-  "agent": "house",
-  "message": "House-format renders: [471]"
- },
- {
-  "at": "2026-12-03T13:24:31+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 471 hook -> He went to rob the store\u2026 someone was already robbing it \ud83d\ude2d"
- },
- {
-  "at": "2026-12-03T13:24:31+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Rejected clips [477]"
- },
- {
-  "at": "2026-12-03T13:24:12+00:00",
-  "kind": "info",
-  "agent": "house",
-  "message": "House-format renders: [471, 472, 473, 477, 478]"
- },
- {
-  "at": "2026-12-03T13:16:06+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Rejected clips [474, 475, 476, 479, 480, 481, 482]"
- },
- {
-  "at": "2026-12-03T13:16:05+00:00",
-  "kind": "info",
-  "agent": "approval",
-  "message": "Approved clips [471, 472, 473, 477, 478]"
- },
- {
-  "at": "2026-12-03T13:16:05+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 478 hook -> NickEh30's new trick in GTA 6 \ud83d\ude2d"
- },
- {
-  "at": "2026-12-03T13:16:05+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 477 hook -> NickEh30 vs a granny in GTA 6 \ud83d\udc80"
- },
- {
-  "at": "2026-12-03T13:16:05+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 473 hook -> Deansocool robbed a bank\u2026 the getaway did not go well \ud83d\udc80"
- },
- {
-  "at": "2026-12-03T13:16:05+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 472 hook -> Swagg pulled off a $100K heist in GTA 6 \ud83d\udcb0"
- },
- {
-  "at": "2026-12-03T13:16:04+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 471 hook -> Kai Cenat went to rob the store\u2026 someone was already robbing it \ud83d\ude2d"
- },
- {
-  "at": "2026-12-03T13:15:50+00:00",
-  "kind": "info",
-  "agent": "twitch",
-  "message": "Downloaded 6 Twitch clip(s) for review (no OpusClip credits)"
- },
- {
-  "at": "2026-12-03T13:15:04+00:00",
-  "kind": "info",
-  "agent": "twitch",
-  "message": "Downloaded 6 Twitch clip(s) for review (no OpusClip credits)"
- },
- {
-  "at": "2026-12-03T13:14:33+00:00",
-  "kind": "info",
-  "agent": "metrics",
-  "message": "Pulled metrics for 50 post(s)"
- },
- {
-  "at": "2026-12-03T13:14:32+00:00",
-  "kind": "warn",
-  "agent": "publish",
-  "message": "Nothing to queue (no approved clips with a public video URL)"
- },
- {
-  "at": "2026-12-02T13:37:39+00:00",
-  "kind": "info",
-  "agent": "publish",
-  "message": "Queued 18 post(s) in mode=auto"
- },
- {
-  "at": "2026-12-02T13:37:23+00:00",
-  "kind": "info",
-  "agent": "publish",
-  "message": "GTA 6 first: released slots from clips [] for 6 waiting GTA 6 clip(s)"
- },
- {
-  "at": "2026-12-02T13:37:03+00:00",
-  "kind": "info",
-  "agent": "house",
-  "message": "House-format renders: [459, 461, 462, 465, 466, 467]"
- },
- {
-  "at": "2026-12-02T13:28:50+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Rejected clips [451, 452, 453, 454, 455, 456, 457, 458, 460, 463, 464, 468, 469, 470]"
- },
- {
-  "at": "2026-12-02T13:28:49+00:00",
-  "kind": "info",
-  "agent": "approval",
-  "message": "Approved clips [459, 461, 462, 465, 466, 467]"
- },
- {
-  "at": "2026-12-05T13:13:44+00:00",
+  "at": "2026-12-06T13:13:36+00:00",
   "kind": "recommendation",
   "agent": "growth",
-  "message": "Double down on 'rp' (median 409 views vs overall 112)."
+  "message": "Double down on 'rp' (median 409 views vs overall 95)."
  },
  {
-  "at": "2026-12-05T13:13:44+00:00",
+  "at": "2026-12-06T13:13:36+00:00",
   "kind": "recommendation",
   "agent": "growth",
   "message": "Cut or rework 'gta6' (median 8 views)."
  },
  {
-  "at": "2026-12-05T13:13:44+00:00",
+  "at": "2026-12-06T13:13:36+00:00",
   "kind": "recommendation",
   "agent": "growth",
-  "message": "Retention: \u226415s clips keep 59% watched vs 28% for longer clips. Trim harder."
+  "message": "Retention: \u226415s clips keep 59% watched vs 29% for longer clips. Trim harder."
  },
  {
-  "at": "2026-12-05T13:13:44+00:00",
+  "at": "2026-12-06T13:13:36+00:00",
   "kind": "recommendation",
   "agent": "growth",
   "message": "Best posting hour so far: 22:00 ET. Test moving a weak slot there."
  },
  {
-  "at": "2026-12-05T13:13:44+00:00",
+  "at": "2026-12-06T13:13:36+00:00",
   "kind": "blocker",
   "agent": "setup",
   "message": "No public video hosting yet, so Buffer can't fetch clips. Needs a storage choice (see ARCHITECTURE.md)."
  },
  {
-  "at": "2026-12-05T13:13:44+00:00",
+  "at": "2026-12-06T13:13:36+00:00",
   "kind": "blocker",
   "agent": "setup",
   "message": "No owned or licensed GTA footage yet. Record gameplay or sign up creators before real clips can be made."
  },
  {
-  "at": "2026-12-05T13:13:44+00:00",
+  "at": "2026-12-06T13:13:36+00:00",
   "kind": "blocker",
   "agent": "setup",
   "message": "YouTube, Facebook and Threads not connected (Buffer free plan allows 3 channels)."
