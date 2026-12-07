@@ -12,6 +12,7 @@ from . import config, render, transcribe
 W, H = 1080, 1920
 BAND_Y, BAND_H = (H - 608) // 2, 608          # where OpusClip puts the 16:9 frame in a fit render
 TOP_H = 800                                     # facecam area; gameplay gets the rest
+SLURS = {"nigga", "niggas", "nigger", "niggers", "faggot", "fag", "retard"}
 BAD = {"fuck", "fucking", "fucked", "shit", "bitch", "nigga", "niggas", "pussy", "dick", "hoe", "hoes"}
 
 
@@ -67,6 +68,13 @@ def find_cam(path, samples=20):
     return x, y, bw, bh
 
 
+def transcribe_raw(src, cleaned):
+    try:
+        return transcribe.words(src)
+    except Exception:
+        return []
+
+
 def _clean(words):
     out = []
     for w in words:
@@ -86,6 +94,8 @@ def build(src, out, hook):
         words = _clean(transcribe.words(src))
     except Exception:          # whisper can fail on clips with music/no clear speech; post without captions
         words = []
+    if any("".join(ch for ch in w["word"].lower() if ch.isalpha()) in SLURS for w in transcribe_raw(src, words)):
+        return None             # owner rule: no slurs on the page, even starred out
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(src)],
                                capture_output=True, text=True).stdout.strip() or 0)
     ass = out.with_suffix(".ass")
