@@ -1,5 +1,83 @@
 [
  {
+  "at": "2026-12-07T13:14:30+00:00",
+  "kind": "info",
+  "agent": "metrics",
+  "message": "Pulled metrics for 50 post(s)"
+ },
+ {
+  "at": "2026-12-07T13:14:29+00:00",
+  "kind": "warn",
+  "agent": "publish",
+  "message": "Nothing to queue (no approved clips with a public video URL)"
+ },
+ {
+  "at": "2026-12-06T13:19:29+00:00",
+  "kind": "info",
+  "agent": "publish",
+  "message": "Queued 12 post(s) in mode=auto"
+ },
+ {
+  "at": "2026-12-06T13:19:20+00:00",
+  "kind": "info",
+  "agent": "publish",
+  "message": "GTA 6 first: released slots from clips [] for 4 waiting GTA 6 clip(s)"
+ },
+ {
+  "at": "2026-12-06T13:19:10+00:00",
+  "kind": "info",
+  "agent": "house",
+  "message": "House-format renders: [518, 519, 521, 522]"
+ },
+ {
+  "at": "2026-12-06T13:14:36+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Rejected clips [520, 523, 524]"
+ },
+ {
+  "at": "2026-12-06T13:14:36+00:00",
+  "kind": "info",
+  "agent": "approval",
+  "message": "Approved clips [518, 519, 521, 522]"
+ },
+ {
+  "at": "2026-12-06T13:14:36+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 522 hook -> Loserfruit rescued a monkey\u2026 and it started flossing \ud83d\udc12\ud83d\ude2d"
+ },
+ {
+  "at": "2026-12-06T13:14:36+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 521 hook -> CohhCarnage: 'Bye Lucia o7' \ud83d\udc80"
+ },
+ {
+  "at": "2026-12-06T13:14:36+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 519 hook -> CohhCarnage absolutely LOST it after meeting this cyclist \ud83d\ude2d"
+ },
+ {
+  "at": "2026-12-06T13:14:36+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 518 hook -> MissMikkaa chased him into a hidden tunnel in GTA 6 \ud83d\ude2d"
+ },
+ {
+  "at": "2026-12-06T13:14:18+00:00",
+  "kind": "info",
+  "agent": "twitch",
+  "message": "Downloaded 6 Twitch clip(s) for review (no OpusClip credits)"
+ },
+ {
+  "at": "2026-12-06T13:13:46+00:00",
+  "kind": "info",
+  "agent": "twitch",
+  "message": "Downloaded 1 Twitch clip(s) for review (no OpusClip credits)"
+ },
+ {
   "at": "2026-12-06T13:13:35+00:00",
   "kind": "info",
   "agent": "metrics",
@@ -162,121 +240,43 @@
   "message": "Clip 496 hook -> MissMikkaa pulled off 'the perfect robbery' \ud83d\udcb0\ud83d\ude2d"
  },
  {
-  "at": "2026-12-05T13:14:43+00:00",
-  "kind": "info",
-  "agent": "twitch",
-  "message": "Downloaded 8 Twitch clip(s) for review (no OpusClip credits)"
- },
- {
-  "at": "2026-12-05T13:13:57+00:00",
-  "kind": "info",
-  "agent": "twitch",
-  "message": "Downloaded 2 Twitch clip(s) for review (no OpusClip credits)"
- },
- {
-  "at": "2026-12-05T13:13:43+00:00",
-  "kind": "info",
-  "agent": "metrics",
-  "message": "Pulled metrics for 50 post(s)"
- },
- {
-  "at": "2026-12-05T13:13:43+00:00",
-  "kind": "warn",
-  "agent": "publish",
-  "message": "Nothing to queue (no approved clips with a public video URL)"
- },
- {
-  "at": "2026-12-04T13:25:40+00:00",
-  "kind": "info",
-  "agent": "publish",
-  "message": "Queued 12 post(s) in mode=auto"
- },
- {
-  "at": "2026-12-04T13:25:29+00:00",
-  "kind": "info",
-  "agent": "publish",
-  "message": "GTA 6 first: released slots from clips [] for 4 waiting GTA 6 clip(s)"
- },
- {
-  "at": "2026-12-04T13:25:29+00:00",
-  "kind": "info",
-  "agent": "house",
-  "message": "House-format renders: [491]"
- },
- {
-  "at": "2026-12-04T13:23:02+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 491 hook -> NickEh30 sent a flamingo flying in GTA 6 \ud83e\udda9\ud83d\ude2d"
- },
- {
-  "at": "2026-12-04T13:22:44+00:00",
-  "kind": "info",
-  "agent": "house",
-  "message": "House-format renders: [486, 489, 490, 491]"
- },
- {
-  "at": "2026-12-04T13:15:29+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Rejected clips [483, 484, 485, 487, 488, 492, 493, 494, 495]"
- },
- {
-  "at": "2026-12-04T13:15:28+00:00",
-  "kind": "info",
-  "agent": "approval",
-  "message": "Approved clips [486, 489, 490, 491]"
- },
- {
-  "at": "2026-12-04T13:15:28+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 491 hook -> NickEh30 sent him flying\u2026 'at least it wasn't him' \ud83d\ude2d"
- },
- {
-  "at": "2026-12-04T13:15:28+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 490 hook -> NickEh30's buggy had zero brakes \ud83d\ude2d"
- },
- {
-  "at": "2026-12-06T13:13:36+00:00",
+  "at": "2026-12-07T13:14:31+00:00",
   "kind": "recommendation",
   "agent": "growth",
-  "message": "Double down on 'rp' (median 409 views vs overall 95)."
+  "message": "Double down on 'rp' (median 409 views vs overall 111)."
  },
  {
-  "at": "2026-12-06T13:13:36+00:00",
+  "at": "2026-12-07T13:14:31+00:00",
   "kind": "recommendation",
   "agent": "growth",
   "message": "Cut or rework 'gta6' (median 8 views)."
  },
  {
-  "at": "2026-12-06T13:13:36+00:00",
+  "at": "2026-12-07T13:14:31+00:00",
   "kind": "recommendation",
   "agent": "growth",
   "message": "Retention: \u226415s clips keep 59% watched vs 29% for longer clips. Trim harder."
  },
  {
-  "at": "2026-12-06T13:13:36+00:00",
+  "at": "2026-12-07T13:14:31+00:00",
   "kind": "recommendation",
   "agent": "growth",
   "message": "Best posting hour so far: 22:00 ET. Test moving a weak slot there."
  },
  {
-  "at": "2026-12-06T13:13:36+00:00",
+  "at": "2026-12-07T13:14:31+00:00",
   "kind": "blocker",
   "agent": "setup",
   "message": "No public video hosting yet, so Buffer can't fetch clips. Needs a storage choice (see ARCHITECTURE.md)."
  },
  {
-  "at": "2026-12-06T13:13:36+00:00",
+  "at": "2026-12-07T13:14:31+00:00",
   "kind": "blocker",
   "agent": "setup",
   "message": "No owned or licensed GTA footage yet. Record gameplay or sign up creators before real clips can be made."
  },
  {
-  "at": "2026-12-06T13:13:36+00:00",
+  "at": "2026-12-07T13:14:31+00:00",
   "kind": "blocker",
   "agent": "setup",
   "message": "YouTube, Facebook and Threads not connected (Buffer free plan allows 3 channels)."

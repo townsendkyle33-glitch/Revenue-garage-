@@ -1,5 +1,68 @@
 [
  {
+  "clip": 524,
+  "hook": "editors blur that",
+  "category": "streamer",
+  "score": 608.0,
+  "length_sec": 30.0,
+  "why": "twitch top clip, views:608",
+  "status": "rejected"
+ },
+ {
+  "clip": 523,
+  "hook": "animal rescue switch up",
+  "category": "streamer",
+  "score": 628.0,
+  "length_sec": 60.0,
+  "why": "twitch top clip, views:628",
+  "status": "rejected"
+ },
+ {
+  "clip": 522,
+  "hook": "Loserfruit rescued a monkey\u2026 and it started flossing \ud83d\udc12\ud83d\ude2d",
+  "category": "streamer",
+  "score": 671.0,
+  "length_sec": 60.0,
+  "why": "twitch top clip, views:671",
+  "status": "scheduled"
+ },
+ {
+  "clip": 521,
+  "hook": "CohhCarnage: 'Bye Lucia o7' \ud83d\udc80",
+  "category": "streamer",
+  "score": 680.0,
+  "length_sec": 20.0,
+  "why": "twitch top clip, views:680",
+  "status": "scheduled"
+ },
+ {
+  "clip": 520,
+  "hook": "nooooo",
+  "category": "streamer",
+  "score": 793.0,
+  "length_sec": 30.0,
+  "why": "twitch top clip, views:793",
+  "status": "rejected"
+ },
+ {
+  "clip": 519,
+  "hook": "CohhCarnage absolutely LOST it after meeting this cyclist \ud83d\ude2d",
+  "category": "streamer",
+  "score": 22124.0,
+  "length_sec": 60.0,
+  "why": "twitch top clip, views:22124",
+  "status": "scheduled"
+ },
+ {
+  "clip": 518,
+  "hook": "MissMikkaa chased him into a hidden tunnel in GTA 6 \ud83d\ude2d",
+  "category": "streamer",
+  "score": 1120.0,
+  "length_sec": 22.0,
+  "why": "twitch top clip, views:1120",
+  "status": "scheduled"
+ },
+ {
   "clip": 517,
   "hook": "idiot",
   "category": "streamer",
@@ -384,69 +447,6 @@
   "score": 668.0,
   "length_sec": 13.0,
   "why": "twitch top clip, views:668, topic:robbery",
-  "status": "rejected"
- },
- {
-  "clip": 474,
-  "hook": "Suddenly, it became a problem!",
-  "category": "streamer",
-  "score": 673.0,
-  "length_sec": 45.0,
-  "why": "twitch top clip, views:673, topic:robbery",
-  "status": "rejected"
- },
- {
-  "clip": 473,
-  "hook": "Deansocool robbed a bank\u2026 the getaway did not go well \ud83d\udc80",
-  "category": "streamer",
-  "score": 697.0,
-  "length_sec": 23.0,
-  "why": "twitch top clip, views:697, topic:robbery",
-  "status": "scheduled"
- },
- {
-  "clip": 472,
-  "hook": "Swagg pulled off a $100K heist in GTA 6 \ud83d\udcb0",
-  "category": "streamer",
-  "score": 1279.0,
-  "length_sec": 60.0,
-  "why": "twitch top clip, views:1279, topic:robbery",
-  "status": "scheduled"
- },
- {
-  "clip": 471,
-  "hook": "He went to rob the store\u2026 someone was already robbing it \ud83d\ude2d",
-  "category": "streamer",
-  "score": 1212.0,
-  "length_sec": 60.0,
-  "why": "twitch top clip, views:1212, topic:robbery",
-  "status": "scheduled"
- },
- {
-  "clip": 470,
-  "hook": "ptsd",
-  "category": "streamer",
-  "score": 361.0,
-  "length_sec": 60.0,
-  "why": "twitch top clip, views:361",
-  "status": "rejected"
- },
- {
-  "clip": 469,
-  "hook": "14",
-  "category": "streamer",
-  "score": 367.0,
-  "length_sec": 30.0,
-  "why": "twitch top clip, views:367",
-  "status": "rejected"
- },
- {
-  "clip": 468,
-  "hook": ".",
-  "category": "streamer",
-  "score": 480.0,
-  "length_sec": 60.0,
-  "why": "twitch top clip, views:480",
   "status": "rejected"
  }
 ]

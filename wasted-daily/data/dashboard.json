@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-06T13:13:36+00:00",
+ "generated_at": "2026-12-07T13:14:31+00:00",
  "publish_mode": "auto",
  "media_hosting": false,
  "overview": {
-  "total_views": 20073.0,
-  "published": 261,
+  "total_views": 21341.0,
+  "published": 279,
   "followers_gained": 0
  },
  "channels": [
@@ -39,6 +39,69 @@
  ],
  "factory": {
   "sources": [
+   {
+    "id": 383,
+    "title": "editors blur that",
+    "creator": "Jynxzi",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 30.0,
+    "created_at": "2026-12-06T13:14:18+00:00"
+   },
+   {
+    "id": 382,
+    "title": "animal rescue switch up",
+    "creator": "Loserfruit",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 60.0,
+    "created_at": "2026-12-06T13:14:16+00:00"
+   },
+   {
+    "id": 381,
+    "title": "flossing monkey",
+    "creator": "Loserfruit",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 60.0,
+    "created_at": "2026-12-06T13:14:14+00:00"
+   },
+   {
+    "id": 380,
+    "title": "Bye Lucia o7",
+    "creator": "CohhCarnage",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 20.0,
+    "created_at": "2026-12-06T13:14:11+00:00"
+   },
+   {
+    "id": 379,
+    "title": "nooooo",
+    "creator": "Fanum",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 30.0,
+    "created_at": "2026-12-06T13:14:09+00:00"
+   },
+   {
+    "id": 378,
+    "title": "Cohh absolutely LOST it after meeting this Cyclist",
+    "creator": "CohhCarnage",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 60.0,
+    "created_at": "2026-12-06T13:14:07+00:00"
+   },
+   {
+    "id": 377,
+    "title": "Probably not supposed to catch him yet!",
+    "creator": "MissMikkaa",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 22.0,
+    "created_at": "2026-12-06T13:13:46+00:00"
+   },
    {
     "id": 376,
     "title": "idiot",
@@ -155,72 +218,93 @@
     "status": "processed",
     "duration": 17.0,
     "created_at": "2026-12-05T13:14:43+00:00"
-   },
-   {
-    "id": 363,
-    "title": "\ud83d\ude2d",
-    "creator": "Fanum",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 28.0,
-    "created_at": "2026-12-05T13:14:41+00:00"
-   },
-   {
-    "id": 362,
-    "title": "ahahahah",
-    "creator": "Emiru",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 60.0,
-    "created_at": "2026-12-05T13:14:39+00:00"
-   },
-   {
-    "id": 361,
-    "title": "Nick is crazy",
-    "creator": "NickEh30",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 30.0,
-    "created_at": "2026-12-05T13:14:37+00:00"
-   },
-   {
-    "id": 360,
-    "title": "GTAVI Nicks new favorite execution method",
-    "creator": "NickEh30",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 22.0,
-    "created_at": "2026-12-05T13:14:34+00:00"
-   },
-   {
-    "id": 359,
-    "title": "ee",
-    "creator": "Jynxzi",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 38.0,
-    "created_at": "2026-12-05T13:14:32+00:00"
-   },
-   {
-    "id": 358,
-    "title": "Lucia vacuumed up by the international space station? or?? wtf?? \ud83d\ude35\u200d\ud83d\udcab",
-    "creator": "NickEh30",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 32.0,
-    "created_at": "2026-12-05T13:14:30+00:00"
-   },
-   {
-    "id": 357,
-    "title": "Kai plane escape",
-    "creator": "KaiCenat",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 60.0,
-    "created_at": "2026-12-05T13:14:28+00:00"
    }
   ],
   "clips": [
+   {
+    "id": 524,
+    "source_id": 383,
+    "start": 0.0,
+    "end": 30.0,
+    "score": 608.0,
+    "reasons": "[\"twitch top clip\", \"views:608\"]",
+    "category": "streamer",
+    "hook": "editors blur that",
+    "status": "rejected",
+    "created_at": "2026-12-06T13:14:18+00:00"
+   },
+   {
+    "id": 523,
+    "source_id": 382,
+    "start": 0.0,
+    "end": 60.0,
+    "score": 628.0,
+    "reasons": "[\"twitch top clip\", \"views:628\"]",
+    "category": "streamer",
+    "hook": "animal rescue switch up",
+    "status": "rejected",
+    "created_at": "2026-12-06T13:14:16+00:00"
+   },
+   {
+    "id": 522,
+    "source_id": 381,
+    "start": 0.0,
+    "end": 60.0,
+    "score": 671.0,
+    "reasons": "[\"twitch top clip\", \"views:671\"]",
+    "category": "streamer",
+    "hook": "Loserfruit rescued a monkey\u2026 and it started flossing \ud83d\udc12\ud83d\ude2d",
+    "status": "scheduled",
+    "created_at": "2026-12-06T13:14:14+00:00"
+   },
+   {
+    "id": 521,
+    "source_id": 380,
+    "start": 0.0,
+    "end": 20.0,
+    "score": 680.0,
+    "reasons": "[\"twitch top clip\", \"views:680\"]",
+    "category": "streamer",
+    "hook": "CohhCarnage: 'Bye Lucia o7' \ud83d\udc80",
+    "status": "scheduled",
+    "created_at": "2026-12-06T13:14:11+00:00"
+   },
+   {
+    "id": 520,
+    "source_id": 379,
+    "start": 0.0,
+    "end": 30.0,
+    "score": 793.0,
+    "reasons": "[\"twitch top clip\", \"views:793\"]",
+    "category": "streamer",
+    "hook": "nooooo",
+    "status": "rejected",
+    "created_at": "2026-12-06T13:14:09+00:00"
+   },
+   {
+    "id": 519,
+    "source_id": 378,
+    "start": 0.0,
+    "end": 60.0,
+    "score": 22124.0,
+    "reasons": "[\"twitch top clip\", \"views:22124\"]",
+    "category": "streamer",
+    "hook": "CohhCarnage absolutely LOST it after meeting this cyclist \ud83d\ude2d",
+    "status": "scheduled",
+    "created_at": "2026-12-06T13:14:07+00:00"
+   },
+   {
+    "id": 518,
+    "source_id": 377,
+    "start": 0.0,
+    "end": 22.0,
+    "score": 1120.0,
+    "reasons": "[\"twitch top clip\", \"views:1120\"]",
+    "category": "streamer",
+    "hook": "MissMikkaa chased him into a hidden tunnel in GTA 6 \ud83d\ude2d",
+    "status": "scheduled",
+    "created_at": "2026-12-06T13:13:46+00:00"
+   },
    {
     "id": 517,
     "source_id": 376,
@@ -736,96 +820,12 @@
     "hook": "I probably won't be playing COD ever again",
     "status": "rejected",
     "created_at": "2026-12-03T13:15:02+00:00"
-   },
-   {
-    "id": 474,
-    "source_id": 333,
-    "start": 0.0,
-    "end": 45.0,
-    "score": 673.0,
-    "reasons": "[\"twitch top clip\", \"views:673\", \"topic:robbery\"]",
-    "category": "streamer",
-    "hook": "Suddenly, it became a problem!",
-    "status": "rejected",
-    "created_at": "2026-12-03T13:15:00+00:00"
-   },
-   {
-    "id": 473,
-    "source_id": 332,
-    "start": 0.0,
-    "end": 23.0,
-    "score": 697.0,
-    "reasons": "[\"twitch top clip\", \"views:697\", \"topic:robbery\"]",
-    "category": "streamer",
-    "hook": "Deansocool robbed a bank\u2026 the getaway did not go well \ud83d\udc80",
-    "status": "scheduled",
-    "created_at": "2026-12-03T13:14:57+00:00"
-   },
-   {
-    "id": 472,
-    "source_id": 331,
-    "start": 0.0,
-    "end": 60.0,
-    "score": 1279.0,
-    "reasons": "[\"twitch top clip\", \"views:1279\", \"topic:robbery\"]",
-    "category": "streamer",
-    "hook": "Swagg pulled off a $100K heist in GTA 6 \ud83d\udcb0",
-    "status": "scheduled",
-    "created_at": "2026-12-03T13:14:55+00:00"
-   },
-   {
-    "id": 471,
-    "source_id": 330,
-    "start": 0.0,
-    "end": 60.0,
-    "score": 1212.0,
-    "reasons": "[\"twitch top clip\", \"views:1212\", \"topic:robbery\"]",
-    "category": "streamer",
-    "hook": "He went to rob the store\u2026 someone was already robbing it \ud83d\ude2d",
-    "status": "scheduled",
-    "created_at": "2026-12-03T13:14:52+00:00"
-   },
-   {
-    "id": 470,
-    "source_id": 329,
-    "start": 0.0,
-    "end": 60.0,
-    "score": 361.0,
-    "reasons": "[\"twitch top clip\", \"views:361\"]",
-    "category": "streamer",
-    "hook": "ptsd",
-    "status": "rejected",
-    "created_at": "2026-12-02T13:28:14+00:00"
-   },
-   {
-    "id": 469,
-    "source_id": 328,
-    "start": 0.0,
-    "end": 30.0,
-    "score": 367.0,
-    "reasons": "[\"twitch top clip\", \"views:367\"]",
-    "category": "streamer",
-    "hook": "14",
-    "status": "rejected",
-    "created_at": "2026-12-02T13:28:12+00:00"
-   },
-   {
-    "id": 468,
-    "source_id": 327,
-    "start": 0.0,
-    "end": 60.0,
-    "score": 480.0,
-    "reasons": "[\"twitch top clip\", \"views:480\"]",
-    "category": "streamer",
-    "hook": ".",
-    "status": "rejected",
-    "created_at": "2026-12-02T13:28:10+00:00"
    }
   ],
   "counts": {
    "held": 56,
-   "rejected": 366,
-   "scheduled": 95
+   "rejected": 369,
+   "scheduled": 99
   }
  },
  "growth": {
@@ -1032,7 +1032,7 @@
    }
   ],
   "recommendations": [
-   "Double down on 'rp' (median 409 views vs overall 95).",
+   "Double down on 'rp' (median 409 views vs overall 111).",
    "Cut or rework 'gta6' (median 8 views).",
    "Retention: \u226415s clips keep 59% watched vs 29% for longer clips. Trim harder.",
    "Best posting hour so far: 22:00 ET. Test moving a weak slot there."
@@ -1055,6 +1055,84 @@
  },
  "automation": {
   "events": [
+   {
+    "at": "2026-12-07T13:14:30+00:00",
+    "level": "info",
+    "agent": "metrics",
+    "message": "Pulled metrics for 50 post(s)"
+   },
+   {
+    "at": "2026-12-07T13:14:29+00:00",
+    "level": "warn",
+    "agent": "publish",
+    "message": "Nothing to queue (no approved clips with a public video URL)"
+   },
+   {
+    "at": "2026-12-06T13:19:29+00:00",
+    "level": "info",
+    "agent": "publish",
+    "message": "Queued 12 post(s) in mode=auto"
+   },
+   {
+    "at": "2026-12-06T13:19:20+00:00",
+    "level": "info",
+    "agent": "publish",
+    "message": "GTA 6 first: released slots from clips [] for 4 waiting GTA 6 clip(s)"
+   },
+   {
+    "at": "2026-12-06T13:19:10+00:00",
+    "level": "info",
+    "agent": "house",
+    "message": "House-format renders: [518, 519, 521, 522]"
+   },
+   {
+    "at": "2026-12-06T13:14:36+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Rejected clips [520, 523, 524]"
+   },
+   {
+    "at": "2026-12-06T13:14:36+00:00",
+    "level": "info",
+    "agent": "approval",
+    "message": "Approved clips [518, 519, 521, 522]"
+   },
+   {
+    "at": "2026-12-06T13:14:36+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Clip 522 hook -> Loserfruit rescued a monkey\u2026 and it started flossing \ud83d\udc12\ud83d\ude2d"
+   },
+   {
+    "at": "2026-12-06T13:14:36+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Clip 521 hook -> CohhCarnage: 'Bye Lucia o7' \ud83d\udc80"
+   },
+   {
+    "at": "2026-12-06T13:14:36+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Clip 519 hook -> CohhCarnage absolutely LOST it after meeting this cyclist \ud83d\ude2d"
+   },
+   {
+    "at": "2026-12-06T13:14:36+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Clip 518 hook -> MissMikkaa chased him into a hidden tunnel in GTA 6 \ud83d\ude2d"
+   },
+   {
+    "at": "2026-12-06T13:14:18+00:00",
+    "level": "info",
+    "agent": "twitch",
+    "message": "Downloaded 6 Twitch clip(s) for review (no OpusClip credits)"
+   },
+   {
+    "at": "2026-12-06T13:13:46+00:00",
+    "level": "info",
+    "agent": "twitch",
+    "message": "Downloaded 1 Twitch clip(s) for review (no OpusClip credits)"
+   },
    {
     "at": "2026-12-06T13:13:35+00:00",
     "level": "info",
@@ -1216,84 +1294,6 @@
     "level": "info",
     "agent": "editor",
     "message": "Clip 496 hook -> MissMikkaa pulled off 'the perfect robbery' \ud83d\udcb0\ud83d\ude2d"
-   },
-   {
-    "at": "2026-12-05T13:14:43+00:00",
-    "level": "info",
-    "agent": "twitch",
-    "message": "Downloaded 8 Twitch clip(s) for review (no OpusClip credits)"
-   },
-   {
-    "at": "2026-12-05T13:13:57+00:00",
-    "level": "info",
-    "agent": "twitch",
-    "message": "Downloaded 2 Twitch clip(s) for review (no OpusClip credits)"
-   },
-   {
-    "at": "2026-12-05T13:13:43+00:00",
-    "level": "info",
-    "agent": "metrics",
-    "message": "Pulled metrics for 50 post(s)"
-   },
-   {
-    "at": "2026-12-05T13:13:43+00:00",
-    "level": "warn",
-    "agent": "publish",
-    "message": "Nothing to queue (no approved clips with a public video URL)"
-   },
-   {
-    "at": "2026-12-04T13:25:40+00:00",
-    "level": "info",
-    "agent": "publish",
-    "message": "Queued 12 post(s) in mode=auto"
-   },
-   {
-    "at": "2026-12-04T13:25:29+00:00",
-    "level": "info",
-    "agent": "publish",
-    "message": "GTA 6 first: released slots from clips [] for 4 waiting GTA 6 clip(s)"
-   },
-   {
-    "at": "2026-12-04T13:25:29+00:00",
-    "level": "info",
-    "agent": "house",
-    "message": "House-format renders: [491]"
-   },
-   {
-    "at": "2026-12-04T13:23:02+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Clip 491 hook -> NickEh30 sent a flamingo flying in GTA 6 \ud83e\udda9\ud83d\ude2d"
-   },
-   {
-    "at": "2026-12-04T13:22:44+00:00",
-    "level": "info",
-    "agent": "house",
-    "message": "House-format renders: [486, 489, 490, 491]"
-   },
-   {
-    "at": "2026-12-04T13:15:29+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Rejected clips [483, 484, 485, 487, 488, 492, 493, 494, 495]"
-   },
-   {
-    "at": "2026-12-04T13:15:28+00:00",
-    "level": "info",
-    "agent": "approval",
-    "message": "Approved clips [486, 489, 490, 491]"
-   },
-   {
-    "at": "2026-12-04T13:15:28+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Clip 491 hook -> NickEh30 sent him flying\u2026 'at least it wasn't him' \ud83d\ude2d"
-   },
-   {
-    "at": "2026-12-04T13:15:28+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Clip 490 hook -> NickEh30's buggy had zero brakes \ud83d\ude2d"
    }
   ],
   "errors": []
