@@ -1,5 +1,131 @@
 [
  {
+  "at": "2026-12-10T13:13:49+00:00",
+  "kind": "info",
+  "agent": "metrics",
+  "message": "Pulled metrics for 50 post(s)"
+ },
+ {
+  "at": "2026-12-10T13:13:48+00:00",
+  "kind": "warn",
+  "agent": "publish",
+  "message": "Nothing to queue (no approved clips with a public video URL)"
+ },
+ {
+  "at": "2026-12-09T13:21:53+00:00",
+  "kind": "info",
+  "agent": "publish",
+  "message": "Queued 15 post(s) in mode=auto"
+ },
+ {
+  "at": "2026-12-09T13:21:41+00:00",
+  "kind": "info",
+  "agent": "publish",
+  "message": "Queued 6 post(s) in mode=auto"
+ },
+ {
+  "at": "2026-12-09T13:21:36+00:00",
+  "kind": "info",
+  "agent": "publish",
+  "message": "GTA 6 first: released slots from clips [] for 2 waiting GTA 6 clip(s)"
+ },
+ {
+  "at": "2026-12-09T13:21:36+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Rejected clips [588]"
+ },
+ {
+  "at": "2026-12-09T13:21:14+00:00",
+  "kind": "info",
+  "agent": "house",
+  "message": "House-format renders: [575, 583, 588]"
+ },
+ {
+  "at": "2026-12-09T13:21:14+00:00",
+  "kind": "info",
+  "agent": "house",
+  "message": "Clip 596 rejected: no stable facecam for the split layout"
+ },
+ {
+  "at": "2026-12-09T13:18:36+00:00",
+  "kind": "info",
+  "agent": "house",
+  "message": "Clip 581 rejected: no stable facecam for the split layout"
+ },
+ {
+  "at": "2026-12-09T13:16:30+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Rejected clips [580, 582, 584, 585, 586, 587, 589, 590, 591, 592, 593, 594, 595, 597, 598, 599, 600, 601, 602, 603]"
+ },
+ {
+  "at": "2026-12-09T13:16:30+00:00",
+  "kind": "info",
+  "agent": "approval",
+  "message": "Approved clips [581, 583, 588, 596]"
+ },
+ {
+  "at": "2026-12-09T13:16:30+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 596 hook -> MoistCr1TiKaL committed posthumous vehicular manslaughter \ud83d\udc80"
+ },
+ {
+  "at": "2026-12-09T13:16:30+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 588 hook -> TypicalGamer found an unknown island\u2026 with a lost phone on it \ud83d\udc40"
+ },
+ {
+  "at": "2026-12-09T13:16:29+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 583 hook -> NickEh30: 'look at him lol' \ud83d\ude2d"
+ },
+ {
+  "at": "2026-12-09T13:16:29+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 581 hook -> LIRIK found a hidden Easter egg in the ocean \ud83d\udc40"
+ },
+ {
+  "at": "2026-12-09T13:15:55+00:00",
+  "kind": "info",
+  "agent": "twitch",
+  "message": "Downloaded 24 Twitch clip(s) for review (no OpusClip credits)"
+ },
+ {
+  "at": "2026-12-09T13:14:42+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Rejected clips [576, 577, 578, 579]"
+ },
+ {
+  "at": "2026-12-09T13:14:42+00:00",
+  "kind": "info",
+  "agent": "approval",
+  "message": "Approved clips [575]"
+ },
+ {
+  "at": "2026-12-09T13:14:42+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 575 hook -> LuckyChamu's first heist getaway\u2026 in a bright green Lambo \ud83d\udcb0\ud83d\ude2d"
+ },
+ {
+  "at": "2026-12-09T13:14:27+00:00",
+  "kind": "info",
+  "agent": "twitch",
+  "message": "Downloaded 4 Twitch clip(s) for review (no OpusClip credits)"
+ },
+ {
+  "at": "2026-12-09T13:13:57+00:00",
+  "kind": "info",
+  "agent": "twitch",
+  "message": "Downloaded 1 Twitch clip(s) for review (no OpusClip credits)"
+ },
+ {
   "at": "2026-12-09T13:13:45+00:00",
   "kind": "info",
   "agent": "metrics",
@@ -114,169 +240,43 @@
   "message": "Clip 556 hook -> CohhCarnage finally found something normal in GTA 6 \ud83d\ude2d"
  },
  {
-  "at": "2026-12-08T13:15:20+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 553 hook -> Alyska's robbery went wrong\u2026 so she floored it \ud83d\udcb0\ud83d\ude2d"
- },
- {
-  "at": "2026-12-08T13:14:43+00:00",
-  "kind": "info",
-  "agent": "twitch",
-  "message": "Downloaded 3 Twitch clip(s) for review (no OpusClip credits)"
- },
- {
-  "at": "2026-12-08T13:14:06+00:00",
-  "kind": "info",
-  "agent": "twitch",
-  "message": "Downloaded 1 Twitch clip(s) for review (no OpusClip credits)"
- },
- {
-  "at": "2026-12-08T13:13:53+00:00",
-  "kind": "info",
-  "agent": "metrics",
-  "message": "Pulled metrics for 50 post(s)"
- },
- {
-  "at": "2026-12-08T13:13:52+00:00",
-  "kind": "warn",
-  "agent": "publish",
-  "message": "Nothing to queue (no approved clips with a public video URL)"
- },
- {
-  "at": "2026-12-07T13:30:48+00:00",
-  "kind": "info",
-  "agent": "publish",
-  "message": "Queued 6 post(s) in mode=auto"
- },
- {
-  "at": "2026-12-07T13:30:42+00:00",
-  "kind": "info",
-  "agent": "publish",
-  "message": "GTA 6 first: released slots from clips [] for 2 waiting GTA 6 clip(s)"
- },
- {
-  "at": "2026-12-07T13:30:34+00:00",
-  "kind": "info",
-  "agent": "house",
-  "message": "House-format renders: [551, 552]"
- },
- {
-  "at": "2026-12-07T13:27:45+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Rejected clips [546, 547, 548, 549, 550]"
- },
- {
-  "at": "2026-12-07T13:27:45+00:00",
-  "kind": "info",
-  "agent": "approval",
-  "message": "Approved clips [551, 552]"
- },
- {
-  "at": "2026-12-07T13:27:44+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 552 hook -> PlaqueBoyMax tried flying the seaplane\u2026 'how do I' \ud83d\ude2d"
- },
- {
-  "at": "2026-12-07T13:27:44+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 551 hook -> xQc's 5-star getaway in GTA 6 \ud83d\ude2d"
- },
- {
-  "at": "2026-12-07T13:27:29+00:00",
-  "kind": "info",
-  "agent": "twitch",
-  "message": "Downloaded 7 Twitch clip(s) for review (no OpusClip credits)"
- },
- {
-  "at": "2026-12-07T13:26:45+00:00",
-  "kind": "info",
-  "agent": "publish",
-  "message": "Queued 12 post(s) in mode=auto"
- },
- {
-  "at": "2026-12-07T13:26:34+00:00",
-  "kind": "info",
-  "agent": "publish",
-  "message": "GTA 6 first: released slots from clips [] for 4 waiting GTA 6 clip(s)"
- },
- {
-  "at": "2026-12-07T13:26:34+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Rejected clips [545]"
- },
- {
-  "at": "2026-12-07T13:26:18+00:00",
-  "kind": "info",
-  "agent": "house",
-  "message": "House-format renders: [525, 526, 534, 537, 545]"
- },
- {
-  "at": "2026-12-07T13:21:14+00:00",
-  "kind": "info",
-  "agent": "house",
-  "message": "Clip 530 rejected: no stable facecam for the split layout"
- },
- {
-  "at": "2026-12-07T13:17:05+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Rejected clips [531, 532, 533, 535, 536, 538, 539, 540, 541, 542, 543, 544]"
- },
- {
-  "at": "2026-12-07T13:17:05+00:00",
-  "kind": "info",
-  "agent": "approval",
-  "message": "Approved clips [534, 537, 545]"
- },
- {
-  "at": "2026-12-07T13:17:05+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 545 hook -> xQc's helicopter confidence ended in a mission fail \ud83d\udc80"
- },
- {
-  "at": "2026-12-09T13:13:45+00:00",
+  "at": "2026-12-10T13:13:49+00:00",
   "kind": "recommendation",
   "agent": "growth",
-  "message": "Double down on 'rp' (median 409 views vs overall 111)."
+  "message": "Double down on 'rp' (median 409 views vs overall 113)."
  },
  {
-  "at": "2026-12-09T13:13:45+00:00",
+  "at": "2026-12-10T13:13:49+00:00",
   "kind": "recommendation",
   "agent": "growth",
   "message": "Cut or rework 'gta6' (median 8 views)."
  },
  {
-  "at": "2026-12-09T13:13:45+00:00",
+  "at": "2026-12-10T13:13:49+00:00",
   "kind": "recommendation",
   "agent": "growth",
-  "message": "Retention: \u226415s clips keep 59% watched vs 29% for longer clips. Trim harder."
+  "message": "Retention: \u226415s clips keep 59% watched vs 30% for longer clips. Trim harder."
  },
  {
-  "at": "2026-12-09T13:13:45+00:00",
+  "at": "2026-12-10T13:13:49+00:00",
   "kind": "recommendation",
   "agent": "growth",
   "message": "Best posting hour so far: 22:00 ET. Test moving a weak slot there."
  },
  {
-  "at": "2026-12-09T13:13:45+00:00",
+  "at": "2026-12-10T13:13:49+00:00",
   "kind": "blocker",
   "agent": "setup",
   "message": "No public video hosting yet, so Buffer can't fetch clips. Needs a storage choice (see ARCHITECTURE.md)."
  },
  {
-  "at": "2026-12-09T13:13:45+00:00",
+  "at": "2026-12-10T13:13:49+00:00",
   "kind": "blocker",
   "agent": "setup",
   "message": "No owned or licensed GTA footage yet. Record gameplay or sign up creators before real clips can be made."
  },
  {
-  "at": "2026-12-09T13:13:45+00:00",
+  "at": "2026-12-10T13:13:49+00:00",
   "kind": "blocker",
   "agent": "setup",
   "message": "YouTube, Facebook and Threads not connected (Buffer free plan allows 3 channels)."
