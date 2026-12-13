@@ -216,7 +216,8 @@ def release_slot(con, clip_id):
         except Exception as e:
             db.log(con, "publish", f"Could not remove post {pid} for clip {clip_id}: {e}", level="warn")
         con.execute("UPDATE posts SET status='removed' WHERE id=?", (r["id"],))
-    con.execute("UPDATE clips SET status='approved' WHERE id=?", (clip_id,))
+    sent = con.execute("SELECT 1 FROM posts WHERE clip_id=? AND status='sent'", (clip_id,)).fetchone()
+    con.execute("UPDATE clips SET status=? WHERE id=?", ("published" if sent else "approved", clip_id))   # never re-post a sent clip
     con.commit()
 
 
