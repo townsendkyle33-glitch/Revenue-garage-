@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-13T13:14:26+00:00",
+ "generated_at": "2026-12-14T13:13:59+00:00",
  "publish_mode": "auto",
  "media_hosting": false,
  "overview": {
-  "total_views": 30253.0,
-  "published": 387,
+  "total_views": 30865.0,
+  "published": 405,
   "followers_gained": 0
  },
  "channels": [
@@ -39,6 +39,69 @@
  ],
  "factory": {
   "sources": [
+   {
+    "id": 565,
+    "title": "WHAT ARE YOU DOING COHH?!",
+    "creator": "CohhCarnage",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 53.0,
+    "created_at": "2026-12-13T13:15:24+00:00"
+   },
+   {
+    "id": 564,
+    "title": "helping a lady",
+    "creator": "Emiru",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 60.0,
+    "created_at": "2026-12-13T13:15:22+00:00"
+   },
+   {
+    "id": 563,
+    "title": "participate?",
+    "creator": "Emiru",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 60.0,
+    "created_at": "2026-12-13T13:15:20+00:00"
+   },
+   {
+    "id": 562,
+    "title": "(RARE DROPS) ROBBING BANK VAULTS WITH CHEAD CODES \ud83c\udf34| Underdog, !Rips and #UDPartner",
+    "creator": "Swagg",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 42.0,
+    "created_at": "2026-12-13T13:14:51+00:00"
+   },
+   {
+    "id": 561,
+    "title": "LEARNING HOW TO COMMIT CRIME  | Live on !YouTube  | @quarterjade247",
+    "creator": "QuarterJade",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 45.0,
+    "created_at": "2026-12-13T13:14:49+00:00"
+   },
+   {
+    "id": 560,
+    "title": "\ud83d\ude31 WE BACK \ud83d\udfe5 GTA CHALLENGES \ud83d\udfe5 CHAPTER 3 FINALE \ud83d\udfe5 ROBBING EVERY BANK \ud83d\udfe5 LETS GO \ud83d\udfe5 !sub !prime",
+    "creator": "YoThatsEJ",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 36.0,
+    "created_at": "2026-12-13T13:14:47+00:00"
+   },
+   {
+    "id": 559,
+    "title": "fanut start is gta planning to rob a bank",
+    "creator": "Fanum",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 30.0,
+    "created_at": "2026-12-13T13:14:45+00:00"
+   },
    {
     "id": 558,
     "title": "Powerful Shi",
@@ -155,72 +218,93 @@
     "status": "processed",
     "duration": 30.0,
     "created_at": "2026-12-12T23:30:10+00:00"
-   },
-   {
-    "id": 545,
-    "title": "died",
-    "creator": "Relio313",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 50.0,
-    "created_at": "2026-12-12T23:30:08+00:00"
-   },
-   {
-    "id": 544,
-    "title": "GOT EVIL GTA6",
-    "creator": "Relio313",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 27.0,
-    "created_at": "2026-12-12T23:30:06+00:00"
-   },
-   {
-    "id": 543,
-    "title": "bro was not playin \ud83d\ude2d",
-    "creator": "Relio313",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 30.0,
-    "created_at": "2026-12-12T23:30:04+00:00"
-   },
-   {
-    "id": 542,
-    "title": "Goku in Gta6",
-    "creator": "Relio313",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 37.0,
-    "created_at": "2026-12-12T23:30:02+00:00"
-   },
-   {
-    "id": 541,
-    "title": "GOT MY CUZ IN GTA",
-    "creator": "Relio313",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 30.0,
-    "created_at": "2026-12-12T23:30:00+00:00"
-   },
-   {
-    "id": 540,
-    "title": "OFFICAL GLITCHED GTA 6 GAMEPLAY",
-    "creator": "Relio313",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 30.0,
-    "created_at": "2026-12-12T23:29:58+00:00"
-   },
-   {
-    "id": 539,
-    "title": "bro cant drive \ud83d\ude02",
-    "creator": "Relio313",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 30.0,
-    "created_at": "2026-12-12T23:29:56+00:00"
    }
   ],
   "clips": [
+   {
+    "id": 712,
+    "source_id": 565,
+    "start": 0.0,
+    "end": 53.0,
+    "score": 410.0,
+    "reasons": "[\"twitch top clip\", \"views:410\", \"topic:robbery\"]",
+    "category": "streamer",
+    "hook": "CohhCarnage in the bank vault: 'WHAT ARE YOU DOING?!' \ud83d\udcb0\ud83d\ude2d",
+    "status": "scheduled",
+    "created_at": "2026-12-13T13:15:24+00:00"
+   },
+   {
+    "id": 711,
+    "source_id": 564,
+    "start": 0.0,
+    "end": 60.0,
+    "score": 491.0,
+    "reasons": "[\"twitch top clip\", \"views:491\"]",
+    "category": "streamer",
+    "hook": "helping a lady",
+    "status": "rejected",
+    "created_at": "2026-12-13T13:15:22+00:00"
+   },
+   {
+    "id": 710,
+    "source_id": 563,
+    "start": 0.0,
+    "end": 60.0,
+    "score": 648.0,
+    "reasons": "[\"twitch top clip\", \"views:648\"]",
+    "category": "streamer",
+    "hook": "participate?",
+    "status": "rejected",
+    "created_at": "2026-12-13T13:15:20+00:00"
+   },
+   {
+    "id": 709,
+    "source_id": 562,
+    "start": 0.0,
+    "end": 42.0,
+    "score": 343.0,
+    "reasons": "[\"twitch top clip\", \"views:343\", \"topic:robbery\"]",
+    "category": "streamer",
+    "hook": "(RARE DROPS) ROBBING BANK VAULTS WITH CHEAD CODES \ud83c\udf34| Underdog, !Rips and #UDPartner",
+    "status": "rejected",
+    "created_at": "2026-12-13T13:14:51+00:00"
+   },
+   {
+    "id": 708,
+    "source_id": 561,
+    "start": 0.0,
+    "end": 45.0,
+    "score": 448.0,
+    "reasons": "[\"twitch top clip\", \"views:448\", \"topic:robbery\"]",
+    "category": "streamer",
+    "hook": "LEARNING HOW TO COMMIT CRIME  | Live on !YouTube  | @quarterjade247",
+    "status": "rejected",
+    "created_at": "2026-12-13T13:14:49+00:00"
+   },
+   {
+    "id": 707,
+    "source_id": 560,
+    "start": 0.0,
+    "end": 36.0,
+    "score": 486.0,
+    "reasons": "[\"twitch top clip\", \"views:486\", \"topic:robbery\"]",
+    "category": "streamer",
+    "hook": "YoThatsEJ tried robbing every bank in GTA 6\u2026 FAILED \ud83d\udc80",
+    "status": "scheduled",
+    "created_at": "2026-12-13T13:14:47+00:00"
+   },
+   {
+    "id": 706,
+    "source_id": 559,
+    "start": 0.0,
+    "end": 30.0,
+    "score": 1001.0,
+    "reasons": "[\"twitch top clip\", \"views:1001\", \"topic:robbery\"]",
+    "category": "streamer",
+    "hook": "Fanum is planning to rob a bank in GTA 6 \ud83d\udcb0\ud83d\ude2d",
+    "status": "scheduled",
+    "created_at": "2026-12-13T13:14:45+00:00"
+   },
    {
     "id": 705,
     "source_id": 558,
@@ -736,96 +820,13 @@
     "hook": ".?",
     "status": "rejected",
     "created_at": "2026-12-12T13:14:26+00:00"
-   },
-   {
-    "id": 662,
-    "source_id": 516,
-    "start": 0.0,
-    "end": 43.0,
-    "score": 338.0,
-    "reasons": "[\"twitch top clip\", \"views:338\", \"topic:robbery\"]",
-    "category": "streamer",
-    "hook": "AstaBush: how NOT to dispose of evidence \ud83d\udc80",
-    "status": "scheduled",
-    "created_at": "2026-12-12T13:14:04+00:00"
-   },
-   {
-    "id": 661,
-    "source_id": 515,
-    "start": 0.0,
-    "end": 53.0,
-    "score": 550.0,
-    "reasons": "[\"twitch top clip\", \"views:550\", \"topic:robbery\"]",
-    "category": "streamer",
-    "hook": "LEARNING HOW TO COMMIT CRIME  | Live on !YouTube  | @quarterjade247",
-    "status": "rejected",
-    "created_at": "2026-12-12T13:14:02+00:00"
-   },
-   {
-    "id": 660,
-    "source_id": 514,
-    "start": 0.0,
-    "end": 21.0,
-    "score": 8751.0,
-    "reasons": "[\"twitch top clip\", \"views:8751\", \"topic:robbery\"]",
-    "category": "streamer",
-    "hook": "Evicted from yet another house, Erobb dances with his new girl from Antarctica",
-    "status": "rejected",
-    "created_at": "2026-12-12T13:14:00+00:00"
-   },
-   {
-    "id": 659,
-    "source_id": 513,
-    "start": 0.0,
-    "end": 43.0,
-    "score": 594.0,
-    "reasons": "[\"twitch top clip\", \"views:594\"]",
-    "category": "streamer",
-    "hook": "S OMEGALUL BAD",
-    "status": "rejected",
-    "created_at": "2026-12-11T13:15:34+00:00"
-   },
-   {
-    "id": 658,
-    "source_id": 512,
-    "start": 0.0,
-    "end": 34.0,
-    "score": 761.0,
-    "reasons": "[\"twitch top clip\", \"views:761\"]",
-    "category": "streamer",
-    "hook": "\ud83d\ude2d",
-    "status": "rejected",
-    "created_at": "2026-12-11T13:15:32+00:00"
-   },
-   {
-    "id": 657,
-    "source_id": 511,
-    "start": 0.0,
-    "end": 60.0,
-    "score": 820.0,
-    "reasons": "[\"twitch top clip\", \"views:820\"]",
-    "category": "streamer",
-    "hook": "timthetatman - Highlight f31cbb Part 03",
-    "status": "rejected",
-    "created_at": "2026-12-11T13:15:30+00:00"
-   },
-   {
-    "id": 656,
-    "source_id": 510,
-    "start": 0.0,
-    "end": 30.0,
-    "score": 995.0,
-    "reasons": "[\"twitch top clip\", \"views:995\"]",
-    "category": "streamer",
-    "hook": "shroud: 'Dip! Dip! Dip! We are good!' \ud83d\ude2d",
-    "status": "rejected",
-    "created_at": "2026-12-11T13:15:27+00:00"
    }
   ],
   "counts": {
    "held": 56,
-   "rejected": 507,
-   "scheduled": 142
+   "published": 1,
+   "rejected": 511,
+   "scheduled": 144
   }
  },
  "growth": {
@@ -840,15 +841,15 @@
     "category": "streamer",
     "hook": "NickEh30's motorcycle incident \ud83d\udc80",
     "length": 30.0,
-    "views": 1488.0,
-    "reach": 438.0,
+    "views": 1548.0,
+    "reach": 1289.0,
     "likes": null,
     "comments": 0.0,
     "shares": 2.0,
     "saves": null,
     "follows": null,
-    "avg_watch_sec": 14.35,
-    "hours_after": 44.70588549194444
+    "avg_watch_sec": 14.17,
+    "hours_after": 68.69848624111111
    },
    {
     "post_id": 213,
@@ -1032,7 +1033,7 @@
    }
   ],
   "recommendations": [
-   "Double down on 'rp' (median 409 views vs overall 111).",
+   "Double down on 'rp' (median 409 views vs overall 108).",
    "Cut or rework 'gta6' (median 8 views).",
    "Retention: \u226415s clips keep 59% watched vs 29% for longer clips. Trim harder.",
    "Best posting hour so far: 22:00 ET. Test moving a weak slot there."
@@ -1055,6 +1056,72 @@
  },
  "automation": {
   "events": [
+   {
+    "at": "2026-12-14T13:13:59+00:00",
+    "level": "info",
+    "agent": "metrics",
+    "message": "Pulled metrics for 50 post(s)"
+   },
+   {
+    "at": "2026-12-14T13:13:58+00:00",
+    "level": "warn",
+    "agent": "publish",
+    "message": "Nothing to queue (no approved clips with a public video URL)"
+   },
+   {
+    "at": "2026-12-13T13:20:10+00:00",
+    "level": "info",
+    "agent": "publish",
+    "message": "Queued 15 post(s) in mode=auto"
+   },
+   {
+    "at": "2026-12-13T13:19:38+00:00",
+    "level": "info",
+    "agent": "house",
+    "message": "House-format renders: [706, 707, 712]"
+   },
+   {
+    "at": "2026-12-13T13:15:42+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Rejected clips [708, 709, 710, 711]"
+   },
+   {
+    "at": "2026-12-13T13:15:42+00:00",
+    "level": "info",
+    "agent": "approval",
+    "message": "Approved clips [706, 707, 712]"
+   },
+   {
+    "at": "2026-12-13T13:15:41+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Clip 712 hook -> CohhCarnage in the bank vault: 'WHAT ARE YOU DOING?!' \ud83d\udcb0\ud83d\ude2d"
+   },
+   {
+    "at": "2026-12-13T13:15:41+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Clip 707 hook -> YoThatsEJ tried robbing every bank in GTA 6\u2026 FAILED \ud83d\udc80"
+   },
+   {
+    "at": "2026-12-13T13:15:41+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Clip 706 hook -> Fanum is planning to rob a bank in GTA 6 \ud83d\udcb0\ud83d\ude2d"
+   },
+   {
+    "at": "2026-12-13T13:15:24+00:00",
+    "level": "info",
+    "agent": "twitch",
+    "message": "Downloaded 3 Twitch clip(s) for review (no OpusClip credits)"
+   },
+   {
+    "at": "2026-12-13T13:14:51+00:00",
+    "level": "info",
+    "agent": "twitch",
+    "message": "Downloaded 4 Twitch clip(s) for review (no OpusClip credits)"
+   },
    {
     "at": "2026-12-13T13:14:25+00:00",
     "level": "info",
@@ -1228,72 +1295,6 @@
     "level": "info",
     "agent": "editor",
     "message": "Clip 681 hook -> A random dude hopped into Agent00's car \ud83d\ude2d"
-   },
-   {
-    "at": "2026-12-12T13:16:12+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Clip 675 hook -> Ludwig's side gig lasted 10 seconds \ud83d\udc80"
-   },
-   {
-    "at": "2026-12-12T13:16:12+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Clip 672 hook -> Stable Ronaldo: 'no witnesses' \ud83d\ude2d"
-   },
-   {
-    "at": "2026-12-12T13:16:11+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Clip 671 hook -> shroud: 'Regroup!' *HONK HONK* \ud83d\ude2d"
-   },
-   {
-    "at": "2026-12-12T13:16:11+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Clip 669 hook -> Speed fought 2 gang members\u2026 in a burning building \ud83d\udd25\ud83d\ude2d"
-   },
-   {
-    "at": "2026-12-12T13:15:47+00:00",
-    "level": "info",
-    "agent": "twitch",
-    "message": "Downloaded 16 Twitch clip(s) for review (no OpusClip credits)"
-   },
-   {
-    "at": "2026-12-12T13:14:53+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Rejected clips [660, 661, 663, 664, 665, 666, 668]"
-   },
-   {
-    "at": "2026-12-12T13:14:53+00:00",
-    "level": "info",
-    "agent": "approval",
-    "message": "Approved clips [662, 667]"
-   },
-   {
-    "at": "2026-12-12T13:14:53+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Clip 667 hook -> CohhCarnage's bike had other plans \ud83d\ude2d"
-   },
-   {
-    "at": "2026-12-12T13:14:53+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Clip 662 hook -> AstaBush: how NOT to dispose of evidence \ud83d\udc80"
-   },
-   {
-    "at": "2026-12-12T13:14:36+00:00",
-    "level": "info",
-    "agent": "twitch",
-    "message": "Downloaded 6 Twitch clip(s) for review (no OpusClip credits)"
-   },
-   {
-    "at": "2026-12-12T13:14:04+00:00",
-    "level": "info",
-    "agent": "twitch",
-    "message": "Downloaded 3 Twitch clip(s) for review (no OpusClip credits)"
    }
   ],
   "errors": []

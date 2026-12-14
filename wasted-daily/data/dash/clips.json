@@ -1,5 +1,68 @@
 [
  {
+  "clip": 712,
+  "hook": "CohhCarnage in the bank vault: 'WHAT ARE YOU DOING?!' \ud83d\udcb0\ud83d\ude2d",
+  "category": "streamer",
+  "score": 410.0,
+  "length_sec": 53.0,
+  "why": "twitch top clip, views:410, topic:robbery",
+  "status": "scheduled"
+ },
+ {
+  "clip": 711,
+  "hook": "helping a lady",
+  "category": "streamer",
+  "score": 491.0,
+  "length_sec": 60.0,
+  "why": "twitch top clip, views:491",
+  "status": "rejected"
+ },
+ {
+  "clip": 710,
+  "hook": "participate?",
+  "category": "streamer",
+  "score": 648.0,
+  "length_sec": 60.0,
+  "why": "twitch top clip, views:648",
+  "status": "rejected"
+ },
+ {
+  "clip": 709,
+  "hook": "(RARE DROPS) ROBBING BANK VAULTS WITH CHEAD CODES \ud83c\udf34| Underdog, !Rips and #UDPartner",
+  "category": "streamer",
+  "score": 343.0,
+  "length_sec": 42.0,
+  "why": "twitch top clip, views:343, topic:robbery",
+  "status": "rejected"
+ },
+ {
+  "clip": 708,
+  "hook": "LEARNING HOW TO COMMIT CRIME  | Live on !YouTube  | @quarterjade247",
+  "category": "streamer",
+  "score": 448.0,
+  "length_sec": 45.0,
+  "why": "twitch top clip, views:448, topic:robbery",
+  "status": "rejected"
+ },
+ {
+  "clip": 707,
+  "hook": "YoThatsEJ tried robbing every bank in GTA 6\u2026 FAILED \ud83d\udc80",
+  "category": "streamer",
+  "score": 486.0,
+  "length_sec": 36.0,
+  "why": "twitch top clip, views:486, topic:robbery",
+  "status": "scheduled"
+ },
+ {
+  "clip": 706,
+  "hook": "Fanum is planning to rob a bank in GTA 6 \ud83d\udcb0\ud83d\ude2d",
+  "category": "streamer",
+  "score": 1001.0,
+  "length_sec": 30.0,
+  "why": "twitch top clip, views:1001, topic:robbery",
+  "status": "scheduled"
+ },
+ {
   "clip": 705,
   "hook": "Powerful Shi",
   "category": "streamer",
@@ -384,69 +447,6 @@
   "score": 660.0,
   "length_sec": 60.0,
   "why": "twitch top clip, views:660",
-  "status": "rejected"
- },
- {
-  "clip": 662,
-  "hook": "AstaBush: how NOT to dispose of evidence \ud83d\udc80",
-  "category": "streamer",
-  "score": 338.0,
-  "length_sec": 43.0,
-  "why": "twitch top clip, views:338, topic:robbery",
-  "status": "scheduled"
- },
- {
-  "clip": 661,
-  "hook": "LEARNING HOW TO COMMIT CRIME  | Live on !YouTube  | @quarterjade247",
-  "category": "streamer",
-  "score": 550.0,
-  "length_sec": 53.0,
-  "why": "twitch top clip, views:550, topic:robbery",
-  "status": "rejected"
- },
- {
-  "clip": 660,
-  "hook": "Evicted from yet another house, Erobb dances with his new girl from Antarctica",
-  "category": "streamer",
-  "score": 8751.0,
-  "length_sec": 21.0,
-  "why": "twitch top clip, views:8751, topic:robbery",
-  "status": "rejected"
- },
- {
-  "clip": 659,
-  "hook": "S OMEGALUL BAD",
-  "category": "streamer",
-  "score": 594.0,
-  "length_sec": 43.0,
-  "why": "twitch top clip, views:594",
-  "status": "rejected"
- },
- {
-  "clip": 658,
-  "hook": "\ud83d\ude2d",
-  "category": "streamer",
-  "score": 761.0,
-  "length_sec": 34.0,
-  "why": "twitch top clip, views:761",
-  "status": "rejected"
- },
- {
-  "clip": 657,
-  "hook": "timthetatman - Highlight f31cbb Part 03",
-  "category": "streamer",
-  "score": 820.0,
-  "length_sec": 60.0,
-  "why": "twitch top clip, views:820",
-  "status": "rejected"
- },
- {
-  "clip": 656,
-  "hook": "shroud: 'Dip! Dip! Dip! We are good!' \ud83d\ude2d",
-  "category": "streamer",
-  "score": 995.0,
-  "length_sec": 30.0,
-  "why": "twitch top clip, views:995",
   "status": "rejected"
  }
 ]
