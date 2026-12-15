@@ -1,5 +1,167 @@
 [
  {
+  "at": "2026-12-15T13:14:07+00:00",
+  "kind": "info",
+  "agent": "metrics",
+  "message": "Pulled metrics for 50 post(s)"
+ },
+ {
+  "at": "2026-12-15T13:14:06+00:00",
+  "kind": "warn",
+  "agent": "publish",
+  "message": "Nothing to queue (no approved clips with a public video URL)"
+ },
+ {
+  "at": "2026-12-14T23:54:57+00:00",
+  "kind": "info",
+  "agent": "metrics",
+  "message": "Pulled metrics for 50 post(s)"
+ },
+ {
+  "at": "2026-12-14T23:54:37+00:00",
+  "kind": "info",
+  "agent": "publish",
+  "message": "Queued 30 post(s) in mode=auto"
+ },
+ {
+  "at": "2026-12-14T23:53:54+00:00",
+  "kind": "info",
+  "agent": "house",
+  "message": "House-format renders: [742]"
+ },
+ {
+  "at": "2026-12-14T23:42:57+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Rejected clips [728, 729, 730, 731, 732, 735, 739, 743, 744, 745, 746]"
+ },
+ {
+  "at": "2026-12-14T23:42:57+00:00",
+  "kind": "info",
+  "agent": "approval",
+  "message": "Approved clips [733, 734, 736, 737, 738, 740, 741, 742]"
+ },
+ {
+  "at": "2026-12-14T23:42:57+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 742 hook -> NEEKDUCE's first dive in GTA 6\u2026 WASTED \ud83d\udc80"
+ },
+ {
+  "at": "2026-12-14T23:42:57+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 741 hook -> NEEKDUCE vs the man on the mobility scooter\u2026 LIFE ALERT \ud83d\ude2d"
+ },
+ {
+  "at": "2026-12-14T23:42:57+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 740 hook -> NEEKDUCE found out the bridge doesn't connect \ud83d\udc80"
+ },
+ {
+  "at": "2026-12-14T23:42:57+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 738 hook -> NEEKDUCE: 'I CAN'T HIT HIM?!' \ud83d\ude2d"
+ },
+ {
+  "at": "2026-12-14T23:42:56+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 737 hook -> NEEKDUCE pulled off GTA 6's easiest cop chase \ud83d\ude2d"
+ },
+ {
+  "at": "2026-12-14T23:42:56+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 736 hook -> NEEKDUCE tried talking to a horse\u2026 *horse sounds* \ud83d\udc34\ud83d\ude2d"
+ },
+ {
+  "at": "2026-12-14T23:42:56+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 734 hook -> NEEKDUCE: 'IT'S ALL OVER ME MAN' \ud83d\ude2d"
+ },
+ {
+  "at": "2026-12-14T23:42:56+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 733 hook -> NEEKDUCE met the most 'Ho Braddah' NPC in GTA 6 \ud83e\udd19\ud83d\ude2d"
+ },
+ {
+  "at": "2026-12-14T23:42:17+00:00",
+  "kind": "info",
+  "agent": "twitch",
+  "message": "Downloaded 19 Twitch clip(s) for review (no OpusClip credits)"
+ },
+ {
+  "at": "2026-12-14T13:18:27+00:00",
+  "kind": "info",
+  "agent": "publish",
+  "message": "Queued 6 post(s) in mode=auto"
+ },
+ {
+  "at": "2026-12-14T13:18:23+00:00",
+  "kind": "info",
+  "agent": "publish",
+  "message": "GTA 6 first: released slots from clips [] for 2 waiting GTA 6 clip(s)"
+ },
+ {
+  "at": "2026-12-14T13:18:14+00:00",
+  "kind": "info",
+  "agent": "house",
+  "message": "House-format renders: [725, 726]"
+ },
+ {
+  "at": "2026-12-14T13:16:00+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Rejected clips [720, 721, 722, 723, 724, 727]"
+ },
+ {
+  "at": "2026-12-14T13:15:59+00:00",
+  "kind": "info",
+  "agent": "approval",
+  "message": "Approved clips [725, 726]"
+ },
+ {
+  "at": "2026-12-14T13:15:59+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 726 hook -> Ludwig: 'he's alive\u2026 literally fine bro' \ud83d\ude2d"
+ },
+ {
+  "at": "2026-12-14T13:15:59+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 725 hook -> Ludwig's 'goated driving' in GTA 6 \ud83d\udc80"
+ },
+ {
+  "at": "2026-12-14T13:15:39+00:00",
+  "kind": "info",
+  "agent": "twitch",
+  "message": "Downloaded 8 Twitch clip(s) for review (no OpusClip credits)"
+ },
+ {
+  "at": "2026-12-14T13:15:02+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Rejected clips [713, 714, 715, 716, 717, 718, 719]"
+ },
+ {
+  "at": "2026-12-14T13:14:42+00:00",
+  "kind": "info",
+  "agent": "twitch",
+  "message": "Downloaded 7 Twitch clip(s) for review (no OpusClip credits)"
+ },
+ {
+  "at": "2026-12-14T13:14:08+00:00",
+  "kind": "info",
+  "agent": "twitch",
+  "message": "Downloaded 0 Twitch clip(s) for review (no OpusClip credits)"
+ },
+ {
   "at": "2026-12-14T13:13:59+00:00",
   "kind": "info",
   "agent": "metrics",
@@ -78,205 +240,43 @@
   "message": "Nothing to queue (no approved clips with a public video URL)"
  },
  {
-  "at": "2026-12-12T23:43:21+00:00",
-  "kind": "info",
-  "agent": "publish",
-  "message": "Queued 15 post(s) in mode=auto"
- },
- {
-  "at": "2026-12-12T23:42:54+00:00",
-  "kind": "info",
-  "agent": "publish",
-  "message": "Queued 27 post(s) in mode=auto"
- },
- {
-  "at": "2026-12-12T23:42:11+00:00",
-  "kind": "info",
-  "agent": "house",
-  "message": "House-format renders: [701]"
- },
- {
-  "at": "2026-12-12T23:42:11+00:00",
-  "kind": "info",
-  "agent": "house",
-  "message": "Clip 703 rejected: no stable facecam for the split layout"
- },
- {
-  "at": "2026-12-12T23:32:55+00:00",
-  "kind": "info",
-  "agent": "house",
-  "message": "Clip 689 rejected: no stable facecam for the split layout"
- },
- {
-  "at": "2026-12-12T23:31:14+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Rejected clips [687, 688, 690, 691, 696, 698, 699, 700, 702, 704, 705]"
- },
- {
-  "at": "2026-12-12T23:31:14+00:00",
-  "kind": "info",
-  "agent": "approval",
-  "message": "Approved clips [686, 689, 692, 693, 694, 695, 697, 701, 703]"
- },
- {
-  "at": "2026-12-12T23:31:14+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 703 hook -> Relio's character turned shiny white mid-mission \ud83d\udc80"
- },
- {
-  "at": "2026-12-12T23:31:14+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 701 hook -> Relio's glitched GTA 6 has rocket bullets \ud83d\ude80\ud83d\ude2d"
- },
- {
-  "at": "2026-12-12T23:31:14+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 697 hook -> Relio: 'idk what even is this' \ud83d\udc80"
- },
- {
-  "at": "2026-12-12T23:31:13+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 695 hook -> Why is the car green?? Relio's GTA 6 is glitched \ud83d\ude2d"
- },
- {
-  "at": "2026-12-12T23:31:13+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 694 hook -> Relio has no idea what's going on in his GTA 6 \ud83d\ude2d"
- },
- {
-  "at": "2026-12-12T23:31:13+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 693 hook -> Relio's glitched GTA 6 gave him powers \ud83d\ude2d"
- },
- {
-  "at": "2026-12-12T23:31:13+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 692 hook -> Relio's GTA 6 is so glitched\u2026 Sonic showed up \ud83d\udc80"
- },
- {
-  "at": "2026-12-12T23:31:13+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 689 hook -> Relio found Goku in his glitched GTA 6 \ud83d\ude2d"
- },
- {
-  "at": "2026-12-12T23:31:12+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 686 hook -> Relio's glitched GTA 6: bro cannot drive \ud83d\ude2d"
- },
- {
-  "at": "2026-12-12T23:30:37+00:00",
-  "kind": "info",
-  "agent": "twitch",
-  "message": "Downloaded 20 Twitch clip(s) for review (no OpusClip credits)"
- },
- {
-  "at": "2026-12-12T13:25:17+00:00",
-  "kind": "info",
-  "agent": "repost",
-  "message": "Queued 1 repost(s) of past winners to keep the queue full"
- },
- {
-  "at": "2026-12-12T13:25:17+00:00",
-  "kind": "info",
-  "agent": "publish",
-  "message": "Queued 3 post(s) in mode=auto"
- },
- {
-  "at": "2026-12-12T13:25:15+00:00",
-  "kind": "info",
-  "agent": "publish",
-  "message": "Queued 15 post(s) in mode=auto"
- },
- {
-  "at": "2026-12-12T13:25:01+00:00",
-  "kind": "info",
-  "agent": "publish",
-  "message": "GTA 6 first: released slots from clips [] for 5 waiting GTA 6 clip(s)"
- },
- {
-  "at": "2026-12-12T13:25:01+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Rejected clips [671]"
- },
- {
-  "at": "2026-12-12T13:24:43+00:00",
-  "kind": "info",
-  "agent": "house",
-  "message": "House-format renders: [662, 667, 669, 671, 672, 675]"
- },
- {
-  "at": "2026-12-12T13:24:43+00:00",
-  "kind": "info",
-  "agent": "house",
-  "message": "Clip 681 rejected: no stable facecam for the split layout"
- },
- {
-  "at": "2026-12-12T13:16:12+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Rejected clips [670, 673, 674, 676, 677, 678, 679, 680, 682, 683, 684]"
- },
- {
-  "at": "2026-12-12T13:16:12+00:00",
-  "kind": "info",
-  "agent": "approval",
-  "message": "Approved clips [669, 671, 672, 675, 681]"
- },
- {
-  "at": "2026-12-12T13:16:12+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 681 hook -> A random dude hopped into Agent00's car \ud83d\ude2d"
- },
- {
-  "at": "2026-12-14T13:13:59+00:00",
+  "at": "2026-12-15T13:14:07+00:00",
   "kind": "recommendation",
   "agent": "growth",
-  "message": "Double down on 'rp' (median 409 views vs overall 108)."
+  "message": "Double down on 'rp' (median 409 views vs overall 111)."
  },
  {
-  "at": "2026-12-14T13:13:59+00:00",
+  "at": "2026-12-15T13:14:07+00:00",
   "kind": "recommendation",
   "agent": "growth",
   "message": "Cut or rework 'gta6' (median 8 views)."
  },
  {
-  "at": "2026-12-14T13:13:59+00:00",
+  "at": "2026-12-15T13:14:07+00:00",
   "kind": "recommendation",
   "agent": "growth",
   "message": "Retention: \u226415s clips keep 59% watched vs 29% for longer clips. Trim harder."
  },
  {
-  "at": "2026-12-14T13:13:59+00:00",
+  "at": "2026-12-15T13:14:07+00:00",
   "kind": "recommendation",
   "agent": "growth",
-  "message": "Best posting hour so far: 22:00 ET. Test moving a weak slot there."
+  "message": "Best posting hour so far: 9:00 ET. Test moving a weak slot there."
  },
  {
-  "at": "2026-12-14T13:13:59+00:00",
+  "at": "2026-12-15T13:14:07+00:00",
   "kind": "blocker",
   "agent": "setup",
   "message": "No public video hosting yet, so Buffer can't fetch clips. Needs a storage choice (see ARCHITECTURE.md)."
  },
  {
-  "at": "2026-12-14T13:13:59+00:00",
+  "at": "2026-12-15T13:14:07+00:00",
   "kind": "blocker",
   "agent": "setup",
   "message": "No owned or licensed GTA footage yet. Record gameplay or sign up creators before real clips can be made."
  },
  {
-  "at": "2026-12-14T13:13:59+00:00",
+  "at": "2026-12-15T13:14:07+00:00",
   "kind": "blocker",
   "agent": "setup",
   "message": "YouTube, Facebook and Threads not connected (Buffer free plan allows 3 channels)."
