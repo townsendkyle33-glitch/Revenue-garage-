@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-15T13:14:07+00:00",
+ "generated_at": "2026-12-16T13:13:53+00:00",
  "publish_mode": "auto",
  "media_hosting": false,
  "overview": {
-  "total_views": 32300.0,
-  "published": 423,
+  "total_views": 34283.0,
+  "published": 441,
   "followers_gained": 0
  },
  "channels": [
@@ -39,6 +39,78 @@
  ],
  "factory": {
   "sources": [
+   {
+    "id": 607,
+    "title": "what happend to Family friendly",
+    "creator": "NickEh30",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 60.0,
+    "created_at": "2026-12-15T13:15:01+00:00"
+   },
+   {
+    "id": 606,
+    "title": "c",
+    "creator": "Fanum",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 34.0,
+    "created_at": "2026-12-15T13:14:58+00:00"
+   },
+   {
+    "id": 605,
+    "title": "fast exit",
+    "creator": "Loserfruit",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 60.0,
+    "created_at": "2026-12-15T13:14:56+00:00"
+   },
+   {
+    "id": 604,
+    "title": "Hot Skins ONLY in Fortnite then GTA VI CONT",
+    "creator": "Loserfruit",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 30.0,
+    "created_at": "2026-12-15T13:14:54+00:00"
+   },
+   {
+    "id": 603,
+    "title": "gta ending",
+    "creator": "IShowSpeed",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 30.0,
+    "created_at": "2026-12-15T13:14:52+00:00"
+   },
+   {
+    "id": 602,
+    "title": "Robot Factory",
+    "creator": "DizzyKitten",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 60.0,
+    "created_at": "2026-12-15T13:14:22+00:00"
+   },
+   {
+    "id": 601,
+    "title": "wardrobe malfunction",
+    "creator": "PENTA",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 30.0,
+    "created_at": "2026-12-15T13:14:20+00:00"
+   },
+   {
+    "id": 600,
+    "title": "lets rob this place",
+    "creator": "GoddessTota",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 15.0,
+    "created_at": "2026-12-15T13:14:18+00:00"
+   },
    {
     "id": 599,
     "title": "PS5 ON PS5",
@@ -146,81 +218,105 @@
     "status": "processed",
     "duration": 21.0,
     "created_at": "2026-12-14T23:41:50+00:00"
-   },
-   {
-    "id": 587,
-    "title": "ITS ALL OVER ME MAN",
-    "creator": "NEEKDUCE",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 43.0,
-    "created_at": "2026-12-14T23:41:47+00:00"
-   },
-   {
-    "id": 586,
-    "title": "Ho Braddah",
-    "creator": "NEEKDUCE",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 13.0,
-    "created_at": "2026-12-14T23:41:45+00:00"
-   },
-   {
-    "id": 585,
-    "title": "Hitting a man with Glasses",
-    "creator": "NEEKDUCE",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 20.0,
-    "created_at": "2026-12-14T23:41:43+00:00"
-   },
-   {
-    "id": 584,
-    "title": "neek dies",
-    "creator": "NEEKDUCE",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 30.0,
-    "created_at": "2026-12-14T23:41:39+00:00"
-   },
-   {
-    "id": 583,
-    "title": "zodiac signs",
-    "creator": "NEEKDUCE",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 25.0,
-    "created_at": "2026-12-14T23:41:38+00:00"
-   },
-   {
-    "id": 582,
-    "title": "there\u2019s no timestamp \u2764\ufe0f\u200d\ud83e\ude79",
-    "creator": "NEEKDUCE",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 60.0,
-    "created_at": "2026-12-14T23:41:35+00:00"
-   },
-   {
-    "id": 581,
-    "title": "eye twitchin eah",
-    "creator": "NEEKDUCE",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 30.0,
-    "created_at": "2026-12-14T23:41:32+00:00"
-   },
-   {
-    "id": 580,
-    "title": "God's plan vs Clara's driving \ud83d\ude00",
-    "creator": "ClaRawrrXD",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 14.0,
-    "created_at": "2026-12-14T13:15:39+00:00"
    }
   ],
   "clips": [
+   {
+    "id": 754,
+    "source_id": 607,
+    "start": 0.0,
+    "end": 60.0,
+    "score": 302.0,
+    "reasons": "[\"twitch top clip\", \"views:302\"]",
+    "category": "streamer",
+    "hook": "NickEh30: 'what happened to family friendly?' \ud83d\ude2d",
+    "status": "scheduled",
+    "created_at": "2026-12-15T13:15:01+00:00"
+   },
+   {
+    "id": 753,
+    "source_id": 606,
+    "start": 0.0,
+    "end": 34.0,
+    "score": 319.0,
+    "reasons": "[\"twitch top clip\", \"views:319\"]",
+    "category": "streamer",
+    "hook": "Fanum dropped onto the rooftop party\u2026 uninvited \ud83d\ude2d",
+    "status": "scheduled",
+    "created_at": "2026-12-15T13:14:58+00:00"
+   },
+   {
+    "id": 752,
+    "source_id": 605,
+    "start": 0.0,
+    "end": 60.0,
+    "score": 360.0,
+    "reasons": "[\"twitch top clip\", \"views:360\"]",
+    "category": "streamer",
+    "hook": "fast exit",
+    "status": "rejected",
+    "created_at": "2026-12-15T13:14:56+00:00"
+   },
+   {
+    "id": 751,
+    "source_id": 604,
+    "start": 0.0,
+    "end": 30.0,
+    "score": 491.0,
+    "reasons": "[\"twitch top clip\", \"views:491\"]",
+    "category": "streamer",
+    "hook": "Hot Skins ONLY in Fortnite then GTA VI CONT",
+    "status": "rejected",
+    "created_at": "2026-12-15T13:14:54+00:00"
+   },
+   {
+    "id": 750,
+    "source_id": 603,
+    "start": 0.0,
+    "end": 30.0,
+    "score": 341.0,
+    "reasons": "[\"twitch top clip\", \"views:341\"]",
+    "category": "streamer",
+    "hook": "gta ending",
+    "status": "rejected",
+    "created_at": "2026-12-15T13:14:52+00:00"
+   },
+   {
+    "id": 749,
+    "source_id": 602,
+    "start": 0.0,
+    "end": 60.0,
+    "score": 458.0,
+    "reasons": "[\"twitch top clip\", \"views:458\", \"topic:robbery\"]",
+    "category": "streamer",
+    "hook": "Robot Factory",
+    "status": "rejected",
+    "created_at": "2026-12-15T13:14:22+00:00"
+   },
+   {
+    "id": 748,
+    "source_id": 601,
+    "start": 0.0,
+    "end": 30.0,
+    "score": 667.0,
+    "reasons": "[\"twitch top clip\", \"views:667\", \"topic:robbery\"]",
+    "category": "streamer",
+    "hook": "wardrobe malfunction",
+    "status": "rejected",
+    "created_at": "2026-12-15T13:14:20+00:00"
+   },
+   {
+    "id": 747,
+    "source_id": 600,
+    "start": 0.0,
+    "end": 15.0,
+    "score": 729.0,
+    "reasons": "[\"twitch top clip\", \"views:729\", \"topic:robbery\"]",
+    "category": "streamer",
+    "hook": "GoddessTota: 'let's rob this place' \ud83d\udcb0\ud83d\ude2d",
+    "status": "scheduled",
+    "created_at": "2026-12-15T13:14:18+00:00"
+   },
    {
     "id": 746,
     "source_id": 599,
@@ -724,109 +820,13 @@
     "hook": "Powerful Shi",
     "status": "rejected",
     "created_at": "2026-12-12T23:30:37+00:00"
-   },
-   {
-    "id": 704,
-    "source_id": 557,
-    "start": 0.0,
-    "end": 60.0,
-    "score": 5.0,
-    "reasons": "[\"twitch top clip\", \"views:5\"]",
-    "category": "streamer",
-    "hook": "Fish",
-    "status": "rejected",
-    "created_at": "2026-12-12T23:30:34+00:00"
-   },
-   {
-    "id": 703,
-    "source_id": 556,
-    "start": 0.0,
-    "end": 55.0,
-    "score": 7.0,
-    "reasons": "[\"twitch top clip\", \"views:7\"]",
-    "category": "streamer",
-    "hook": "Relio's character turned shiny white mid-mission \ud83d\udc80",
-    "status": "rejected",
-    "created_at": "2026-12-12T23:30:32+00:00"
-   },
-   {
-    "id": 702,
-    "source_id": 555,
-    "start": 0.0,
-    "end": 21.0,
-    "score": 7.0,
-    "reasons": "[\"twitch top clip\", \"views:7\"]",
-    "category": "streamer",
-    "hook": "Raptile",
-    "status": "rejected",
-    "created_at": "2026-12-12T23:30:30+00:00"
-   },
-   {
-    "id": 701,
-    "source_id": 554,
-    "start": 0.0,
-    "end": 21.0,
-    "score": 5000000.0,
-    "reasons": "[\"twitch top clip\", \"views:11\"]",
-    "category": "streamer",
-    "hook": "Relio's glitched GTA 6 has rocket bullets \ud83d\ude80\ud83d\ude2d",
-    "status": "scheduled",
-    "created_at": "2026-12-12T23:30:28+00:00"
-   },
-   {
-    "id": 700,
-    "source_id": 553,
-    "start": 0.0,
-    "end": 30.0,
-    "score": 11.0,
-    "reasons": "[\"twitch top clip\", \"views:11\"]",
-    "category": "streamer",
-    "hook": "Rockstar x Relio cease and desist",
-    "status": "rejected",
-    "created_at": "2026-12-12T23:30:26+00:00"
-   },
-   {
-    "id": 699,
-    "source_id": 552,
-    "start": 0.0,
-    "end": 54.0,
-    "score": 12.0,
-    "reasons": "[\"twitch top clip\", \"views:12\"]",
-    "category": "streamer",
-    "hook": "black 2",
-    "status": "rejected",
-    "created_at": "2026-12-12T23:30:24+00:00"
-   },
-   {
-    "id": 698,
-    "source_id": 551,
-    "start": 0.0,
-    "end": 44.0,
-    "score": 13.0,
-    "reasons": "[\"twitch top clip\", \"views:13\"]",
-    "category": "streamer",
-    "hook": "Get of the table",
-    "status": "rejected",
-    "created_at": "2026-12-12T23:30:21+00:00"
-   },
-   {
-    "id": 697,
-    "source_id": 550,
-    "start": 0.0,
-    "end": 50.0,
-    "score": 0.0,
-    "reasons": "[\"twitch top clip\", \"views:16\"]",
-    "category": "streamer",
-    "hook": "Relio: 'idk what even is this' \ud83d\udc80",
-    "status": "scheduled",
-    "created_at": "2026-12-12T23:30:19+00:00"
    }
   ],
   "counts": {
    "held": 56,
    "published": 1,
-   "rejected": 535,
-   "scheduled": 154
+   "rejected": 540,
+   "scheduled": 157
   }
  },
  "growth": {
@@ -992,6 +992,26 @@
     "hours_after": 60.69455395166667
    },
    {
+    "post_id": 492,
+    "platform": "tiktok",
+    "due_at": "2026-12-14T22:00:00Z",
+    "sent_at": "2026-12-14T22:04:49.627Z",
+    "external_link": "https://tiktok.com/@wasteddailyclips8/video/7719283644153482510",
+    "clip_id": 695,
+    "category": "streamer",
+    "hook": "Why is the car green?? Relio's GTA 6 is glitched \ud83d\ude2d",
+    "length": 30.0,
+    "views": 504.0,
+    "reach": 0.0,
+    "likes": null,
+    "comments": 1.0,
+    "shares": 0.0,
+    "saves": null,
+    "follows": null,
+    "avg_watch_sec": 10.38,
+    "hours_after": 39.150799425277775
+   },
+   {
     "post_id": 144,
     "platform": "tiktok",
     "due_at": "2026-11-23T03:00:00Z",
@@ -1010,30 +1030,10 @@
     "follows": null,
     "avg_watch_sec": 14.48,
     "hours_after": 106.23425559305555
-   },
-   {
-    "post_id": 204,
-    "platform": "tiktok",
-    "due_at": "2026-11-27T19:00:00Z",
-    "sent_at": "2026-11-27T19:02:42.536Z",
-    "external_link": "https://www.tiktok.com/@wasteddailyclips8/video/7712928432585297165?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-    "clip_id": 348,
-    "category": "streamer",
-    "hook": "CaseOh tried a wheelie\u2026 it ended exactly how you think \ud83d\ude2d",
-    "length": 60.0,
-    "views": 456.0,
-    "reach": 429.0,
-    "likes": null,
-    "comments": 0.0,
-    "shares": 0.0,
-    "saves": null,
-    "follows": null,
-    "avg_watch_sec": 20.74,
-    "hours_after": 114.2058887338889
    }
   ],
   "recommendations": [
-   "Double down on 'rp' (median 409 views vs overall 111).",
+   "Double down on 'rp' (median 409 views vs overall 112).",
    "Cut or rework 'gta6' (median 8 views).",
    "Retention: \u226415s clips keep 59% watched vs 29% for longer clips. Trim harder.",
    "Best posting hour so far: 9:00 ET. Test moving a weak slot there."
@@ -1056,6 +1056,90 @@
  },
  "automation": {
   "events": [
+   {
+    "at": "2026-12-16T13:13:52+00:00",
+    "level": "info",
+    "agent": "metrics",
+    "message": "Pulled metrics for 50 post(s)"
+   },
+   {
+    "at": "2026-12-16T13:13:51+00:00",
+    "level": "warn",
+    "agent": "publish",
+    "message": "Nothing to queue (no approved clips with a public video URL)"
+   },
+   {
+    "at": "2026-12-15T13:22:41+00:00",
+    "level": "info",
+    "agent": "publish",
+    "message": "Queued 9 post(s) in mode=auto"
+   },
+   {
+    "at": "2026-12-15T13:22:34+00:00",
+    "level": "info",
+    "agent": "publish",
+    "message": "GTA 6 first: released slots from clips [] for 3 waiting GTA 6 clip(s)"
+   },
+   {
+    "at": "2026-12-15T13:22:27+00:00",
+    "level": "info",
+    "agent": "house",
+    "message": "House-format renders: [754]"
+   },
+   {
+    "at": "2026-12-15T13:19:48+00:00",
+    "level": "info",
+    "agent": "house",
+    "message": "House-format renders: [747, 753]"
+   },
+   {
+    "at": "2026-12-15T13:19:48+00:00",
+    "level": "warn",
+    "agent": "house",
+    "message": "Free Twitch render failed for clip 754: Command '['git', '-C', '/home/user/night-stories-media', '-c', 'push.negotiate=true', 'push', '-q', 'origin', 'main']' returned non-zero exit status 1."
+   },
+   {
+    "at": "2026-12-15T13:15:19+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Rejected clips [748, 749, 750, 751, 752]"
+   },
+   {
+    "at": "2026-12-15T13:15:19+00:00",
+    "level": "info",
+    "agent": "approval",
+    "message": "Approved clips [747, 753, 754]"
+   },
+   {
+    "at": "2026-12-15T13:15:18+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Clip 754 hook -> NickEh30: 'what happened to family friendly?' \ud83d\ude2d"
+   },
+   {
+    "at": "2026-12-15T13:15:18+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Clip 753 hook -> Fanum dropped onto the rooftop party\u2026 uninvited \ud83d\ude2d"
+   },
+   {
+    "at": "2026-12-15T13:15:18+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Clip 747 hook -> GoddessTota: 'let's rob this place' \ud83d\udcb0\ud83d\ude2d"
+   },
+   {
+    "at": "2026-12-15T13:15:01+00:00",
+    "level": "info",
+    "agent": "twitch",
+    "message": "Downloaded 5 Twitch clip(s) for review (no OpusClip credits)"
+   },
+   {
+    "at": "2026-12-15T13:14:22+00:00",
+    "level": "info",
+    "agent": "twitch",
+    "message": "Downloaded 3 Twitch clip(s) for review (no OpusClip credits)"
+   },
    {
     "at": "2026-12-15T13:14:07+00:00",
     "level": "info",
@@ -1211,90 +1295,6 @@
     "level": "info",
     "agent": "twitch",
     "message": "Downloaded 7 Twitch clip(s) for review (no OpusClip credits)"
-   },
-   {
-    "at": "2026-12-14T13:14:08+00:00",
-    "level": "info",
-    "agent": "twitch",
-    "message": "Downloaded 0 Twitch clip(s) for review (no OpusClip credits)"
-   },
-   {
-    "at": "2026-12-14T13:13:59+00:00",
-    "level": "info",
-    "agent": "metrics",
-    "message": "Pulled metrics for 50 post(s)"
-   },
-   {
-    "at": "2026-12-14T13:13:58+00:00",
-    "level": "warn",
-    "agent": "publish",
-    "message": "Nothing to queue (no approved clips with a public video URL)"
-   },
-   {
-    "at": "2026-12-13T13:20:10+00:00",
-    "level": "info",
-    "agent": "publish",
-    "message": "Queued 15 post(s) in mode=auto"
-   },
-   {
-    "at": "2026-12-13T13:19:38+00:00",
-    "level": "info",
-    "agent": "house",
-    "message": "House-format renders: [706, 707, 712]"
-   },
-   {
-    "at": "2026-12-13T13:15:42+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Rejected clips [708, 709, 710, 711]"
-   },
-   {
-    "at": "2026-12-13T13:15:42+00:00",
-    "level": "info",
-    "agent": "approval",
-    "message": "Approved clips [706, 707, 712]"
-   },
-   {
-    "at": "2026-12-13T13:15:41+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Clip 712 hook -> CohhCarnage in the bank vault: 'WHAT ARE YOU DOING?!' \ud83d\udcb0\ud83d\ude2d"
-   },
-   {
-    "at": "2026-12-13T13:15:41+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Clip 707 hook -> YoThatsEJ tried robbing every bank in GTA 6\u2026 FAILED \ud83d\udc80"
-   },
-   {
-    "at": "2026-12-13T13:15:41+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Clip 706 hook -> Fanum is planning to rob a bank in GTA 6 \ud83d\udcb0\ud83d\ude2d"
-   },
-   {
-    "at": "2026-12-13T13:15:24+00:00",
-    "level": "info",
-    "agent": "twitch",
-    "message": "Downloaded 3 Twitch clip(s) for review (no OpusClip credits)"
-   },
-   {
-    "at": "2026-12-13T13:14:51+00:00",
-    "level": "info",
-    "agent": "twitch",
-    "message": "Downloaded 4 Twitch clip(s) for review (no OpusClip credits)"
-   },
-   {
-    "at": "2026-12-13T13:14:25+00:00",
-    "level": "info",
-    "agent": "metrics",
-    "message": "Pulled metrics for 50 post(s)"
-   },
-   {
-    "at": "2026-12-13T13:14:25+00:00",
-    "level": "warn",
-    "agent": "publish",
-    "message": "Nothing to queue (no approved clips with a public video URL)"
    }
   ],
   "errors": []

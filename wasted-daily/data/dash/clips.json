@@ -1,5 +1,77 @@
 [
  {
+  "clip": 754,
+  "hook": "NickEh30: 'what happened to family friendly?' \ud83d\ude2d",
+  "category": "streamer",
+  "score": 302.0,
+  "length_sec": 60.0,
+  "why": "twitch top clip, views:302",
+  "status": "scheduled"
+ },
+ {
+  "clip": 753,
+  "hook": "Fanum dropped onto the rooftop party\u2026 uninvited \ud83d\ude2d",
+  "category": "streamer",
+  "score": 319.0,
+  "length_sec": 34.0,
+  "why": "twitch top clip, views:319",
+  "status": "scheduled"
+ },
+ {
+  "clip": 752,
+  "hook": "fast exit",
+  "category": "streamer",
+  "score": 360.0,
+  "length_sec": 60.0,
+  "why": "twitch top clip, views:360",
+  "status": "rejected"
+ },
+ {
+  "clip": 751,
+  "hook": "Hot Skins ONLY in Fortnite then GTA VI CONT",
+  "category": "streamer",
+  "score": 491.0,
+  "length_sec": 30.0,
+  "why": "twitch top clip, views:491",
+  "status": "rejected"
+ },
+ {
+  "clip": 750,
+  "hook": "gta ending",
+  "category": "streamer",
+  "score": 341.0,
+  "length_sec": 30.0,
+  "why": "twitch top clip, views:341",
+  "status": "rejected"
+ },
+ {
+  "clip": 749,
+  "hook": "Robot Factory",
+  "category": "streamer",
+  "score": 458.0,
+  "length_sec": 60.0,
+  "why": "twitch top clip, views:458, topic:robbery",
+  "status": "rejected"
+ },
+ {
+  "clip": 748,
+  "hook": "wardrobe malfunction",
+  "category": "streamer",
+  "score": 667.0,
+  "length_sec": 30.0,
+  "why": "twitch top clip, views:667, topic:robbery",
+  "status": "rejected"
+ },
+ {
+  "clip": 747,
+  "hook": "GoddessTota: 'let's rob this place' \ud83d\udcb0\ud83d\ude2d",
+  "category": "streamer",
+  "score": 729.0,
+  "length_sec": 15.0,
+  "why": "twitch top clip, views:729, topic:robbery",
+  "status": "scheduled"
+ },
+ {
   "clip": 746,
   "hook": "PS5 ON PS5",
   "category": "streamer",
@@ -376,77 +448,5 @@
   "length_sec": 60.0,
   "why": "twitch top clip, views:5",
   "status": "rejected"
- },
- {
-  "clip": 704,
-  "hook": "Fish",
-  "category": "streamer",
-  "score": 5.0,
-  "length_sec": 60.0,
-  "why": "twitch top clip, views:5",
-  "status": "rejected"
- },
- {
-  "clip": 703,
-  "hook": "Relio's character turned shiny white mid-mission \ud83d\udc80",
-  "category": "streamer",
-  "score": 7.0,
-  "length_sec": 55.0,
-  "why": "twitch top clip, views:7",
-  "status": "rejected"
- },
- {
-  "clip": 702,
-  "hook": "Raptile",
-  "category": "streamer",
-  "score": 7.0,
-  "length_sec": 21.0,
-  "why": "twitch top clip, views:7",
-  "status": "rejected"
- },
- {
-  "clip": 701,
-  "hook": "Relio's glitched GTA 6 has rocket bullets \ud83d\ude80\ud83d\ude2d",
-  "category": "streamer",
-  "score": 5000000.0,
-  "length_sec": 21.0,
-  "why": "twitch top clip, views:11",
-  "status": "scheduled"
- },
- {
-  "clip": 700,
-  "hook": "Rockstar x Relio cease and desist",
-  "category": "streamer",
-  "score": 11.0,
-  "length_sec": 30.0,
-  "why": "twitch top clip, views:11",
-  "status": "rejected"
- },
- {
-  "clip": 699,
-  "hook": "black 2",
-  "category": "streamer",
-  "score": 12.0,
-  "length_sec": 54.0,
-  "why": "twitch top clip, views:12",
-  "status": "rejected"
- },
- {
-  "clip": 698,
-  "hook": "Get of the table",
-  "category": "streamer",
-  "score": 13.0,
-  "length_sec": 44.0,
-  "why": "twitch top clip, views:13",
-  "status": "rejected"
- },
- {
-  "clip": 697,
-  "hook": "Relio: 'idk what even is this' \ud83d\udc80",
-  "category": "streamer",
-  "score": 0.0,
-  "length_sec": 50.0,
-  "why": "twitch top clip, views:16",
-  "status": "scheduled"
  }
 ]
