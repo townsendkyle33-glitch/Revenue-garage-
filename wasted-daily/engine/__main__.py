@@ -78,7 +78,6 @@ def main():
                              "WHERE k.status IN ('awaiting_approval','approved') ORDER BY k.status DESC, k.score DESC"):
             print(f"#{r['id']} [{r['status']}] score={r['score']:.0f} | {r['hook']}\n    from: {r['title']}\n    about: {(r['transcript'] or '')[:220]}")
     elif args.cmd == "youtube-backfill":
-        from . import pipeline
         print(pipeline.backfill_youtube(con))
     elif args.cmd == "hook":
         from . import copywriter

@@ -54,15 +54,18 @@ def loud_moments(vod_url, n=6, skip_start=300, window=25, gap=90):
     """Per-second loudness of the whole VOD audio; return the n loudest non-overlapping moments (seconds)."""
     segs = _playlist(vod_url, "Audio_Only")
     total = segs[-1][0] + segs[-1][1]
-    tmp = OUT / "audio_tmp.ts"
-    tmp.parent.mkdir(parents=True, exist_ok=True)
+    # stream chunks straight into ffmpeg: no multi-GB temp file on disk
     from concurrent.futures import ThreadPoolExecutor
-    with open(tmp, "wb") as f, ThreadPoolExecutor(16) as ex:
+    proc = subprocess.Popen(["ffmpeg", "-v", "error", "-f", "mpegts", "-i", "pipe:0", "-ac", "1", "-ar", "8000",
+                             "-f", "s16le", "pipe:1"], stdin=subprocess.PIPE, stdout=subprocess.PIPE)
+    import threading
+    out = []
+    t = threading.Thread(target=lambda: out.append(proc.stdout.read())); t.start()
+    with ThreadPoolExecutor(16) as ex:
         for chunk in ex.map(lambda s: requests.get(s[2], timeout=60).content, segs):
-            f.write(chunk)
-    pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", str(tmp), "-ac", "1", "-ar", "8000", "-f", "s16le", "-"],
-                         capture_output=True, check=True).stdout
-    tmp.unlink(missing_ok=True)
+            proc.stdin.write(chunk)
+    proc.stdin.close(); t.join(); proc.wait()
+    pcm = out[0]
     a = np.frombuffer(pcm, dtype=np.int16).astype(np.float32)
     sec = a[: len(a) // 8000 * 8000].reshape(-1, 8000)
     rms = np.sqrt((sec ** 2).mean(axis=1))
@@ -170,6 +173,12 @@ if __name__ == "__main__":
     ap.add_argument("--per-vod", type=int, default=6); ap.add_argument("--sheet", default="/tmp/vod_review.jpg")
     a = ap.parse_args()
     con = db.connect()
+    # disk is a fixed allowance: drop local downloads/renders older than 2 days (everything posted is hosted on GitHub)
+    for d in ("twitch", "house", "vod"):
+        for f in (config.ROOT / "media" / d).glob("*.mp4"):
+            import time as _t
+            if _t.time() - f.stat().st_mtime > 2 * 86400:
+                f.unlink()
     made = []
     for login in a.logins.split(","):
         made += cut(con, login.strip(), a.vods, a.per_vod)
