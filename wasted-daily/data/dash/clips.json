@@ -1,5 +1,68 @@
 [
  {
+  "clip": 761,
+  "hook": "Priorities",
+  "category": "streamer",
+  "score": 336.0,
+  "length_sec": 30.0,
+  "why": "twitch top clip, views:336",
+  "status": "rejected"
+ },
+ {
+  "clip": 760,
+  "hook": "S OMEGALUL Y",
+  "category": "streamer",
+  "score": 338.0,
+  "length_sec": 60.0,
+  "why": "twitch top clip, views:338",
+  "status": "rejected"
+ },
+ {
+  "clip": 759,
+  "hook": "Loserfruit's '5head idea': drive on the train tracks \ud83d\ude86\ud83d\udc80",
+  "category": "streamer",
+  "score": 342.0,
+  "length_sec": 60.0,
+  "why": "twitch top clip, views:342",
+  "status": "scheduled"
+ },
+ {
+  "clip": 758,
+  "hook": "uh",
+  "category": "streamer",
+  "score": 364.0,
+  "length_sec": 30.0,
+  "why": "twitch top clip, views:364",
+  "status": "rejected"
+ },
+ {
+  "clip": 757,
+  "hook": "Loserfruit stole a Lambo\u2026 it wasn't meant for flying \ud83d\ude2d",
+  "category": "streamer",
+  "score": 706.0,
+  "length_sec": 60.0,
+  "why": "twitch top clip, views:706",
+  "status": "scheduled"
+ },
+ {
+  "clip": 756,
+  "hook": "Squeex got robbed\u2026 for his own car \ud83d\udcb0\ud83d\ude2d",
+  "category": "streamer",
+  "score": 273.0,
+  "length_sec": 38.0,
+  "why": "twitch top clip, views:273, topic:robbery",
+  "status": "scheduled"
+ },
+ {
+  "clip": 755,
+  "hook": "That's safe for YouTube",
+  "category": "streamer",
+  "score": 322.0,
+  "length_sec": 31.0,
+  "why": "twitch top clip, views:322, topic:robbery",
+  "status": "rejected"
+ },
+ {
   "clip": 754,
   "hook": "NickEh30: 'what happened to family friendly?' \ud83d\ude2d",
   "category": "streamer",
@@ -385,68 +448,5 @@
   "length_sec": 53.0,
   "why": "twitch top clip, views:410, topic:robbery",
   "status": "scheduled"
- },
- {
-  "clip": 711,
-  "hook": "helping a lady",
-  "category": "streamer",
-  "score": 491.0,
-  "length_sec": 60.0,
-  "why": "twitch top clip, views:491",
-  "status": "rejected"
- },
- {
-  "clip": 710,
-  "hook": "participate?",
-  "category": "streamer",
-  "score": 648.0,
-  "length_sec": 60.0,
-  "why": "twitch top clip, views:648",
-  "status": "rejected"
- },
- {
-  "clip": 709,
-  "hook": "(RARE DROPS) ROBBING BANK VAULTS WITH CHEAD CODES \ud83c\udf34| Underdog, !Rips and #UDPartner",
-  "category": "streamer",
-  "score": 343.0,
-  "length_sec": 42.0,
-  "why": "twitch top clip, views:343, topic:robbery",
-  "status": "rejected"
- },
- {
-  "clip": 708,
-  "hook": "LEARNING HOW TO COMMIT CRIME  | Live on !YouTube  | @quarterjade247",
-  "category": "streamer",
-  "score": 448.0,
-  "length_sec": 45.0,
-  "why": "twitch top clip, views:448, topic:robbery",
-  "status": "rejected"
- },
- {
-  "clip": 707,
-  "hook": "YoThatsEJ tried robbing every bank in GTA 6\u2026 FAILED \ud83d\udc80",
-  "category": "streamer",
-  "score": 486.0,
-  "length_sec": 36.0,
-  "why": "twitch top clip, views:486, topic:robbery",
-  "status": "scheduled"
- },
- {
-  "clip": 706,
-  "hook": "Fanum is planning to rob a bank in GTA 6 \ud83d\udcb0\ud83d\ude2d",
-  "category": "streamer",
-  "score": 1001.0,
-  "length_sec": 30.0,
-  "why": "twitch top clip, views:1001, topic:robbery",
-  "status": "scheduled"
- },
- {
-  "clip": 705,
-  "hook": "Powerful Shi",
-  "category": "streamer",
-  "score": 5.0,
-  "length_sec": 60.0,
-  "why": "twitch top clip, views:5",
-  "status": "rejected"
  }
 ]

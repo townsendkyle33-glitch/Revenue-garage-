@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-16T13:13:53+00:00",
+ "generated_at": "2026-12-17T13:13:52+00:00",
  "publish_mode": "auto",
  "media_hosting": false,
  "overview": {
-  "total_views": 34283.0,
-  "published": 441,
+  "total_views": 36369.0,
+  "published": 459,
   "followers_gained": 0
  },
  "channels": [
@@ -39,6 +39,69 @@
  ],
  "factory": {
   "sources": [
+   {
+    "id": 614,
+    "title": "Priorities",
+    "creator": "CohhCarnage",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 30.0,
+    "created_at": "2026-12-16T13:14:45+00:00"
+   },
+   {
+    "id": 613,
+    "title": "S OMEGALUL Y",
+    "creator": "Emiru",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 60.0,
+    "created_at": "2026-12-16T13:14:44+00:00"
+   },
+   {
+    "id": 612,
+    "title": "Fruity has a 5head idea",
+    "creator": "Loserfruit",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 60.0,
+    "created_at": "2026-12-16T13:14:42+00:00"
+   },
+   {
+    "id": 611,
+    "title": "uh",
+    "creator": "Emiru",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 30.0,
+    "created_at": "2026-12-16T13:14:39+00:00"
+   },
+   {
+    "id": 610,
+    "title": "this Lambo wasnt meant for flying",
+    "creator": "Loserfruit",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 60.0,
+    "created_at": "2026-12-16T13:14:38+00:00"
+   },
+   {
+    "id": 609,
+    "title": "robbed",
+    "creator": "Squeex",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 38.0,
+    "created_at": "2026-12-16T13:14:12+00:00"
+   },
+   {
+    "id": 608,
+    "title": "That's safe for YouTube",
+    "creator": "kiara",
+    "rights": "repost",
+    "status": "processed",
+    "duration": 31.0,
+    "created_at": "2026-12-16T13:14:10+00:00"
+   },
    {
     "id": 607,
     "title": "what happend to Family friendly",
@@ -155,72 +218,93 @@
     "status": "processed",
     "duration": 26.0,
     "created_at": "2026-12-14T23:42:07+00:00"
-   },
-   {
-    "id": 594,
-    "title": "LIFE ALERT",
-    "creator": "NEEKDUCE",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 41.0,
-    "created_at": "2026-12-14T23:42:05+00:00"
-   },
-   {
-    "id": 593,
-    "title": "BRIDGE DOESN'T CONNECT!",
-    "creator": "NEEKDUCE",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 30.0,
-    "created_at": "2026-12-14T23:42:02+00:00"
-   },
-   {
-    "id": 592,
-    "title": "TROLLING GONE HILARIOUS \ud83d\ude02\ud83d\ude02\ud83d\ude02\ud83d\ude2d\ud83d\ude2d\ud83d\ude2d\ud83d\ude2d",
-    "creator": "NEEKDUCE",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 30.0,
-    "created_at": "2026-12-14T23:42:00+00:00"
-   },
-   {
-    "id": 591,
-    "title": "I CANT HIT HIM?!",
-    "creator": "NEEKDUCE",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 38.0,
-    "created_at": "2026-12-14T23:41:57+00:00"
-   },
-   {
-    "id": 590,
-    "title": "GTA's easiest cop chase",
-    "creator": "NEEKDUCE",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 45.0,
-    "created_at": "2026-12-14T23:41:55+00:00"
-   },
-   {
-    "id": 589,
-    "title": "*horse sounds*",
-    "creator": "NEEKDUCE",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 30.0,
-    "created_at": "2026-12-14T23:41:53+00:00"
-   },
-   {
-    "id": 588,
-    "title": "Little Cougar",
-    "creator": "NEEKDUCE",
-    "rights": "repost",
-    "status": "processed",
-    "duration": 21.0,
-    "created_at": "2026-12-14T23:41:50+00:00"
    }
   ],
   "clips": [
+   {
+    "id": 761,
+    "source_id": 614,
+    "start": 0.0,
+    "end": 30.0,
+    "score": 336.0,
+    "reasons": "[\"twitch top clip\", \"views:336\"]",
+    "category": "streamer",
+    "hook": "Priorities",
+    "status": "rejected",
+    "created_at": "2026-12-16T13:14:45+00:00"
+   },
+   {
+    "id": 760,
+    "source_id": 613,
+    "start": 0.0,
+    "end": 60.0,
+    "score": 338.0,
+    "reasons": "[\"twitch top clip\", \"views:338\"]",
+    "category": "streamer",
+    "hook": "S OMEGALUL Y",
+    "status": "rejected",
+    "created_at": "2026-12-16T13:14:44+00:00"
+   },
+   {
+    "id": 759,
+    "source_id": 612,
+    "start": 0.0,
+    "end": 60.0,
+    "score": 342.0,
+    "reasons": "[\"twitch top clip\", \"views:342\"]",
+    "category": "streamer",
+    "hook": "Loserfruit's '5head idea': drive on the train tracks \ud83d\ude86\ud83d\udc80",
+    "status": "scheduled",
+    "created_at": "2026-12-16T13:14:42+00:00"
+   },
+   {
+    "id": 758,
+    "source_id": 611,
+    "start": 0.0,
+    "end": 30.0,
+    "score": 364.0,
+    "reasons": "[\"twitch top clip\", \"views:364\"]",
+    "category": "streamer",
+    "hook": "uh",
+    "status": "rejected",
+    "created_at": "2026-12-16T13:14:39+00:00"
+   },
+   {
+    "id": 757,
+    "source_id": 610,
+    "start": 0.0,
+    "end": 60.0,
+    "score": 706.0,
+    "reasons": "[\"twitch top clip\", \"views:706\"]",
+    "category": "streamer",
+    "hook": "Loserfruit stole a Lambo\u2026 it wasn't meant for flying \ud83d\ude2d",
+    "status": "scheduled",
+    "created_at": "2026-12-16T13:14:38+00:00"
+   },
+   {
+    "id": 756,
+    "source_id": 609,
+    "start": 0.0,
+    "end": 38.0,
+    "score": 273.0,
+    "reasons": "[\"twitch top clip\", \"views:273\", \"topic:robbery\"]",
+    "category": "streamer",
+    "hook": "Squeex got robbed\u2026 for his own car \ud83d\udcb0\ud83d\ude2d",
+    "status": "scheduled",
+    "created_at": "2026-12-16T13:14:12+00:00"
+   },
+   {
+    "id": 755,
+    "source_id": 608,
+    "start": 0.0,
+    "end": 31.0,
+    "score": 322.0,
+    "reasons": "[\"twitch top clip\", \"views:322\", \"topic:robbery\"]",
+    "category": "streamer",
+    "hook": "That's safe for YouTube",
+    "status": "rejected",
+    "created_at": "2026-12-16T13:14:10+00:00"
+   },
    {
     "id": 754,
     "source_id": 607,
@@ -736,97 +820,13 @@
     "hook": "CohhCarnage in the bank vault: 'WHAT ARE YOU DOING?!' \ud83d\udcb0\ud83d\ude2d",
     "status": "scheduled",
     "created_at": "2026-12-13T13:15:24+00:00"
-   },
-   {
-    "id": 711,
-    "source_id": 564,
-    "start": 0.0,
-    "end": 60.0,
-    "score": 491.0,
-    "reasons": "[\"twitch top clip\", \"views:491\"]",
-    "category": "streamer",
-    "hook": "helping a lady",
-    "status": "rejected",
-    "created_at": "2026-12-13T13:15:22+00:00"
-   },
-   {
-    "id": 710,
-    "source_id": 563,
-    "start": 0.0,
-    "end": 60.0,
-    "score": 648.0,
-    "reasons": "[\"twitch top clip\", \"views:648\"]",
-    "category": "streamer",
-    "hook": "participate?",
-    "status": "rejected",
-    "created_at": "2026-12-13T13:15:20+00:00"
-   },
-   {
-    "id": 709,
-    "source_id": 562,
-    "start": 0.0,
-    "end": 42.0,
-    "score": 343.0,
-    "reasons": "[\"twitch top clip\", \"views:343\", \"topic:robbery\"]",
-    "category": "streamer",
-    "hook": "(RARE DROPS) ROBBING BANK VAULTS WITH CHEAD CODES \ud83c\udf34| Underdog, !Rips and #UDPartner",
-    "status": "rejected",
-    "created_at": "2026-12-13T13:14:51+00:00"
-   },
-   {
-    "id": 708,
-    "source_id": 561,
-    "start": 0.0,
-    "end": 45.0,
-    "score": 448.0,
-    "reasons": "[\"twitch top clip\", \"views:448\", \"topic:robbery\"]",
-    "category": "streamer",
-    "hook": "LEARNING HOW TO COMMIT CRIME  | Live on !YouTube  | @quarterjade247",
-    "status": "rejected",
-    "created_at": "2026-12-13T13:14:49+00:00"
-   },
-   {
-    "id": 707,
-    "source_id": 560,
-    "start": 0.0,
-    "end": 36.0,
-    "score": 486.0,
-    "reasons": "[\"twitch top clip\", \"views:486\", \"topic:robbery\"]",
-    "category": "streamer",
-    "hook": "YoThatsEJ tried robbing every bank in GTA 6\u2026 FAILED \ud83d\udc80",
-    "status": "scheduled",
-    "created_at": "2026-12-13T13:14:47+00:00"
-   },
-   {
-    "id": 706,
-    "source_id": 559,
-    "start": 0.0,
-    "end": 30.0,
-    "score": 1001.0,
-    "reasons": "[\"twitch top clip\", \"views:1001\", \"topic:robbery\"]",
-    "category": "streamer",
-    "hook": "Fanum is planning to rob a bank in GTA 6 \ud83d\udcb0\ud83d\ude2d",
-    "status": "scheduled",
-    "created_at": "2026-12-13T13:14:45+00:00"
-   },
-   {
-    "id": 705,
-    "source_id": 558,
-    "start": 0.0,
-    "end": 60.0,
-    "score": 5.0,
-    "reasons": "[\"twitch top clip\", \"views:5\"]",
-    "category": "streamer",
-    "hook": "Powerful Shi",
-    "status": "rejected",
-    "created_at": "2026-12-12T23:30:37+00:00"
    }
   ],
   "counts": {
    "held": 56,
    "published": 1,
-   "rejected": 540,
-   "scheduled": 157
+   "rejected": 544,
+   "scheduled": 160
   }
  },
  "growth": {
@@ -972,6 +972,26 @@
     "hours_after": 68.7051355425
    },
    {
+    "post_id": 492,
+    "platform": "tiktok",
+    "due_at": "2026-12-14T22:00:00Z",
+    "sent_at": "2026-12-14T22:04:49.627Z",
+    "external_link": "https://www.tiktok.com/@wasteddailyclips8/video/7719283644153482510?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+    "clip_id": 695,
+    "category": "streamer",
+    "hook": "Why is the car green?? Relio's GTA 6 is glitched \ud83d\ude2d",
+    "length": 30.0,
+    "views": 549.0,
+    "reach": 8.0,
+    "likes": null,
+    "comments": 1.0,
+    "shares": 0.0,
+    "saves": null,
+    "follows": null,
+    "avg_watch_sec": 10.55,
+    "hours_after": 63.15066403416667
+   },
+   {
     "post_id": 270,
     "platform": "tiktok",
     "due_at": "2026-12-04T00:30:00Z",
@@ -990,26 +1010,6 @@
     "follows": null,
     "avg_watch_sec": 7.54,
     "hours_after": 60.69455395166667
-   },
-   {
-    "post_id": 492,
-    "platform": "tiktok",
-    "due_at": "2026-12-14T22:00:00Z",
-    "sent_at": "2026-12-14T22:04:49.627Z",
-    "external_link": "https://tiktok.com/@wasteddailyclips8/video/7719283644153482510",
-    "clip_id": 695,
-    "category": "streamer",
-    "hook": "Why is the car green?? Relio's GTA 6 is glitched \ud83d\ude2d",
-    "length": 30.0,
-    "views": 504.0,
-    "reach": 0.0,
-    "likes": null,
-    "comments": 1.0,
-    "shares": 0.0,
-    "saves": null,
-    "follows": null,
-    "avg_watch_sec": 10.38,
-    "hours_after": 39.150799425277775
    },
    {
     "post_id": 144,
@@ -1033,9 +1033,9 @@
    }
   ],
   "recommendations": [
-   "Double down on 'rp' (median 409 views vs overall 112).",
+   "Double down on 'rp' (median 409 views vs overall 113).",
    "Cut or rework 'gta6' (median 8 views).",
-   "Retention: \u226415s clips keep 59% watched vs 29% for longer clips. Trim harder.",
+   "Retention: \u226415s clips keep 57% watched vs 29% for longer clips. Trim harder.",
    "Best posting hour so far: 9:00 ET. Test moving a weak slot there."
   ]
  },
@@ -1056,6 +1056,78 @@
  },
  "automation": {
   "events": [
+   {
+    "at": "2026-12-17T13:13:52+00:00",
+    "level": "info",
+    "agent": "metrics",
+    "message": "Pulled metrics for 50 post(s)"
+   },
+   {
+    "at": "2026-12-17T13:13:51+00:00",
+    "level": "warn",
+    "agent": "publish",
+    "message": "Nothing to queue (no approved clips with a public video URL)"
+   },
+   {
+    "at": "2026-12-16T13:19:28+00:00",
+    "level": "info",
+    "agent": "publish",
+    "message": "Queued 9 post(s) in mode=auto"
+   },
+   {
+    "at": "2026-12-16T13:19:21+00:00",
+    "level": "info",
+    "agent": "publish",
+    "message": "GTA 6 first: released slots from clips [] for 3 waiting GTA 6 clip(s)"
+   },
+   {
+    "at": "2026-12-16T13:19:12+00:00",
+    "level": "info",
+    "agent": "house",
+    "message": "House-format renders: [756, 757, 759]"
+   },
+   {
+    "at": "2026-12-16T13:15:01+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Rejected clips [755, 758, 760, 761]"
+   },
+   {
+    "at": "2026-12-16T13:15:01+00:00",
+    "level": "info",
+    "agent": "approval",
+    "message": "Approved clips [756, 757, 759]"
+   },
+   {
+    "at": "2026-12-16T13:15:01+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Clip 759 hook -> Loserfruit's '5head idea': drive on the train tracks \ud83d\ude86\ud83d\udc80"
+   },
+   {
+    "at": "2026-12-16T13:15:00+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Clip 757 hook -> Loserfruit stole a Lambo\u2026 it wasn't meant for flying \ud83d\ude2d"
+   },
+   {
+    "at": "2026-12-16T13:15:00+00:00",
+    "level": "info",
+    "agent": "editor",
+    "message": "Clip 756 hook -> Squeex got robbed\u2026 for his own car \ud83d\udcb0\ud83d\ude2d"
+   },
+   {
+    "at": "2026-12-16T13:14:45+00:00",
+    "level": "info",
+    "agent": "twitch",
+    "message": "Downloaded 5 Twitch clip(s) for review (no OpusClip credits)"
+   },
+   {
+    "at": "2026-12-16T13:14:12+00:00",
+    "level": "info",
+    "agent": "twitch",
+    "message": "Downloaded 2 Twitch clip(s) for review (no OpusClip credits)"
+   },
    {
     "at": "2026-12-16T13:13:52+00:00",
     "level": "info",
@@ -1223,78 +1295,6 @@
     "level": "info",
     "agent": "editor",
     "message": "Clip 734 hook -> NEEKDUCE: 'IT'S ALL OVER ME MAN' \ud83d\ude2d"
-   },
-   {
-    "at": "2026-12-14T23:42:56+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Clip 733 hook -> NEEKDUCE met the most 'Ho Braddah' NPC in GTA 6 \ud83e\udd19\ud83d\ude2d"
-   },
-   {
-    "at": "2026-12-14T23:42:17+00:00",
-    "level": "info",
-    "agent": "twitch",
-    "message": "Downloaded 19 Twitch clip(s) for review (no OpusClip credits)"
-   },
-   {
-    "at": "2026-12-14T13:18:27+00:00",
-    "level": "info",
-    "agent": "publish",
-    "message": "Queued 6 post(s) in mode=auto"
-   },
-   {
-    "at": "2026-12-14T13:18:23+00:00",
-    "level": "info",
-    "agent": "publish",
-    "message": "GTA 6 first: released slots from clips [] for 2 waiting GTA 6 clip(s)"
-   },
-   {
-    "at": "2026-12-14T13:18:14+00:00",
-    "level": "info",
-    "agent": "house",
-    "message": "House-format renders: [725, 726]"
-   },
-   {
-    "at": "2026-12-14T13:16:00+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Rejected clips [720, 721, 722, 723, 724, 727]"
-   },
-   {
-    "at": "2026-12-14T13:15:59+00:00",
-    "level": "info",
-    "agent": "approval",
-    "message": "Approved clips [725, 726]"
-   },
-   {
-    "at": "2026-12-14T13:15:59+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Clip 726 hook -> Ludwig: 'he's alive\u2026 literally fine bro' \ud83d\ude2d"
-   },
-   {
-    "at": "2026-12-14T13:15:59+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Clip 725 hook -> Ludwig's 'goated driving' in GTA 6 \ud83d\udc80"
-   },
-   {
-    "at": "2026-12-14T13:15:39+00:00",
-    "level": "info",
-    "agent": "twitch",
-    "message": "Downloaded 8 Twitch clip(s) for review (no OpusClip credits)"
-   },
-   {
-    "at": "2026-12-14T13:15:02+00:00",
-    "level": "info",
-    "agent": "editor",
-    "message": "Rejected clips [713, 714, 715, 716, 717, 718, 719]"
-   },
-   {
-    "at": "2026-12-14T13:14:42+00:00",
-    "level": "info",
-    "agent": "twitch",
-    "message": "Downloaded 7 Twitch clip(s) for review (no OpusClip credits)"
    }
   ],
   "errors": []
