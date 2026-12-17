@@ -90,17 +90,33 @@ def approve(con, clip_ids):
     db.log(con, "approval", f"Approved clips {clip_ids}")
 
 
-def queue(con, platforms=("x", "instagram", "tiktok"), limit=None, within_hours=None):
+def _youtube_channel():
+    """Once the owner connects YouTube in Buffer, house clips go to Shorts too (growth plan, Dec 17)."""
+    if "youtube" in config.CHANNELS:
+        return True
+    try:
+        chans = buffer.gql("query($o:OrganizationId!){channels(input:{organizationId:$o}){id service name}}",
+                           {"o": config.BUFFER_ORG})["channels"]
+    except Exception:
+        return False
+    yt = [c for c in chans if c["service"] == "youtube"]
+    if yt:
+        config.CHANNELS["youtube"] = {"id": yt[0]["id"], "service": "youtube", "handle": yt[0]["name"]}
+    return bool(yt)
+
+
+def queue(con, platforms=("x", "instagram", "tiktok", "youtube"), limit=None, within_hours=None):
     """Send approved clips to Buffer, obeying PUBLISH_MODE."""
     if config.PUBLISH_MODE == "off":
         db.log(con, "publish", "PUBLISH_MODE=off; nothing sent", level="warn")
         return []
-    clips = [c for c in con.execute("SELECT * FROM clips WHERE status='approved' ORDER BY (reasons LIKE '%topic:robbery%') DESC, (category IN ('streamer','gta6')) DESC, (EXISTS(SELECT 1 FROM sources s WHERE s.id=clips.source_id AND (s.creator_handle LIKE '%kaicenat%' OR s.creator_handle LIKE '%ishowspeed%'))) DESC, score DESC")
+    clips = [c for c in con.execute("SELECT * FROM clips WHERE status='approved' ORDER BY (reasons LIKE '%topic:robbery%') DESC, (category IN ('streamer','gta6')) DESC, (EXISTS(SELECT 1 FROM sources s WHERE s.id=clips.source_id AND (s.creator_handle LIKE '%relio313%' OR s.creator_handle LIKE '%nickeh30%' OR s.creator_handle LIKE '%twitch.tv/ludwig)%' OR s.creator_handle LIKE '%cohhcarnage%'))) DESC, (EXISTS(SELECT 1 FROM sources s WHERE s.id=clips.source_id AND (s.creator_handle LIKE '%kaicenat%' OR s.creator_handle LIKE '%ishowspeed%'))) DESC, score DESC")
              if "night-stories-media" in (c["path"] or "")]     # house split format only (owner rule Nov 21)
     if not clips:
         db.log(con, "publish", "Nothing to queue (no approved clips with a public video URL)", level="warn")
         return []
     clips = clips[:limit] if limit else clips
+    _youtube_channel()
     slots = next_slots(con, len(clips))
     # Owner rule (Nov 23): at most 1 IShowSpeed post per day (ET). Speed is over-reposted and gets held back.
     tz = ZoneInfo(config.TIMEZONE)
@@ -157,7 +173,7 @@ def queue(con, platforms=("x", "instagram", "tiktok"), limit=None, within_hours=
                 con.execute("INSERT INTO posts(clip_id,platform,status,due_at,error,created_at) VALUES(?,?,?,?,?,?)",
                             (clip["id"], plat, "failed", due, str(e)[:500], db.now()))
                 db.log(con, "publish", f"Buffer post failed for clip {clip['id']} on {plat}: {e}", level="error")
-        if clip["ext_id"] and config.PUBLISH_MODE == "auto":     # YouTube Shorts via OpusClip
+        if clip["ext_id"] and config.PUBLISH_MODE == "auto" and "youtube" not in config.CHANNELS:   # old OpusClip route
             try:
                 from . import opus
                 sid = opus.schedule_youtube(clip["ext_id"], copy["youtube"], due)
@@ -237,3 +253,25 @@ def promote_gta6(con, within_hours=20):
         moved.append(h["id"])
     db.log(con, "publish", f"GTA 6 first: released slots from clips {moved} for {waiting} waiting GTA 6 clip(s)")
     return queue(con, within_hours=within_hours)
+
+
+def backfill_youtube(con):
+    """After YouTube is connected in Buffer: add a Shorts post to every future post that doesn't have one yet."""
+    if not _youtube_channel():
+        return []
+    rows = con.execute("""SELECT k.*, MIN(p.due_at) due FROM clips k JOIN posts p ON p.clip_id=k.id
+                          WHERE p.status='scheduled' AND p.due_at > strftime('%Y-%m-%dT%H:%M','now') AND k.path LIKE '%night-stories-media%'
+                          AND NOT EXISTS(SELECT 1 FROM posts y WHERE y.clip_id=k.id AND y.platform='youtube' AND y.status!='failed')
+                          GROUP BY k.id""").fetchall()
+    done = []
+    for k in rows:
+        try:
+            post = buffer.create_post("youtube", json.loads(k["copy_json"])["youtube"], k["path"], due_at=k["due"], draft=False)
+            con.execute("INSERT INTO posts(clip_id,platform,buffer_post_id,status,due_at,created_at) VALUES(?,?,?,?,?,?)",
+                        (k["id"], "youtube", post["id"], post["status"], k["due"], db.now()))
+            done.append(k["id"])
+        except Exception as e:
+            db.log(con, "publish", f"YouTube backfill failed for clip {k['id']}: {e}", level="error")
+    con.commit()
+    db.log(con, "publish", f"YouTube backfill: added Shorts for clips {done}")
+    return done

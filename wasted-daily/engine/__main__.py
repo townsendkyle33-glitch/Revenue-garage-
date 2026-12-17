@@ -30,6 +30,7 @@ def main():
     o.add_argument("--credit", required=True); o.add_argument("--category", default="hype"); o.add_argument("--approve", action="store_true")
     q = sp.add_parser("queue"); q.add_argument("--limit", type=int); q.add_argument("--within-hours", type=float)
     sp.add_parser("review")
+    sp.add_parser("youtube-backfill")
     h = sp.add_parser("hook"); h.add_argument("clip_id", type=int); h.add_argument("text")
     rj = sp.add_parser("reject"); rj.add_argument("clip_ids", type=int, nargs="+")
     un = sp.add_parser("unschedule"); un.add_argument("clip_id", type=int)
@@ -76,6 +77,9 @@ def main():
         for r in con.execute("SELECT k.id,k.score,k.status,k.hook,k.transcript,s.title FROM clips k JOIN sources s ON s.id=k.source_id "
                              "WHERE k.status IN ('awaiting_approval','approved') ORDER BY k.status DESC, k.score DESC"):
             print(f"#{r['id']} [{r['status']}] score={r['score']:.0f} | {r['hook']}\n    from: {r['title']}\n    about: {(r['transcript'] or '')[:220]}")
+    elif args.cmd == "youtube-backfill":
+        from . import pipeline
+        print(pipeline.backfill_youtube(con))
     elif args.cmd == "hook":
         from . import copywriter
         credit = con.execute("SELECT s.creator_handle FROM clips k JOIN sources s ON s.id=k.source_id WHERE k.id=?",

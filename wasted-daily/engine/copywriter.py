@@ -32,19 +32,25 @@ def hook_for(category, transcript, seed):
     return _pick(HOOKS.get(category, HOOKS["funny"]), seed + transcript[:20])
 
 
+# Comment prompts (growth plan, Dec 17): a question gets replies, replies push reach.
+CTAS = ["Which streamer should we clip next? 👇", "Rate this 1–10 👇", "Would you have done better? 👇",
+        "Funniest GTA 6 streamer right now? 👇", "Did he deserve that? 👇", "Tag someone who drives like this 👇"]
+
+
 def write(clip, credit_handle=None):
     cat, hook = clip["category"], clip["hook"]
     credit = f"\n\n🎥 {credit_handle}" if credit_handle else ""
+    cta = _pick(CTAS, hook)
     tags = TAGS.get(cat, TAGS["funny"])
     return {
         # X: no hashtags, short, credit last
-        "x": {"text": f"{hook}{credit}"},
+        "x": {"text": f"{hook}\n\n{cta}{credit}"},
         # Instagram: hook, value line, credit, 3-5 hashtags
-        "instagram": {"text": f"{hook}\n\nFollow for daily GTA clips.{credit}\n\n" + " ".join("#" + t for t in tags[:5])},
+        "instagram": {"text": f"{hook}\n\n{cta}\nFollow for daily GTA 6 streamer clips.{credit}\n\n" + " ".join("#" + t for t in tags[:5])},
         # TikTok: short caption + a few tags; title field used too
-        "tiktok": {"text": f"{hook}{credit} " + " ".join("#" + t for t in tags[:4]), "title": hook[:90]},
+        "tiktok": {"text": f"{hook} {cta}{credit} " + " ".join("#" + t for t in tags[:4]), "title": hook[:90]},
         # YouTube Shorts: title <= 100 chars incl. #shorts
         "youtube": {"title": f"{hook} #shorts"[:100],
-                    "text": f"{hook}{credit}\n\nDaily GTA funny moments, cars & RP.\n#gta #shorts"},
+                    "text": f"{hook}\n\n{cta}{credit}\n\nDaily GTA 6 streamer moments.\n#gta6 #shorts"},
         "facebook": {"text": f"{hook}{credit}"},
     }

@@ -42,13 +42,17 @@ def run(con, clip_ids=None, wait=1800):
         k = con.execute("SELECT k.*, s.rights_proof src FROM clips k JOIN sources s ON s.id=k.source_id WHERE k.id=?",
                         (cid,)).fetchone()
         src = k["src"]
-        if "twitch.tv" in src and "/clip/" in src:   # free path: original 1080p download, no OpusClip
+        is_vod = "twitch.tv/videos/" in src and "?t=" in src   # vodcut: segment already cut locally
+        if ("twitch.tv" in src and "/clip/" in src) or is_vod:   # free path: original download, no OpusClip
             from . import twitchdl
             try:
-                f = twitchdl.local_path(src)
+                f = Path(k["path"]) if is_vod else twitchdl.local_path(src)
                 if not f.exists():
+                    if is_vod:
+                        raise RuntimeError("VOD cut file missing")
                     twitchdl.download(src, f)
-                out = splitcam.build(f, OUT / f"wd_{k['id']}.mp4", k["hook"])
+                from .vodcut import peak_trim
+                out = splitcam.build(peak_trim(f), OUT / f"wd_{k['id']}.mp4", k["hook"])
                 if not out:
                     con.execute("UPDATE clips SET status='rejected' WHERE id=?", (k["id"],))
                     db.log(con, "house", f"Clip {k['id']} rejected: no stable facecam for the split layout")

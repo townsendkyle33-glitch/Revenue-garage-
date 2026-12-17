@@ -3,3 +3,5 @@ media/house/
 media/raw/
 media/edits/
 *.mp4
+media/vod/
+*.ts
