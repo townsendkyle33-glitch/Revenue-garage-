@@ -1,25 +1,5 @@
 [
  {
-  "platform": "tiktok",
-  "handle": "midnight.files417",
-  "state": "connected"
- },
- {
-  "platform": "twitter",
-  "handle": "WastedDailyClip",
-  "state": "connected"
- },
- {
-  "platform": "instagram",
-  "handle": "wasted.dailyclipss",
-  "state": "connected"
- },
- {
-  "platform": "tiktok",
-  "handle": "wasteddailyclips8",
-  "state": "connected"
- },
- {
   "platform": "youtube",
   "handle": "\u2014",
   "state": "not connected"
