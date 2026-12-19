@@ -88,7 +88,9 @@ def cut(con, login, vods=2, per_vod=6, days=7):
     u = twitch._get("users", login=login)[0]
     used = {r["rights_proof"] for r in con.execute("SELECT rights_proof FROM sources")}
     made = []
-    for v in twitch._get("videos", user_id=u["id"], type="archive", first=10)[:vods]:
+    gta = [v for v in twitch._get("videos", user_id=u["id"], type="archive", first=10)
+           if re.search(r"gta|grand theft|vice city|leonida", v["title"], re.I)]   # GTA streams only (Dec 19)
+    for v in gta[:vods]:
         live = twitch._get("streams", user_id=u["id"])
         if live and v is twitch._get("videos", user_id=u["id"], type="archive", first=1)[0]:
             continue                                   # newest VOD of a live channel is still recording
