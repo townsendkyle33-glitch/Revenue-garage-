@@ -1,452 +1,452 @@
 [
  {
-  "clip": 798,
+  "clip": 869,
+  "hook": "NEEKDUCE is casing the bank\u2026 'I heard this bank is hard' \ud83d\udcb0\ud83d\udc80",
+  "category": "streamer",
+  "score": 0.0,
+  "length_sec": 25.0,
+  "why": "vod cut, vod:2962512910, t:12865, topic:robbery",
+  "status": "scheduled"
+ },
+ {
+  "clip": 868,
   "hook": "neekduce2 in GTA 6 \ud83d\ude2d",
   "category": "streamer",
   "score": 0.0,
   "length_sec": 25.0,
-  "why": "vod cut, vod:2960684070, t:20212",
+  "why": "vod cut, vod:2962512910, t:11547",
   "status": "rejected"
  },
  {
-  "clip": 797,
+  "clip": 867,
   "hook": "neekduce2 in GTA 6 \ud83d\ude2d",
   "category": "streamer",
   "score": 0.0,
   "length_sec": 25.0,
-  "why": "vod cut, vod:2960684070, t:15678",
+  "why": "vod cut, vod:2962512910, t:8930",
   "status": "rejected"
  },
  {
-  "clip": 796,
-  "hook": "NEEKDUCE on a scooter vs Vice City traffic \ud83d\ude2d",
+  "clip": 866,
+  "hook": "NEEKDUCE raided a stash house\u2026 'oh, we got a stash\u2026 some cash' \ud83d\udcb0",
   "category": "streamer",
   "score": 0.0,
   "length_sec": 25.0,
-  "why": "vod cut, vod:2960684070, t:14409",
+  "why": "vod cut, vod:2962512910, t:7278, topic:robbery",
   "status": "scheduled"
  },
  {
-  "clip": 795,
+  "clip": 865,
   "hook": "neekduce2 in GTA 6 \ud83d\ude2d",
   "category": "streamer",
   "score": 0.0,
   "length_sec": 25.0,
-  "why": "vod cut, vod:2960684070, t:12814",
+  "why": "vod cut, vod:2962512910, t:7164",
   "status": "rejected"
  },
  {
-  "clip": 794,
-  "hook": "NEEKDUCE went hunting in the jungle at night\u2026 'oh my god' \ud83d\udc80",
+  "clip": 864,
+  "hook": "neekduce2 in GTA 6 \ud83d\ude2d",
   "category": "streamer",
   "score": 0.0,
   "length_sec": 25.0,
-  "why": "vod cut, vod:2960684070, t:12658",
-  "status": "scheduled"
+  "why": "vod cut, vod:2962512910, t:1242",
+  "status": "rejected"
  },
  {
-  "clip": 793,
-  "hook": "NEEKDUCE tried swimming to an island in GTA 6\u2026 'let's see how close we can get' \ud83c\udfdd\ufe0f\ud83d\ude2d",
+  "clip": 863,
+  "hook": "marlon found neon a random car",
   "category": "streamer",
-  "score": 0.0,
-  "length_sec": 25.0,
-  "why": "vod cut, vod:2960684070, t:7626",
-  "status": "scheduled"
+  "score": 413.0,
+  "length_sec": 60.0,
+  "why": "twitch top clip, views:413",
+  "status": "rejected"
  },
  {
-  "clip": 792,
-  "hook": "Relio came back to his car\u2026 'what is going on?!' \ud83d\udc80",
+  "clip": 862,
+  "hook": "shroud pulled the cleanest robbery in GTA 6\u2026 'we have the safe code' \ud83d\udcb0",
   "category": "streamer",
-  "score": 0.0,
-  "length_sec": 25.0,
-  "why": "vod cut, vod:2955287463, t:3622",
-  "status": "scheduled"
+  "score": 417.0,
+  "length_sec": 50.0,
+  "why": "twitch top clip, views:417, topic:robbery",
+  "status": "rejected"
  },
  {
-  "clip": 791,
-  "hook": "Relio's GTA 6 bank account went to -$980,000\u2026 'I can't even move money' \ud83d\ude2d",
+  "clip": 861,
+  "hook": "HUH?",
   "category": "streamer",
-  "score": 0.0,
-  "length_sec": 25.0,
-  "why": "vod cut, vod:2955287463, t:3123",
-  "status": "scheduled"
+  "score": 476.0,
+  "length_sec": 18.0,
+  "why": "twitch top clip, views:476",
+  "status": "rejected"
  },
  {
-  "clip": 790,
+  "clip": 860,
+  "hook": "Marlon playing through GTA Vl",
+  "category": "streamer",
+  "score": 518.0,
+  "length_sec": 30.0,
+  "why": "twitch top clip, views:518",
+  "status": "rejected"
+ },
+ {
+  "clip": 859,
+  "hook": "\ud83e\udee0",
+  "category": "streamer",
+  "score": 602.0,
+  "length_sec": 60.0,
+  "why": "twitch top clip, views:602",
+  "status": "rejected"
+ },
+ {
+  "clip": 858,
+  "hook": "GOOD MORNING \u2b50\u2744\ufe0f REACTS + DAILIES + VARIETY GAMING \u2b50\u2744\ufe0f GTA VI AAISJAOSJIOUFOIFHFDOHIFHOSUH IIUHF UIHUAAAAAAAAFSFFFSFGGGSFSGIIU \u2b50\u2744\ufe0f @EMIRU247",
+  "category": "streamer",
+  "score": 671.0,
+  "length_sec": 45.0,
+  "why": "twitch top clip, views:671",
+  "status": "rejected"
+ },
+ {
+  "clip": 857,
+  "hook": "donnie death",
+  "category": "streamer",
+  "score": 4703.0,
+  "length_sec": 26.0,
+  "why": "twitch top clip, views:4703",
+  "status": "rejected"
+ },
+ {
+  "clip": 856,
+  "hook": "wholesome Kyle hug",
+  "category": "streamer",
+  "score": 6340.0,
+  "length_sec": 60.0,
+  "why": "twitch top clip, views:6340",
+  "status": "rejected"
+ },
+ {
+  "clip": 855,
+  "hook": "god bless americaaa",
+  "category": "streamer",
+  "score": 5683.0,
+  "length_sec": 30.0,
+  "why": "twitch top clip, views:5683",
+  "status": "rejected"
+ },
+ {
+  "clip": 854,
   "hook": "Relio313 in GTA 6 \ud83d\ude2d",
   "category": "streamer",
   "score": 0.0,
   "length_sec": 25.0,
-  "why": "vod cut, vod:2955287463, t:2886",
+  "why": "vod cut, vod:2962862245, t:2328",
   "status": "rejected"
  },
  {
-  "clip": 789,
+  "clip": 853,
   "hook": "Relio313 in GTA 6 \ud83d\ude2d",
   "category": "streamer",
   "score": 0.0,
   "length_sec": 25.0,
-  "why": "vod cut, vod:2955287463, t:2738",
+  "why": "vod cut, vod:2962862245, t:1679",
   "status": "rejected"
  },
  {
-  "clip": 788,
+  "clip": 852,
   "hook": "Relio313 in GTA 6 \ud83d\ude2d",
   "category": "streamer",
   "score": 0.0,
   "length_sec": 25.0,
-  "why": "vod cut, vod:2955287463, t:2193",
+  "why": "vod cut, vod:2962862245, t:1365",
   "status": "rejected"
  },
  {
-  "clip": 787,
-  "hook": "Relio got stuck in a wall\u2026 'come on, get off the wall game' \ud83d\ude2d",
+  "clip": 851,
+  "hook": "Relio313 in GTA 6 \ud83d\ude2d",
   "category": "streamer",
   "score": 0.0,
   "length_sec": 25.0,
-  "why": "vod cut, vod:2955287463, t:1977",
-  "status": "scheduled"
- },
- {
-  "clip": 786,
-  "hook": "wild wild",
-  "category": "streamer",
-  "score": 171.0,
-  "length_sec": 16.0,
-  "why": "twitch top clip, views:171",
+  "why": "vod cut, vod:2962862245, t:1129",
   "status": "rejected"
  },
  {
-  "clip": 785,
-  "hook": "Love the Fit \ud83d\ude02",
+  "clip": 850,
+  "hook": "Relio313 in GTA 6 \ud83d\ude2d",
   "category": "streamer",
-  "score": 173.0,
-  "length_sec": 60.0,
-  "why": "twitch top clip, views:173",
+  "score": 0.0,
+  "length_sec": 25.0,
+  "why": "vod cut, vod:2962862245, t:1020",
   "status": "rejected"
  },
  {
-  "clip": 784,
-  "hook": "good driver",
+  "clip": 849,
+  "hook": "Relio313 in GTA 6 \ud83d\ude2d",
   "category": "streamer",
-  "score": 201.0,
-  "length_sec": 12.0,
-  "why": "twitch top clip, views:201",
+  "score": 0.0,
+  "length_sec": 25.0,
+  "why": "vod cut, vod:2962862245, t:470",
   "status": "rejected"
  },
  {
-  "clip": 783,
-  "hook": "Asmongold tried a YouTube Shorts GTA trick\u2026 it was LYING \ud83d\ude2d",
+  "clip": 848,
+  "hook": "robbery",
   "category": "streamer",
-  "score": 206.0,
-  "length_sec": 60.0,
-  "why": "twitch top clip, views:206",
-  "status": "scheduled"
- },
- {
-  "clip": 782,
-  "hook": "For CASEOH  RDR2 > GTA 6 ?",
-  "category": "streamer",
-  "score": 208.0,
-  "length_sec": 60.0,
-  "why": "twitch top clip, views:208",
-  "status": "rejected"
- },
- {
-  "clip": 781,
-  "hook": "MoistCr1TiKaL: 'nailed it' \ud83e\ude82\ud83d\udc80",
-  "category": "streamer",
-  "score": 635.0,
+  "score": 244.0,
   "length_sec": 30.0,
-  "why": "twitch top clip, views:635",
+  "why": "twitch top clip, views:244, topic:robbery",
   "status": "rejected"
  },
  {
-  "clip": 780,
-  "hook": "NPC Drivers Suck",
+  "clip": 847,
+  "hook": "Tonight, Pedro's going to teach me how to shoot Call of Duty Special Ops Season 2",
   "category": "streamer",
-  "score": 651.0,
-  "length_sec": 60.0,
-  "why": "twitch top clip, views:651",
-  "status": "rejected"
- },
- {
-  "clip": 779,
-  "hook": "I told her twice",
-  "category": "streamer",
-  "score": 720.0,
-  "length_sec": 34.0,
-  "why": "twitch top clip, views:720",
-  "status": "rejected"
- },
- {
-  "clip": 778,
-  "hook": "xd",
-  "category": "streamer",
-  "score": 823.0,
-  "length_sec": 30.0,
-  "why": "twitch top clip, views:823",
-  "status": "rejected"
- },
- {
-  "clip": 777,
-  "hook": "tttttty",
-  "category": "streamer",
-  "score": 824.0,
-  "length_sec": 60.0,
-  "why": "twitch top clip, views:824",
-  "status": "rejected"
- },
- {
-  "clip": 776,
-  "hook": "Good",
-  "category": "streamer",
-  "score": 983.0,
-  "length_sec": 30.0,
-  "why": "twitch top clip, views:983",
-  "status": "rejected"
- },
- {
-  "clip": 775,
-  "hook": "TypicalGamer took one sniper shot\u2026 instant 3 stars \ud83d\ude2d",
-  "category": "streamer",
-  "score": 1154.0,
-  "length_sec": 30.0,
-  "why": "twitch top clip, views:1154",
-  "status": "rejected"
- },
- {
-  "clip": 774,
-  "hook": "ju",
-  "category": "streamer",
-  "score": 1178.0,
-  "length_sec": 30.0,
-  "why": "twitch top clip, views:1178",
-  "status": "rejected"
- },
- {
-  "clip": 773,
-  "hook": "Jimmy!",
-  "category": "streamer",
-  "score": 1250.0,
-  "length_sec": 39.0,
-  "why": "twitch top clip, views:1250",
-  "status": "rejected"
- },
- {
-  "clip": 772,
-  "hook": ",",
-  "category": "streamer",
-  "score": 2042.0,
-  "length_sec": 13.0,
-  "why": "twitch top clip, views:2042",
-  "status": "rejected"
- },
- {
-  "clip": 771,
-  "hook": "CohhCarnage achieved liftoff in GTA 6 \ud83d\ude80\ud83d\ude2d",
-  "category": "streamer",
-  "score": 2168.0,
-  "length_sec": 21.0,
-  "why": "twitch top clip, views:2168",
-  "status": "scheduled"
- },
- {
-  "clip": 770,
-  "hook": "??",
-  "category": "streamer",
-  "score": 3265.0,
-  "length_sec": 17.0,
-  "why": "twitch top clip, views:3265",
-  "status": "rejected"
- },
- {
-  "clip": 769,
-  "hook": "I dont think kai expected to see that in gta6",
-  "category": "streamer",
-  "score": 3006.0,
+  "score": 267.0,
   "length_sec": 20.0,
-  "why": "twitch top clip, views:3006",
+  "why": "twitch top clip, views:267, topic:robbery",
   "status": "rejected"
  },
  {
-  "clip": 768,
-  "hook": "speed almost dies from alligator",
+  "clip": 846,
+  "hook": "Dunc: how to break up with Jason in GTA 6 \ud83d\udc80",
   "category": "streamer",
-  "score": 4383.0,
-  "length_sec": 47.0,
-  "why": "twitch top clip, views:4383",
-  "status": "rejected"
- },
- {
-  "clip": 767,
-  "hook": "first time supercar driver",
-  "category": "streamer",
-  "score": 322.0,
-  "length_sec": 60.0,
-  "why": "twitch top clip, views:322",
-  "status": "rejected"
- },
- {
-  "clip": 766,
-  "hook": "NickEh30: 'not family friendly' \ud83d\ude2d",
-  "category": "streamer",
-  "score": 430.0,
-  "length_sec": 30.0,
-  "why": "twitch top clip, views:430",
+  "score": 275.0,
+  "length_sec": 19.0,
+  "why": "twitch top clip, views:275",
   "status": "scheduled"
  },
  {
-  "clip": 765,
-  "hook": "AI Bot Lol",
+  "clip": 845,
+  "hook": "\ud83c\udf38 Robbing all the banks CH.4\ud83e\udd2a\ud83c\udf38Support a black womantoday! \ud83d\ude02\ud83c\udf38 gta 6 later?",
+  "category": "streamer",
+  "score": 276.0,
+  "length_sec": 30.0,
+  "why": "twitch top clip, views:276, topic:robbery",
+  "status": "rejected"
+ },
+ {
+  "clip": 844,
+  "hook": "Naked Lucia After A Long Day Of Robbing Criminal Gangs",
+  "category": "streamer",
+  "score": 382.0,
+  "length_sec": 60.0,
+  "why": "twitch top clip, views:382, topic:robbery",
+  "status": "rejected"
+ },
+ {
+  "clip": 843,
+  "hook": "moist gettin moist",
+  "category": "streamer",
+  "score": 376.0,
+  "length_sec": 30.0,
+  "why": "twitch top clip, views:376",
+  "status": "rejected"
+ },
+ {
+  "clip": 842,
+  "hook": "bro cant believe in his eyes\ud83d\ude02",
+  "category": "streamer",
+  "score": 394.0,
+  "length_sec": 48.0,
+  "why": "twitch top clip, views:394",
+  "status": "rejected"
+ },
+ {
+  "clip": 841,
+  "hook": "score",
+  "category": "streamer",
+  "score": 412.0,
+  "length_sec": 52.0,
+  "why": "twitch top clip, views:412",
+  "status": "rejected"
+ },
+ {
+  "clip": 840,
+  "hook": "lol (Th, 10-Dec-26)",
+  "category": "streamer",
+  "score": 446.0,
+  "length_sec": 17.0,
+  "why": "twitch top clip, views:446",
+  "status": "rejected"
+ },
+ {
+  "clip": 839,
+  "hook": "LMAO",
+  "category": "streamer",
+  "score": 495.0,
+  "length_sec": 60.0,
+  "why": "twitch top clip, views:495",
+  "status": "rejected"
+ },
+ {
+  "clip": 838,
+  "hook": "the vice City butcher",
+  "category": "streamer",
+  "score": 558.0,
+  "length_sec": 30.0,
+  "why": "twitch top clip, views:558",
+  "status": "rejected"
+ },
+ {
+  "clip": 837,
+  "hook": "marlon intro",
+  "category": "streamer",
+  "score": 561.0,
+  "length_sec": 30.0,
+  "why": "twitch top clip, views:561",
+  "status": "rejected"
+ },
+ {
+  "clip": 836,
+  "hook": "too evil",
+  "category": "streamer",
+  "score": 569.0,
+  "length_sec": 60.0,
+  "why": "twitch top clip, views:569",
+  "status": "rejected"
+ },
+ {
+  "clip": 835,
+  "hook": "\ud83c\udf34 CHAPTER 4 \ud83c\udf34 85% \ud83c\udf34 E4T",
+  "category": "streamer",
+  "score": 577.0,
+  "length_sec": 30.0,
+  "why": "twitch top clip, views:577",
+  "status": "rejected"
+ },
+ {
+  "clip": 834,
+  "hook": "BRO IS NOT IN TOKYO",
+  "category": "streamer",
+  "score": 583.0,
+  "length_sec": 30.0,
+  "why": "twitch top clip, views:583",
+  "status": "rejected"
+ },
+ {
+  "clip": 833,
+  "hook": "hhn",
+  "category": "streamer",
+  "score": 622.0,
+  "length_sec": 46.0,
+  "why": "twitch top clip, views:622",
+  "status": "rejected"
+ },
+ {
+  "clip": 832,
+  "hook": "shroud robbed a jewelry store\u2026 'the cops are on payroll' \ud83d\udcb0\ud83d\ude2d",
+  "category": "streamer",
+  "score": 629.0,
+  "length_sec": 29.0,
+  "why": "twitch top clip, views:629, topic:robbery",
+  "status": "rejected"
+ },
+ {
+  "clip": 831,
+  "hook": "HI :3 \u2744\ufe0f\u26c4 HANGING OUT + VARIETY GAMING \u2744\ufe0f\u26c4 GTA VI 55% \u2744\ufe0f\u26c4 LOW ENERGY CHILLLING YEA YEAH YEA \u2744\ufe0f\u26c4 @EMIRU247",
+  "category": "streamer",
+  "score": 656.0,
+  "length_sec": 45.0,
+  "why": "twitch top clip, views:656",
+  "status": "rejected"
+ },
+ {
+  "clip": 830,
+  "hook": "HUH",
+  "category": "streamer",
+  "score": 700.0,
+  "length_sec": 29.0,
+  "why": "twitch top clip, views:700",
+  "status": "rejected"
+ },
+ {
+  "clip": 829,
+  "hook": "Tomato and Makisha",
+  "category": "streamer",
+  "score": 747.0,
+  "length_sec": 20.0,
+  "why": "twitch top clip, views:747",
+  "status": "rejected"
+ },
+ {
+  "clip": 828,
+  "hook": "oopsies...",
+  "category": "streamer",
+  "score": 757.0,
+  "length_sec": 36.0,
+  "why": "twitch top clip, views:757",
+  "status": "rejected"
+ },
+ {
+  "clip": 827,
+  "hook": "DAY 3 PLAYING GTA 6 | check out marlon driving skills lmao:)))",
+  "category": "streamer",
+  "score": 759.0,
+  "length_sec": 60.0,
+  "why": "twitch top clip, views:759",
+  "status": "rejected"
+ },
+ {
+  "clip": 826,
+  "hook": "no witnesses",
+  "category": "streamer",
+  "score": 766.0,
+  "length_sec": 30.0,
+  "why": "twitch top clip, views:766",
+  "status": "rejected"
+ },
+ {
+  "clip": 825,
+  "hook": "Asmongold: 'this is actual redneck anime' \ud83d\ude2d",
+  "category": "streamer",
+  "score": 1259.0,
+  "length_sec": 42.0,
+  "why": "twitch top clip, views:1259",
+  "status": "scheduled"
+ },
+ {
+  "clip": 824,
+  "hook": "NickEh30 found the cow farm in GTA 6\u2026 'oh my god, we got cows' \ud83d\udc04\ud83d\ude2d",
   "category": "streamer",
   "score": 1266.0,
-  "length_sec": 60.0,
+  "length_sec": 59.0,
   "why": "twitch top clip, views:1266",
+  "status": "scheduled"
+ },
+ {
+  "clip": 823,
+  "hook": "BRO",
+  "category": "streamer",
+  "score": 2014.0,
+  "length_sec": 23.0,
+  "why": "twitch top clip, views:2014",
   "status": "rejected"
  },
  {
-  "clip": 764,
-  "hook": "GTA 6",
+  "clip": 822,
+  "hook": "ultra rare scene gta 6",
   "category": "streamer",
-  "score": 533.0,
-  "length_sec": 45.0,
-  "why": "twitch top clip, views:533",
-  "status": "rejected"
- },
- {
-  "clip": 763,
-  "hook": "LEARNING HOW TO COMMIT CRIME  | Live on !YouTube  | @quarterjade247",
-  "category": "streamer",
-  "score": 247.0,
+  "score": 2478.0,
   "length_sec": 30.0,
-  "why": "twitch top clip, views:247, topic:robbery",
+  "why": "twitch top clip, views:2478",
   "status": "rejected"
  },
  {
-  "clip": 762,
-  "hook": "Loserfruit: how to steal from a money truck \ud83d\udcb0\ud83d\ude9a",
+  "clip": 821,
+  "hook": "Moist started a pool party brawl\u2026 'why am I beating him?' \ud83d\ude2d",
   "category": "streamer",
-  "score": 283.0,
-  "length_sec": 60.0,
-  "why": "twitch top clip, views:283, topic:robbery",
-  "status": "scheduled"
- },
- {
-  "clip": 761,
-  "hook": "Priorities",
-  "category": "streamer",
-  "score": 336.0,
+  "score": 2665.0,
   "length_sec": 30.0,
-  "why": "twitch top clip, views:336",
+  "why": "twitch top clip, views:2665",
   "status": "rejected"
  },
  {
-  "clip": 760,
-  "hook": "S OMEGALUL Y",
+  "clip": 820,
+  "hook": "motorcycle Nick",
   "category": "streamer",
-  "score": 338.0,
+  "score": 3495.0,
   "length_sec": 60.0,
-  "why": "twitch top clip, views:338",
-  "status": "rejected"
- },
- {
-  "clip": 759,
-  "hook": "Loserfruit's '5head idea': drive on the train tracks \ud83d\ude86\ud83d\udc80",
-  "category": "streamer",
-  "score": 342.0,
-  "length_sec": 60.0,
-  "why": "twitch top clip, views:342",
-  "status": "scheduled"
- },
- {
-  "clip": 758,
-  "hook": "uh",
-  "category": "streamer",
-  "score": 364.0,
-  "length_sec": 30.0,
-  "why": "twitch top clip, views:364",
-  "status": "rejected"
- },
- {
-  "clip": 757,
-  "hook": "Loserfruit stole a Lambo\u2026 it wasn't meant for flying \ud83d\ude2d",
-  "category": "streamer",
-  "score": 706.0,
-  "length_sec": 60.0,
-  "why": "twitch top clip, views:706",
-  "status": "scheduled"
- },
- {
-  "clip": 756,
-  "hook": "Squeex got robbed\u2026 for his own car \ud83d\udcb0\ud83d\ude2d",
-  "category": "streamer",
-  "score": 273.0,
-  "length_sec": 38.0,
-  "why": "twitch top clip, views:273, topic:robbery",
-  "status": "scheduled"
- },
- {
-  "clip": 755,
-  "hook": "That's safe for YouTube",
-  "category": "streamer",
-  "score": 322.0,
-  "length_sec": 31.0,
-  "why": "twitch top clip, views:322, topic:robbery",
-  "status": "rejected"
- },
- {
-  "clip": 754,
-  "hook": "NickEh30: 'what happened to family friendly?' \ud83d\ude2d",
-  "category": "streamer",
-  "score": 302.0,
-  "length_sec": 60.0,
-  "why": "twitch top clip, views:302",
-  "status": "scheduled"
- },
- {
-  "clip": 753,
-  "hook": "Fanum dropped onto the rooftop party\u2026 uninvited \ud83d\ude2d",
-  "category": "streamer",
-  "score": 319.0,
-  "length_sec": 34.0,
-  "why": "twitch top clip, views:319",
-  "status": "scheduled"
- },
- {
-  "clip": 752,
-  "hook": "fast exit",
-  "category": "streamer",
-  "score": 360.0,
-  "length_sec": 60.0,
-  "why": "twitch top clip, views:360",
-  "status": "rejected"
- },
- {
-  "clip": 751,
-  "hook": "Hot Skins ONLY in Fortnite then GTA VI CONT",
-  "category": "streamer",
-  "score": 491.0,
-  "length_sec": 30.0,
-  "why": "twitch top clip, views:491",
-  "status": "rejected"
- },
- {
-  "clip": 750,
-  "hook": "gta ending",
-  "category": "streamer",
-  "score": 341.0,
-  "length_sec": 30.0,
-  "why": "twitch top clip, views:341",
-  "status": "rejected"
- },
- {
-  "clip": 749,
-  "hook": "Robot Factory",
-  "category": "streamer",
-  "score": 458.0,
-  "length_sec": 60.0,
-  "why": "twitch top clip, views:458, topic:robbery",
+  "why": "twitch top clip, views:3495",
   "status": "rejected"
  }
 ]
