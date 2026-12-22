@@ -37,7 +37,7 @@ def now():
 
 def connect():
     config.DATA.mkdir(parents=True, exist_ok=True)
-    con = sqlite3.connect(config.DB_PATH)
+    con = sqlite3.connect(config.DB_PATH, timeout=120)
     con.row_factory = sqlite3.Row
     con.executescript(SCHEMA)
     # migrations

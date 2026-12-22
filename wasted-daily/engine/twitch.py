@@ -85,6 +85,13 @@ ROBBERY = ("rob", "heist", "bank", "vault", "stick up", "stickup", "safe", "how 
            "armored", "atm", "lombank", "fleeca", "score", "money glitch", "cash")
 
 
+# Owner topic #2 (Nov 30): off-the-beaten-path side activities; plus glitches (Relio-style) and chaos that keeps hitting.
+SIDE = ("easter egg", "secret", "hidden", "glitch", "bug", "side", "hustle", "job", "stunt", "scooter", "farm", "cow",
+        "alien", "ufo", "ghost", "found", "fishing", "hunt", "gator", "alligator", "boat", "jet ski", "plane", "parachute",
+        "race", "dealership", "gym", "taxi", "uber", "drive thru", "drive-thru", "wildlife", "animal")
+ANY = ("",)   # every English GTA VI clip, ranked by views
+
+
 def topic_clips(words=ROBBERY, days=7, pages=10, min_views=150):
     """English GTA VI clips from ANY broadcaster whose title matches a topic (owner, Nov 30: robbery how-tos first)."""
     import requests
