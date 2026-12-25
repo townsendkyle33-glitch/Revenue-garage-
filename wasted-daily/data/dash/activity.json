@@ -1,5 +1,149 @@
 [
  {
+  "at": "2026-12-25T13:14:06+00:00",
+  "kind": "info",
+  "agent": "metrics",
+  "message": "Pulled metrics for 50 post(s)"
+ },
+ {
+  "at": "2026-12-25T13:14:05+00:00",
+  "kind": "warn",
+  "agent": "publish",
+  "message": "Nothing to queue (no approved clips with a public video URL)"
+ },
+ {
+  "at": "2026-12-24T13:21:43+00:00",
+  "kind": "info",
+  "agent": "metrics",
+  "message": "Pulled metrics for 50 post(s)"
+ },
+ {
+  "at": "2026-12-24T13:21:42+00:00",
+  "kind": "info",
+  "agent": "repost",
+  "message": "Queued 4 repost(s) of past winners to keep the queue full"
+ },
+ {
+  "at": "2026-12-24T13:21:42+00:00",
+  "kind": "info",
+  "agent": "publish",
+  "message": "Queued 12 post(s) in mode=auto"
+ },
+ {
+  "at": "2026-12-24T13:21:34+00:00",
+  "kind": "info",
+  "agent": "publish",
+  "message": "Queued 6 post(s) in mode=auto"
+ },
+ {
+  "at": "2026-12-24T13:21:30+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Rejected clips [994, 1009]"
+ },
+ {
+  "at": "2026-12-24T13:21:20+00:00",
+  "kind": "info",
+  "agent": "house",
+  "message": "House-format renders: [988, 994, 1004, 1009]"
+ },
+ {
+  "at": "2026-12-24T13:18:44+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Rejected clips [1001, 1002, 1003, 1005, 1006, 1007, 1008]"
+ },
+ {
+  "at": "2026-12-24T13:18:44+00:00",
+  "kind": "info",
+  "agent": "approval",
+  "message": "Approved clips [1004, 1009]"
+ },
+ {
+  "at": "2026-12-24T13:18:44+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 1009 hook -> CohhCarnage: 'why are you so SLIPPERY?!' \ud83d\ude2d"
+ },
+ {
+  "at": "2026-12-24T13:18:44+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 1004 hook -> NEEKDUCE cracked the safe\u2026 '4-0-1-7' \ud83d\udcb0"
+ },
+ {
+  "at": "2026-12-24T13:18:09+00:00",
+  "kind": "info",
+  "agent": "twitch",
+  "message": "Downloaded 3 Twitch clip(s) for review (no OpusClip credits)"
+ },
+ {
+  "at": "2026-12-24T13:17:43+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Rejected clips [982, 983, 984, 985, 986, 991, 992, 993, 995, 997, 998, 999]"
+ },
+ {
+  "at": "2026-12-24T13:17:43+00:00",
+  "kind": "info",
+  "agent": "approval",
+  "message": "Approved clips [988, 994]"
+ },
+ {
+  "at": "2026-12-24T13:17:43+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 994 hook -> CashNastyGaming's Lucia is on THAT with everybody \ud83d\udc80"
+ },
+ {
+  "at": "2026-12-24T13:17:43+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Clip 988 hook -> NickEh30 took his motorcycle to the beach\u2026 'I'm just playing!' \ud83d\ude2d"
+ },
+ {
+  "at": "2026-12-24T13:16:15+00:00",
+  "kind": "info",
+  "agent": "editor",
+  "message": "Rejected clips [980, 981, 987, 989, 990, 996, 1000]"
+ },
+ {
+  "at": "2026-12-24T13:16:12+00:00",
+  "kind": "info",
+  "agent": "vodcut",
+  "message": "Cut 6 VOD moment(s) for neekduce2"
+ },
+ {
+  "at": "2026-12-24T13:15:53+00:00",
+  "kind": "info",
+  "agent": "twitch",
+  "message": "Downloaded 15 Twitch clip(s) for review (no OpusClip credits)"
+ },
+ {
+  "at": "2026-12-24T13:15:16+00:00",
+  "kind": "info",
+  "agent": "twitch",
+  "message": "Downloaded 4 Twitch clip(s) for review (no OpusClip credits)"
+ },
+ {
+  "at": "2026-12-24T13:14:59+00:00",
+  "kind": "info",
+  "agent": "twitch",
+  "message": "Downloaded 1 Twitch clip(s) for review (no OpusClip credits)"
+ },
+ {
+  "at": "2026-12-24T13:14:46+00:00",
+  "kind": "info",
+  "agent": "vodcut",
+  "message": "Cut 0 VOD moment(s) for relio313"
+ },
+ {
+  "at": "2026-12-24T13:14:39+00:00",
+  "kind": "info",
+  "agent": "twitch",
+  "message": "Downloaded 1 Twitch clip(s) for review (no OpusClip credits)"
+ },
+ {
   "at": "2026-12-24T13:14:17+00:00",
   "kind": "info",
   "agent": "metrics",
@@ -96,187 +240,43 @@
   "message": "Clip 958 hook -> Jerma985: 'why did he SHOOT her?!' \ud83d\ude2d"
  },
  {
-  "at": "2026-12-23T13:17:36+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 944 hook -> Kwoli's 'fastest jewelry crime'\u2026 'ABORT! I was reloading!' \ud83d\udc8e\ud83d\ude2d"
- },
- {
-  "at": "2026-12-23T13:15:55+00:00",
-  "kind": "info",
-  "agent": "vodcut",
-  "message": "Cut 6 VOD moment(s) for neekduce2"
- },
- {
-  "at": "2026-12-23T13:15:25+00:00",
-  "kind": "info",
-  "agent": "twitch",
-  "message": "Downloaded 20 Twitch clip(s) for review (no OpusClip credits)"
- },
- {
-  "at": "2026-12-23T13:14:39+00:00",
-  "kind": "info",
-  "agent": "twitch",
-  "message": "Downloaded 4 Twitch clip(s) for review (no OpusClip credits)"
- },
- {
-  "at": "2026-12-23T13:14:23+00:00",
-  "kind": "info",
-  "agent": "twitch",
-  "message": "Downloaded 1 Twitch clip(s) for review (no OpusClip credits)"
- },
- {
-  "at": "2026-12-23T13:14:13+00:00",
-  "kind": "info",
-  "agent": "vodcut",
-  "message": "Cut 0 VOD moment(s) for relio313"
- },
- {
-  "at": "2026-12-23T13:14:00+00:00",
-  "kind": "info",
-  "agent": "twitch",
-  "message": "Downloaded 4 Twitch clip(s) for review (no OpusClip credits)"
- },
- {
-  "at": "2026-12-23T13:13:44+00:00",
-  "kind": "info",
-  "agent": "metrics",
-  "message": "Pulled metrics for 50 post(s)"
- },
- {
-  "at": "2026-12-23T13:13:43+00:00",
-  "kind": "warn",
-  "agent": "publish",
-  "message": "Nothing to queue (no approved clips with a public video URL)"
- },
- {
-  "at": "2026-12-22T13:29:40+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Rejected clips [938, 939, 940, 941, 942, 943]"
- },
- {
-  "at": "2026-12-22T13:28:30+00:00",
-  "kind": "info",
-  "agent": "vodcut",
-  "message": "Cut 6 VOD moment(s) for neekduce2"
- },
- {
-  "at": "2026-12-22T13:26:46+00:00",
-  "kind": "info",
-  "agent": "metrics",
-  "message": "Pulled metrics for 50 post(s)"
- },
- {
-  "at": "2026-12-22T13:26:44+00:00",
-  "kind": "info",
-  "agent": "publish",
-  "message": "Queued 18 post(s) in mode=auto"
- },
- {
-  "at": "2026-12-22T13:26:27+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Rejected clips [919]"
- },
- {
-  "at": "2026-12-22T13:26:14+00:00",
-  "kind": "info",
-  "agent": "house",
-  "message": "House-format renders: [915, 916, 918, 919, 926, 927, 937]"
- },
- {
-  "at": "2026-12-22T13:25:12+00:00",
-  "kind": "info",
-  "agent": "house",
-  "message": "Clip 933 rejected: no stable facecam for the split layout"
- },
- {
-  "at": "2026-12-22T13:19:05+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Rejected clips [913, 914, 917, 920, 921, 922, 923, 924, 925, 928, 929, 930, 931, 932, 934, 935, 936]"
- },
- {
-  "at": "2026-12-22T13:19:05+00:00",
-  "kind": "info",
-  "agent": "approval",
-  "message": "Approved clips [915, 916, 918, 919, 926, 927, 933, 937]"
- },
- {
-  "at": "2026-12-22T13:19:04+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 937 hook -> Lexy went 'human fishing'\u2026 it turned CHOMPY \ud83d\udc0a\ud83d\ude2d"
- },
- {
-  "at": "2026-12-22T13:19:04+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 933 hook -> Vinesauce took off from someone's private pond\u2026 'that was an alligator' \ud83d\udc0a\ud83d\udc80"
- },
- {
-  "at": "2026-12-22T13:19:04+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 927 hook -> catsen found an ALIEN hidden in GTA 6 \ud83d\udc7d\ud83d\ude2d"
- },
- {
-  "at": "2026-12-22T13:19:04+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 926 hook -> chrismelberger saw a ghost cat in the tunnels\u2026 'that cat just POOFED' \ud83d\udc7b\ud83d\ude2d"
- },
- {
-  "at": "2026-12-22T13:19:04+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 919 hook -> Vinesauce got his scooter revenge\u2026 'is he dead?!' \ud83d\udc80"
- },
- {
-  "at": "2026-12-22T13:19:04+00:00",
-  "kind": "info",
-  "agent": "editor",
-  "message": "Clip 918 hook -> hankstergirl spotted a scooter\u2026 'I NEED that scooter' \ud83d\udef4\ud83d\ude2d"
- },
- {
-  "at": "2026-12-24T13:14:18+00:00",
+  "at": "2026-12-25T13:14:06+00:00",
   "kind": "recommendation",
   "agent": "growth",
-  "message": "Double down on 'rp' (median 409 views vs overall 114)."
+  "message": "Double down on 'rp' (median 409 views vs overall 113)."
  },
  {
-  "at": "2026-12-24T13:14:18+00:00",
+  "at": "2026-12-25T13:14:06+00:00",
   "kind": "recommendation",
   "agent": "growth",
   "message": "Cut or rework 'gta6' (median 8 views)."
  },
  {
-  "at": "2026-12-24T13:14:18+00:00",
+  "at": "2026-12-25T13:14:06+00:00",
   "kind": "recommendation",
   "agent": "growth",
   "message": "Retention: \u226415s clips keep 57% watched vs 29% for longer clips. Trim harder."
  },
  {
-  "at": "2026-12-24T13:14:18+00:00",
+  "at": "2026-12-25T13:14:06+00:00",
   "kind": "recommendation",
   "agent": "growth",
   "message": "Best posting hour so far: 19:00 ET. Test moving a weak slot there."
  },
  {
-  "at": "2026-12-24T13:14:18+00:00",
+  "at": "2026-12-25T13:14:06+00:00",
   "kind": "blocker",
   "agent": "setup",
   "message": "No public video hosting yet, so Buffer can't fetch clips. Needs a storage choice (see ARCHITECTURE.md)."
  },
  {
-  "at": "2026-12-24T13:14:18+00:00",
+  "at": "2026-12-25T13:14:06+00:00",
   "kind": "blocker",
   "agent": "setup",
   "message": "No owned or licensed GTA footage yet. Record gameplay or sign up creators before real clips can be made."
  },
  {
-  "at": "2026-12-24T13:14:18+00:00",
+  "at": "2026-12-25T13:14:06+00:00",
   "kind": "blocker",
   "agent": "setup",
   "message": "YouTube, Facebook and Threads not connected (Buffer free plan allows 3 channels)."
