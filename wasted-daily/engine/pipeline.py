@@ -163,6 +163,8 @@ def queue(con, platforms=("x", "instagram", "tiktok", "youtube"), limit=None, wi
         for plat in platforms:
             if plat not in config.CHANNELS:
                 continue
+            if plat == "instagram" and "repost_of" in (clip["reasons"] or ""):
+                continue   # Instagram showed 0 views on every repost (Dec 25-27); skip reposts there
             try:
                 post = buffer.create_post(plat, copy[plat], url, due_at=due,
                                           draft=(config.PUBLISH_MODE != "auto"))
