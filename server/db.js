@@ -40,6 +40,10 @@ export function openDb(dataDir) {
   const raw = new DatabaseSync(path.join(dataDir, 'garage.db'));
   raw.exec('PRAGMA journal_mode=WAL; PRAGMA foreign_keys=ON;');
   raw.exec(SCHEMA);
+  // Columns added after the first release.
+  const have = new Set(raw.prepare('PRAGMA table_info(products)').all().map((c) => c.name));
+  if (!have.has('videos')) raw.exec("ALTER TABLE products ADD COLUMN videos TEXT NOT NULL DEFAULT '[]'");
+  if (!have.has('photo')) raw.exec('ALTER TABLE products ADD COLUMN photo TEXT');
   // Work that was in flight when the server stopped. Videos with a request_id are resumed instead.
   raw.exec(`UPDATE runs SET status='failed', error='Server restarted during this run.'
               WHERE status='running' AND id NOT IN (SELECT run_id FROM videos WHERE status='rendering' AND run_id IS NOT NULL);

@@ -26,6 +26,7 @@
   .pill.approved,.pill.ready,.pill.scale,.pill.done,.pill.picked,.pill.sent,.pill.scheduled { color:var(--green); } .pill.failed,.pill.cut,.pill.unknown,.pill.error { color:var(--red); }
   .pill.running,.pill.rendering,.pill.submitting,.pill.draft,.pill.sending { color:var(--amber-2); }
   details { margin-top:8px; } summary { cursor:pointer; color:var(--amber-2); padding:6px 0; } a { color:var(--amber-2); overflow-wrap:anywhere; }
+  .photo { width:110px; aspect-ratio:9/16; object-fit:cover; display:block; margin-top:10px; }
   video { width:220px; max-width:100%; aspect-ratio:9/16; background:#000; display:block; margin-top:10px; }
   .err { color:var(--red); } .scroll { overflow-x:auto; } table { width:100%; border-collapse:collapse; } td,th { text-align:left; padding:7px 10px 7px 0; border-bottom:1px solid var(--line); font-size:14px; }
   #toast { position:fixed; left:16px; right:16px; bottom:16px; max-width:520px; margin:auto; background:var(--panel-2); border:1px solid var(--amber); padding:12px 14px; z-index:5; }
@@ -43,8 +44,8 @@
     <p class="dim" id="status"></p>
 
     <h2>1. Research</h2>
-    <p class="dim">Grok searches the web and X for products gaining traction.</p>
-    <form class="row" id="fResearch"><input class="grow" name="focus" aria-label="Focus" placeholder="Focus, e.g. kitchen gadgets under $30"><button class="go">Find products</button></form>
+    <p class="dim">Grok searches the web and X. Links marked unconfirmed did not show up in its search results, so open them before trusting them.</p>
+    <form class="row" id="fResearch"><select name="mode" aria-label="What to look for"><option value="creators">Influencer best sellers</option><option value="rising">Early risers</option></select><input class="grow" name="focus" aria-label="Focus" placeholder="Focus, e.g. kitchen gadgets under $30"><button class="go">Find products</button></form>
     <details><summary>Add a product yourself</summary><form id="fProduct">
       <label>Product<input name="name" required maxlength="200"></label><label>What you know about it<textarea name="why"></textarea></label><div class="actions"><button>Add product</button></div></form></details>
     <div id="products"></div>
@@ -123,11 +124,16 @@
     draw('products', S.products, () => S.products.filter((p) => p.status !== 'rejected').map((p) => h('article', { className: 'card' },
       h('div', { className: 'row between' }, h('h3', null, p.name), pill(p.status)), h('p', { className: 'dim' }, `${p.category} · price: ${p.price}`), h('p', null, p.why), p.angle && h('p', null, 'Angle: ' + p.angle),
       p.sources.length ? h('ul', { className: 'dim' }, p.sources.map((s) => h('li', null, h('a', { href: s.url, target: '_blank', rel: 'noopener noreferrer' }, s.url), s.confirmed ? ' (found in search)' : ' (unconfirmed, check it)'))) : null,
+      p.videos.length ? h('details', { open: true }, h('summary', null, `Influencer videos: ${p.videos.filter((v) => v.confirmed).length} of ${p.videos.length} found in search`), h('ul', { className: 'dim' }, p.videos.map((v) => h('li', null, h('a', { href: v.url, target: '_blank', rel: 'noopener noreferrer' }, '@' + v.creator), v.confirmed ? ' (found in search)' : ' (unconfirmed, check it)')))) : null,
+      p.photo && h('img', { className: 'photo', src: '/media/' + p.photo, alt: 'Product photo for ' + p.name }),
+      h('label', null, (p.photo ? 'Replace product photo' : 'Add a photo of the real product (one you took or may use)') + '. Tall photos look best; wide ones get blurred bars.', h('input', { type: 'file', accept: 'image/*', onchange: (e) => e.target.files[0] && act(e.target, 'photo', async () => ({ product_id: p.id, image: await photo(e.target.files[0]) }), 'Photo saved') })),
       h('div', { className: 'row actions' }, p.status !== 'picked' && mark('Pick', 'products', p.id, 'picked', 'go'), mark('Drop', 'products', p.id, 'rejected')))));
     if (!S.products.length) $('products').replaceChildren(empty('No products yet.'));
-    draw('scripts', [S.scripts, S.spend.videoReserve], () => S.scripts.filter((s) => s.status !== 'rejected').map((s) => {
+    const hasPhoto = Object.fromEntries(S.products.map((p) => [p.id, !!p.photo]));
+    draw('scripts', [S.scripts, S.spend.videoReserve, hasPhoto], () => S.scripts.filter((s) => s.status !== 'rejected').map((s) => {
       const len = h('select', { ariaLabel: 'Video length in seconds' }, [5, 8, 10, 15].map((n) => h('option', { value: n, selected: n === 10 }, n + ' sec')));
       return h('article', { className: 'card' }, h('div', { className: 'row between' }, h('h3', null, s.title), pill(s.status)), h('p', { className: 'dim' }, name[s.product_id] || ''),
+        !hasPhoto[s.product_id] && h('p', { className: 'err' }, 'No product photo, so the video will show an invented product.'),
         h('p', null, 'Hook: ' + s.hook), h('p', null, 'Voiceover: ' + s.voiceover), h('p', null, 'Caption: ' + s.caption),
         s.claims.length ? h('div', null, h('p', { className: 'err' }, 'Check these claims:'), h('ul', null, s.claims.map((c) => h('li', null, c)))) : null,
         h('details', null, h('summary', null, 'Shots and video prompt'), h('ul', null, s.shots.map((x) => h('li', null, x))), h('p', { className: 'dim' }, s.reference_notes), h('p', null, s.video_prompt)),
@@ -163,6 +169,15 @@
     try { await refresh(); } catch (e) { toast(e.message); return; }
     if (S.publishing) try { channels = await api('channels'); render(); } catch (e) { toast(e.message); }
   }
+  // Fits the whole photo into a vertical frame over a blurred copy of itself, so nothing is cropped or stretched.
+  async function photo(file) {
+    const img = await createImageBitmap(file).catch(() => { throw new Error("This browser can't read that photo. Try a JPEG or PNG."); });
+    const c = h('canvas', { width: 720, height: 1280 }), x = c.getContext('2d');
+    const put = (k) => x.drawImage(img, (720 - img.width * k) / 2, (1280 - img.height * k) / 2, img.width * k, img.height * k);
+    x.filter = 'blur(40px)'; put(Math.max(720 / img.width, 1280 / img.height) * 1.15);
+    x.filter = 'none'; put(Math.min(720 / img.width, 1280 / img.height));
+    return c.toDataURL('image/jpeg', .9);
+  }
   async function frames(file) {
     if (!file) return [];
     const v = h('video', { muted: true, preload: 'auto', src: URL.createObjectURL(file) });
@@ -177,7 +192,7 @@
     } finally { URL.revokeObjectURL(v.src); }
   }
   const form = (id, path, body, ok, reset) => $(id).addEventListener('submit', async (e) => { e.preventDefault(); const f = e.target; if (await act(e.submitter || f.querySelector('button'), path(f), () => body(f), ok) && reset) reset(f); });
-  form('fResearch', () => 'research', (f) => ({ focus: f.elements.focus.value }), 'Research started. It can take a minute or two.');
+  form('fResearch', () => 'research', (f) => ({ focus: f.elements.focus.value, mode: f.mode.value }), 'Research started. It can take a minute or two.');
   form('fProduct', () => 'products', (f) => ({ name: f.elements.name.value, why: f.elements.why.value }), 'Product added', (f) => f.reset());
   form('fScript', () => 'scripts', async (f) => ({ product_id: +f.product.value, seconds: +f.seconds.value, notes: f.notes.value, frames: await frames(f.ref.files[0]) }), 'Writing the script');
   form('fMoney', () => 'ledger', (f) => ({ product_id: +f.product.value, kind: f.kind.value, amount: f.amount.value, date: f.date.value, note: f.note.value }), 'Logged', (f) => { f.amount.value = ''; f.note.value = ''; });

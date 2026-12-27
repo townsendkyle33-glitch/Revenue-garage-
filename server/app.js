@@ -21,10 +21,10 @@ async function readJson(req) {
   return v;
 }
 
-function sendVideo(req, res, file) {
+function sendMedia(req, res, file) {
   let size;
   try { size = fs.statSync(file).size; } catch { return send(res, 404, { error: 'Not found.' }); }
-  const headers = { 'content-type': 'video/mp4', 'accept-ranges': 'bytes', 'x-content-type-options': 'nosniff' };
+  const headers = { 'content-type': file.endsWith('.jpg') ? 'image/jpeg' : 'video/mp4', 'accept-ranges': 'bytes', 'x-content-type-options': 'nosniff' };
   const m = /^bytes=(\d+)-(\d*)$/.exec(req.headers.range || '');
   let start = 0, end = size - 1, status = 200;
   if (m) {
@@ -49,6 +49,7 @@ export function createApp({ cfg, bots, buffer }) {
     'GET /api/channels': async () => (buffer.enabled ? buffer.tiktokChannels() : []),
     'POST /api/research': bots.research,
     'POST /api/products': bots.addProduct,
+    'POST /api/photo': bots.savePhoto,
     'POST /api/scripts': bots.script,
     'POST /api/videos': bots.video,
     'POST /api/publish': bots.publish,
@@ -64,13 +65,13 @@ export function createApp({ cfg, bots, buffer }) {
       if (pathname === '/' && req.method === 'GET') {
         res.writeHead(200, {
           'content-type': 'text/html; charset=utf-8', 'x-content-type-options': 'nosniff', 'referrer-policy': 'no-referrer',
-          'content-security-policy': "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self'; media-src 'self' blob: https:; img-src data:; frame-ancestors 'none'; base-uri 'none'; form-action 'none'",
+          'content-security-policy': "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self'; media-src 'self' blob: https:; img-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'",
         });
         return res.end(PAGE);
       }
       // No login here, because Buffer has to download these. The 128-bit random name is the protection.
-      const media = /^\/media\/([a-f0-9]{32}\.mp4)$/.exec(pathname);
-      if (media && ['GET', 'HEAD'].includes(req.method)) return sendVideo(req, res, path.join(cfg.dataDir, 'media', media[1]));
+      const media = /^\/media\/([a-f0-9]{32}\.(?:mp4|jpg))$/.exec(pathname);
+      if (media && ['GET', 'HEAD'].includes(req.method)) return sendMedia(req, res, path.join(cfg.dataDir, 'media', media[1]));
 
       if (!crypto.timingSafeEqual(digest(req.headers.authorization || ''), want)) return send(res, 401, { error: 'Wrong password.' });
       const route = `${req.method} ${pathname}`;

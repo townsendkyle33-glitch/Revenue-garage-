@@ -62,9 +62,10 @@ export function createGrok({ key, textModel, videoModel, fetchFn = fetch }) {
       try { return { data: JSON.parse(text), cost, urls: retrievedUrls(d) }; }
       catch { throw new GrokError('Grok returned an answer that was not valid JSON.', { charged: true, cost }); }
     },
-    async startVideo({ prompt, seconds }) {
+    async startVideo({ prompt, seconds, image }) {
       const d = await call('POST', '/videos/generations', {
         model: videoModel, prompt, duration: seconds, aspect_ratio: '9:16', resolution: '720p',
+        ...(image ? { image: { url: image } } : {}),
       }, 60_000);
       if (!d.request_id) throw new GrokError('xAI accepted the video but gave no job id.', { charged: true });
       return d.request_id;

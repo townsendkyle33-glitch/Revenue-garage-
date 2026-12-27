@@ -165,3 +165,39 @@ test('HTTP: the API needs the password, and media serves ranges only for real fi
   const part = await fetch(`${base}/media/${f}`, { headers: { range: 'bytes=2-4' } });
   assert.equal(part.status, 206); assert.equal(await part.text(), '234');
 });
+
+test('influencer videos are confirmed only when search returned that exact video', async (t) => {
+  const g = await garage(t, { 'POST https://api.x.ai/v1/responses': () => answer(
+    { products: [{ name: 'Mat', category: '', price: '', why: '', angle: '', sources: [], videos: [
+      { url: 'https://www.tiktok.com/@wrong/video/1', creator: 'x' }, { url: 'https://www.tiktok.com/@b/video/2', creator: 'b' }, { url: 'javascript:1', creator: 'x' }] }] },
+    [{ type: 'web_search_call', action: { sources: [{ url: 'https://www.tiktok.com/@real/video/1?lang=en' }] } }]) });
+  g.bots.research({ mode: 'creators' }); await g.bots.idle();
+  assert.deepEqual(g.bots.state().products[0].videos, [
+    { url: 'https://www.tiktok.com/@real/video/1', creator: 'real', confirmed: true },
+    { url: 'https://www.tiktok.com/@b/video/2', creator: 'b', confirmed: false }]);
+  assert.throws(() => g.bots.research({ mode: 'nope' }), /Unknown research/);
+});
+
+test('a product photo is sent to both the script writer and the video renderer', async (t) => {
+  const g = await garage(t, {
+    'POST https://api.x.ai/v1/responses': () => answer(SCRIPT),
+    'POST https://api.x.ai/v1/videos/generations': () => reply({ error: 'stop here' }, 400),
+  });
+  const product_id = g.bots.addProduct({ name: 'Mug' }).id, image = 'data:image/jpeg;base64,/9j/AAAA';
+  assert.throws(() => g.bots.savePhoto({ product_id, image: 'data:image/png;base64,AAAA' }), /JPEG/);
+  const first = g.bots.savePhoto({ product_id, image }).photo;
+  g.bots.savePhoto({ product_id, image });
+  assert.ok(!fs.existsSync(path.join(g.dir, 'media', first)));
+  g.bots.script({ product_id }); await g.bots.idle();
+  assert.equal(g.calls[0].body.input[1].content[1].image_url, image);
+  g.bots.setStatus({ type: 'scripts', id: 1, status: 'approved' });
+  g.bots.video({ script_id: 1 }); await g.bots.idle();
+  assert.equal(g.calls[1].body.image.url, image);
+  assert.equal(g.bots.state().videos[0].status, 'failed');
+});
+
+test('opens a database made by the first release', (t) => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'garage-')); t.after(() => fs.rmSync(dir, { recursive: true }));
+  let db = openDb(dir); db.run('ALTER TABLE products DROP COLUMN videos'); db.run('ALTER TABLE products DROP COLUMN photo'); db.insert('products', { name: 'Old' }); db.close();
+  db = openDb(dir); assert.equal(db.get('SELECT videos FROM products').videos, '[]'); db.close();
+});

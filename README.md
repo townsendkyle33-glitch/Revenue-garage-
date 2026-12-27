@@ -33,9 +33,9 @@ A Node server with a password-protected control room. Grok is the engine; no pac
 
 | Bot | What it does | Waits for you? |
 | --- | --- | --- |
-| Research | Grok searches the web and X for trending products and saves its sources | No |
+| Research | Grok searches the web and X for products influencers already sell (or early risers), and saves its sources and video links. Links that weren't in its search results are marked unconfirmed | No |
 | Creative | Writes an original script, optionally from a reference video (six still frames, no sound) or transcript | No |
-| Video | Renders one vertical clip, 5 to 15 seconds | You approve the script and click Render |
+| Video | Renders one vertical clip, 5 to 15 seconds, starting from your photo of the real product if you added one | You approve the script and click Render |
 | Publishing | Sends the video to a TikTok account through Buffer, labeled AI-generated | You approve the video and click |
 | Revenue | Profit per product from money you log, plus Grok costs; calls scale, test or cut by fixed rules | You log the money |
 
