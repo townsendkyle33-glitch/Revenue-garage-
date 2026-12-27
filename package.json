@@ -1,0 +1,11 @@
+{
+  "name": "revenue-garage",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server/index.js",
+    "test": "node --test server/test/*.test.js"
+  }
+}

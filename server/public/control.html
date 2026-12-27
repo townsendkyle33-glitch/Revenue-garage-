@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revenue Garage: Bot control room</title>
+<style>
+  :root { color-scheme:dark; --bg:#0b0d0f; --panel:#16191d; --panel-2:#1d2126; --line:#2a2f36; --line-2:#3a4049; --text:#e9ebee; --dim:#9aa2ad; --amber:#e39a3b; --amber-2:#f6c47e; --green:#3ecf6e; --red:#ff7a7e;
+    --display:"Barlow Condensed","Arial Narrow",sans-serif; --mono:ui-monospace,Menlo,monospace; }
+  * { box-sizing:border-box; } [hidden] { display:none !important; }
+  body { margin:0; background:var(--bg); color:var(--text); font:15px/1.5 Inter,-apple-system,"Segoe UI",sans-serif; }
+  .wrap { max-width:920px; margin:0 auto; padding:20px 16px 80px; }
+  h1,h2 { font-family:var(--display); text-transform:uppercase; line-height:1.05; margin:0; } h1 { font-size:36px; } h1 span { color:var(--amber); }
+  h2 { font-size:24px; margin:32px 0 4px; } h3 { font-size:16px; margin:0; overflow-wrap:anywhere; } p { margin:6px 0; overflow-wrap:anywhere; }
+  .dim { color:var(--dim); font-size:13.5px; } .mono { font-family:var(--mono); font-variant-numeric:tabular-nums; }
+  .card { background:var(--panel); border:1px solid var(--line); padding:14px; margin-top:10px; }
+  .row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; } .between { justify-content:space-between; }
+  .actions { margin-top:10px; }
+  button,input,select,textarea { font:inherit; color:inherit; border-radius:0; }
+  button { background:transparent; border:1px solid var(--line-2); padding:9px 14px; min-height:42px; cursor:pointer; font-weight:600; }
+  button:hover { border-color:var(--amber); } button.go { background:var(--amber); border-color:var(--amber); color:#1b1206; } button:disabled { opacity:.5; cursor:default; }
+  input,select,textarea { background:var(--bg); border:1px solid var(--line-2); padding:9px 11px; font-size:16px; min-height:42px; max-width:100%; } textarea { width:100%; min-height:90px; resize:vertical; }
+  :focus-visible { outline:2px solid var(--amber-2); outline-offset:2px; } .grow { flex:1 1 200px; min-width:0; }
+  label { display:block; font-size:13px; color:var(--dim); margin-top:10px; } label > * { display:block; margin-top:4px; color:var(--text); }
+  .pill { font:11px var(--mono); text-transform:uppercase; border:1px solid currentColor; padding:2px 7px; color:var(--dim); white-space:nowrap; }
+  .pill.approved,.pill.ready,.pill.scale,.pill.done,.pill.picked,.pill.sent,.pill.scheduled { color:var(--green); } .pill.failed,.pill.cut,.pill.unknown,.pill.error { color:var(--red); }
+  .pill.running,.pill.rendering,.pill.submitting,.pill.draft,.pill.sending { color:var(--amber-2); }
+  details { margin-top:8px; } summary { cursor:pointer; color:var(--amber-2); padding:6px 0; } a { color:var(--amber-2); overflow-wrap:anywhere; }
+  video { width:220px; max-width:100%; aspect-ratio:9/16; background:#000; display:block; margin-top:10px; }
+  .err { color:var(--red); } .scroll { overflow-x:auto; } table { width:100%; border-collapse:collapse; } td,th { text-align:left; padding:7px 10px 7px 0; border-bottom:1px solid var(--line); font-size:14px; }
+  #toast { position:fixed; left:16px; right:16px; bottom:16px; max-width:520px; margin:auto; background:var(--panel-2); border:1px solid var(--amber); padding:12px 14px; z-index:5; }
+  ul { margin:4px 0; padding-left:20px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Bot <span>control room</span></h1>
+  <form id="login" class="card" hidden>
+    <label>Password (your ADMIN_TOKEN)<input id="token" type="password" autocomplete="current-password" required></label>
+    <div class="actions"><button class="go">Open</button></div>
+  </form>
+  <main id="main" hidden>
+    <p class="dim" id="status"></p>
+
+    <h2>1. Research</h2>
+    <p class="dim">Grok searches the web and X for products gaining traction.</p>
+    <form class="row" id="fResearch"><input class="grow" name="focus" aria-label="Focus" placeholder="Focus, e.g. kitchen gadgets under $30"><button class="go">Find products</button></form>
+    <details><summary>Add a product yourself</summary><form id="fProduct">
+      <label>Product<input name="name" required maxlength="200"></label><label>What you know about it<textarea name="why"></textarea></label><div class="actions"><button>Add product</button></div></form></details>
+    <div id="products"></div>
+
+    <h2>2. Creative</h2>
+    <p class="dim">Turns a product into an original script. Check the claims before you approve.</p>
+    <form class="card" id="fScript">
+      <label>Product<select name="product" required></select></label>
+      <label>Length<select name="seconds"><option>5</option><option>8</option><option selected>10</option><option>15</option></select></label>
+      <label>Reference video (optional). Six still frames are sent to Grok, without the sound.<input type="file" name="ref" accept="video/*"></label>
+      <label>Reference transcript or notes (optional)<textarea name="notes"></textarea></label>
+      <div class="actions"><button class="go">Write script</button></div>
+    </form>
+    <div id="scripts"></div>
+
+    <h2>3. Video</h2>
+    <p class="dim">Approved scripts render here as one vertical clip of up to 15 seconds.</p>
+    <div id="videos"></div>
+
+    <h2>4. Publishing</h2>
+    <p class="dim">Sends approved videos to your TikTok accounts through Buffer, labeled as AI-generated.</p>
+    <div id="channels"></div><div id="posts"></div>
+
+    <h2>5. Revenue</h2>
+    <p class="dim" id="rules"></p>
+    <div class="scroll" id="report"></div>
+    <form class="card" id="fMoney"><div class="row">
+      <select name="product" aria-label="Product" class="grow" required></select><select name="kind" aria-label="Type"><option value="revenue">Cash in</option><option value="cost">Cost</option></select>
+      <input name="amount" aria-label="Amount in dollars" type="number" min="0.01" step="0.01" placeholder="Amount $" required><input name="date" aria-label="Date" type="date" required>
+      <input name="note" aria-label="Note" placeholder="Note" class="grow"><button class="go">Log it</button></div></form>
+    <div class="scroll" id="ledger"></div>
+
+    <h2>Bot instructions</h2>
+    <p class="dim">Paste the instructions from your bots in the Grok app here to move them over.</p>
+    <form class="card" id="fPrompts"><label>Research Bot<textarea name="research" maxlength="12000"></textarea></label><label>Creative Bot<textarea name="creative" maxlength="12000"></textarea></label>
+      <div class="actions"><button class="go">Save instructions</button></div></form>
+
+    <h2>Recent runs</h2><div class="scroll" id="runs"></div>
+  </main>
+</div>
+<div id="toast" role="status" hidden></div>
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const h = (tag, props, ...kids) => { const e = Object.assign(document.createElement(tag), props || {}); e.append(...kids.flat().filter((k) => k != null && k !== false)); return e; };
+  const usd = (n) => (n < 0 ? '-$' : '$') + Math.abs(n).toFixed(2);
+  const pill = (s) => h('span', { className: 'pill ' + s }, s);
+  const when = (s) => new Date(s).toLocaleString([], { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
+  let token = sessionStorage.getItem('rg-token') || '', S, channels = null, last = {}, timer, toastTimer;
+
+  function toast(m) { $('toast').textContent = m; $('toast').hidden = false; clearTimeout(toastTimer); toastTimer = setTimeout(() => { $('toast').hidden = true; }, 6000); }
+  async function api(path, body) {
+    const r = await fetch('/api/' + path, { method: body ? 'POST' : 'GET', headers: { authorization: 'Bearer ' + token, ...(body && { 'content-type': 'application/json' }) }, body: body && JSON.stringify(body) });
+    const d = await r.json();
+    if (r.status === 401) { token = ''; sessionStorage.removeItem('rg-token'); $('main').hidden = true; $('login').hidden = false; }
+    if (!r.ok) throw new Error(d.error);
+    return d;
+  }
+  async function act(btn, path, body, ok) {
+    btn.disabled = true;
+    try { const d = await api(path, typeof body === 'function' ? await body() : body); toast(ok); await refresh(); return d; }
+    catch (e) { toast(e.message); } finally { btn.disabled = false; }
+  }
+  const button = (text, path, body, ok, cls) => h('button', { type: 'button', className: cls || '', onclick: (e) => act(e.currentTarget, path, body, ok) }, text);
+  const mark = (text, type, id, status, cls) => button(text, 'status', { type, id, status }, 'Saved', cls);
+
+  // Redraw a section only when its data changed, so open menus, typing and playing videos survive refreshes.
+  function draw(id, data, make) { const k = JSON.stringify(data); if (last[id] === k) return; last[id] = k; $(id).replaceChildren(...[make()].flat()); }
+  const empty = (t) => h('p', { className: 'dim' }, t);
+  const table = (heads, rows) => h('table', null, h('thead', null, h('tr', null, heads.map((x) => h('th', { scope: 'col' }, x)))), h('tbody', null, rows.map((r) => h('tr', null, r.map((c) => h('td', null, c))))));
+
+  function render() {
+    const name = Object.fromEntries(S.products.map((p) => [p.id, p.name])), script = Object.fromEntries(S.scripts.map((s) => [s.id, s]));
+    const busy = S.runs.filter((r) => r.status === 'running').map((r) => r.bot);
+    $('status').textContent = `Today's Grok spend: ${usd(S.spend.today)} of ${usd(S.spend.cap)}. Autopilot ${S.autopilot ? 'on' : 'off'}. ${busy.length ? 'Working: ' + busy.join(', ') + '.' : 'Bots idle.'}`;
+    draw('products', S.products, () => S.products.filter((p) => p.status !== 'rejected').map((p) => h('article', { className: 'card' },
+      h('div', { className: 'row between' }, h('h3', null, p.name), pill(p.status)), h('p', { className: 'dim' }, `${p.category} · price: ${p.price}`), h('p', null, p.why), p.angle && h('p', null, 'Angle: ' + p.angle),
+      p.sources.length ? h('ul', { className: 'dim' }, p.sources.map((s) => h('li', null, h('a', { href: s.url, target: '_blank', rel: 'noopener noreferrer' }, s.url), s.confirmed ? ' (found in search)' : ' (unconfirmed, check it)'))) : null,
+      h('div', { className: 'row actions' }, p.status !== 'picked' && mark('Pick', 'products', p.id, 'picked', 'go'), mark('Drop', 'products', p.id, 'rejected')))));
+    if (!S.products.length) $('products').replaceChildren(empty('No products yet.'));
+    draw('scripts', [S.scripts, S.spend.videoReserve], () => S.scripts.filter((s) => s.status !== 'rejected').map((s) => {
+      const len = h('select', { ariaLabel: 'Video length in seconds' }, [5, 8, 10, 15].map((n) => h('option', { value: n, selected: n === 10 }, n + ' sec')));
+      return h('article', { className: 'card' }, h('div', { className: 'row between' }, h('h3', null, s.title), pill(s.status)), h('p', { className: 'dim' }, name[s.product_id] || ''),
+        h('p', null, 'Hook: ' + s.hook), h('p', null, 'Voiceover: ' + s.voiceover), h('p', null, 'Caption: ' + s.caption),
+        s.claims.length ? h('div', null, h('p', { className: 'err' }, 'Check these claims:'), h('ul', null, s.claims.map((c) => h('li', null, c)))) : null,
+        h('details', null, h('summary', null, 'Shots and video prompt'), h('ul', null, s.shots.map((x) => h('li', null, x))), h('p', { className: 'dim' }, s.reference_notes), h('p', null, s.video_prompt)),
+        h('div', { className: 'row actions' }, s.status === 'draft' ? mark('Approve script', 'scripts', s.id, 'approved', 'go') : [len, button(`Render video (sets aside ${usd(S.spend.videoReserve)})`, 'videos', () => ({ script_id: s.id, seconds: +len.value }), 'Rendering started', 'go')], mark('Drop', 'scripts', s.id, 'rejected')));
+    }));
+    if (!S.scripts.length) $('scripts').replaceChildren(empty('No scripts yet.'));
+    draw('videos', [S.videos, channels, S.publishing], () => S.videos.length ? S.videos.filter((v) => v.status !== 'rejected').map((v) => {
+      const src = v.file ? '/media/' + v.file : v.remote_url;
+      const ch = h('select', { ariaLabel: 'TikTok account' }, (channels || []).filter((c) => c.connected).map((c) => h('option', { value: c.id }, c.name)));
+      const promo = h('select', { ariaLabel: 'What it promotes' }, h('option', { value: '' }, 'What does it promote?'), h('option', { value: 'own' }, 'My own business'), h('option', { value: 'other' }, 'Another brand (paid or commission)'), h('option', { value: 'none' }, 'Nothing'));
+      const post = (mode) => () => ({ video_id: v.id, channel_id: ch.value, mode, promotes: promo.value });
+      return h('article', { className: 'card' }, h('div', { className: 'row between' }, h('h3', null, script[v.script_id]?.title || 'Video ' + v.id), pill(v.status)), v.error && h('p', { className: 'err' }, v.error),
+        src && h('video', { src, controls: true, playsInline: true, preload: 'metadata' }),
+        v.status === 'ready' && h('div', { className: 'row actions' }, mark('Approve video', 'videos', v.id, 'approved', 'go'), mark('Drop', 'videos', v.id, 'rejected')),
+        v.status === 'approved' && (S.publishing ? h('div', { className: 'row actions' }, ch, promo, button('Save as Buffer draft', 'publish', post('draft'), 'Draft saved in Buffer', 'go'), button('Add to posting queue', 'publish', post('queue'), 'Queued in Buffer')) : h('p', { className: 'dim' }, 'Publishing is off until BUFFER_API_KEY is set.')));
+    }) : [empty('No videos yet.')]);
+    draw('channels', [channels, S.publishing], () => empty(!S.publishing ? 'Publishing is off until BUFFER_API_KEY is set.' : channels ? `${channels.length} TikTok accounts in Buffer: ${channels.map((c) => c.name + (c.connected ? '' : ' (disconnected)')).join(', ')}` : 'Accounts not loaded.'));
+    draw('posts', S.posts, () => S.posts.map((p) => h('div', { className: 'card' }, h('div', { className: 'row between' }, h('span', null, `Video ${p.video_id} to ${p.channel_name}, ${when(p.created_at)}`), pill(p.status)), p.error && h('p', { className: 'err' }, p.error))));
+    $('rules').textContent = `Scale: at least ${usd(S.rules.scaleMinRevenue)} in and ${S.rules.scaleMinReturn}x its costs. Cut: at least ${usd(S.rules.cutMinCost)} spent and losing money. Otherwise keep testing. Only money you log counts.`;
+    draw('report', S.report, () => S.report.length ? table(['Product', 'Cash in', 'Costs', 'Grok', 'Profit', 'Call'], S.report.map((r) => [r.name, usd(r.revenue), usd(r.cost), usd(r.ai_cost), usd(r.profit), pill(r.verdict)])) : empty('Nothing to report yet.'));
+    draw('ledger', S.ledger, () => S.ledger.length ? table(['Date', 'Product', 'Amount', 'Note', ''], S.ledger.map((l) => [l.date, name[l.product_id] || '', (l.kind === 'cost' ? '-' : '+') + usd(l.cents / 100), l.note || '', h('button', { type: 'button', onclick: (e) => confirm('Delete this entry?') && act(e.currentTarget, 'ledger/delete', { id: l.id }, 'Deleted') }, 'Delete')])) : []);
+    draw('runs', S.runs, () => S.runs.length ? table(['When', 'Bot', 'Status', 'Cost', 'Problem'], S.runs.map((r) => [when(r.created_at), r.bot, pill(r.status), usd(r.cost) + (r.estimated ? ' set aside' : ''), r.error || ''])) : empty('No runs yet.'));
+    const opts = S.products.filter((p) => p.status !== 'rejected').map((p) => [p.id, p.name]);
+    if (last.opts !== JSON.stringify(opts)) { last.opts = JSON.stringify(opts); for (const f of ['fScript', 'fMoney']) { const s = $(f).product, v = s.value; s.replaceChildren(h('option', { value: '' }, 'Choose a product'), ...opts.map(([id, n]) => h('option', { value: id }, n))); s.value = v; if (!s.value) s.value = ''; } }
+    if (!last.prompts) { last.prompts = 1; for (const b in S.prompts) $('fPrompts')[b].value = S.prompts[b]; }
+  }
+  async function refresh() {
+    clearTimeout(timer);
+    try { S = await api('state'); $('login').hidden = true; $('main').hidden = false; render(); }
+    finally { if (token) timer = setTimeout(() => refresh().catch(() => { $('status').textContent = "Can't reach the server. Retrying."; }), S?.runs.some((r) => r.status === 'running') ? 3000 : 20000); }
+  }
+  async function open() {
+    try { await refresh(); } catch (e) { toast(e.message); return; }
+    if (S.publishing) try { channels = await api('channels'); render(); } catch (e) { toast(e.message); }
+  }
+  async function frames(file) {
+    if (!file) return [];
+    const v = h('video', { muted: true, preload: 'auto', src: URL.createObjectURL(file) });
+    const wait = (ev) => new Promise((ok, no) => { v.addEventListener(ev, ok, { once: true }); v.addEventListener('error', () => no(new Error("This browser can't read that video.")), { once: true }); });
+    try {
+      await wait('loadeddata');
+      if (!Number.isFinite(v.duration)) throw new Error("This browser can't read that video's length.");
+      const c = h('canvas'), k = Math.min(1, 720 / Math.max(v.videoWidth, v.videoHeight)); c.width = v.videoWidth * k; c.height = v.videoHeight * k;
+      const out = [];
+      for (let i = 0; i < 6; i++) { const w = wait('seeked'); v.currentTime = v.duration * (i + .5) / 6; await w; c.getContext('2d').drawImage(v, 0, 0, c.width, c.height); out.push(c.toDataURL('image/jpeg', .75)); }
+      return out;
+    } finally { URL.revokeObjectURL(v.src); }
+  }
+  const form = (id, path, body, ok, reset) => $(id).addEventListener('submit', async (e) => { e.preventDefault(); const f = e.target; if (await act(e.submitter || f.querySelector('button'), path(f), () => body(f), ok) && reset) reset(f); });
+  form('fResearch', () => 'research', (f) => ({ focus: f.elements.focus.value }), 'Research started. It can take a minute or two.');
+  form('fProduct', () => 'products', (f) => ({ name: f.elements.name.value, why: f.elements.why.value }), 'Product added', (f) => f.reset());
+  form('fScript', () => 'scripts', async (f) => ({ product_id: +f.product.value, seconds: +f.seconds.value, notes: f.notes.value, frames: await frames(f.ref.files[0]) }), 'Writing the script');
+  form('fMoney', () => 'ledger', (f) => ({ product_id: +f.product.value, kind: f.kind.value, amount: f.amount.value, date: f.date.value, note: f.note.value }), 'Logged', (f) => { f.amount.value = ''; f.note.value = ''; });
+  $('fPrompts').addEventListener('submit', async (e) => { e.preventDefault(); for (const bot of ['research', 'creative']) if (!await act(e.submitter, 'prompts', { bot, text: e.target[bot].value }, 'Instructions saved')) return; });
+  $('login').addEventListener('submit', (e) => { e.preventDefault(); token = $('token').value.trim(); sessionStorage.setItem('rg-token', token); $('token').value = ''; open(); });
+  const d = new Date(); $('fMoney').date.value = new Date(d - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+  if (token) open(); else $('login').hidden = false;
+})();
+</script>
+</body>
+</html>
