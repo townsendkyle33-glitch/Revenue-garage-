@@ -1,5 +1,302 @@
 [
  {
+  "clip": 1104,
+  "hook": "neekduce2 in GTA 6 \ud83d\ude2d",
+  "category": "streamer",
+  "score": 0.0,
+  "length_sec": 25.0,
+  "why": "vod cut, vod:2969654782, t:11656",
+  "status": "rejected"
+ },
+ {
+  "clip": 1103,
+  "hook": "neekduce2 in GTA 6 \ud83d\ude2d",
+  "category": "streamer",
+  "score": 0.0,
+  "length_sec": 25.0,
+  "why": "vod cut, vod:2969654782, t:10998",
+  "status": "rejected"
+ },
+ {
+  "clip": 1102,
+  "hook": "neekduce2 in GTA 6 \ud83d\ude2d",
+  "category": "streamer",
+  "score": 0.0,
+  "length_sec": 25.0,
+  "why": "vod cut, vod:2969654782, t:7329",
+  "status": "rejected"
+ },
+ {
+  "clip": 1101,
+  "hook": "neekduce2 in GTA 6 \ud83d\ude2d",
+  "category": "streamer",
+  "score": 0.0,
+  "length_sec": 25.0,
+  "why": "vod cut, vod:2969654782, t:5963",
+  "status": "rejected"
+ },
+ {
+  "clip": 1100,
+  "hook": "neekduce2 in GTA 6 \ud83d\ude2d",
+  "category": "streamer",
+  "score": 0.0,
+  "length_sec": 25.0,
+  "why": "vod cut, vod:2969654782, t:4646",
+  "status": "rejected"
+ },
+ {
+  "clip": 1099,
+  "hook": "neekduce2 in GTA 6 \ud83d\ude2d",
+  "category": "streamer",
+  "score": 0.0,
+  "length_sec": 25.0,
+  "why": "vod cut, vod:2969654782, t:683",
+  "status": "rejected"
+ },
+ {
+  "clip": 1098,
+  "hook": "We don't have to take our clothes off",
+  "category": "streamer",
+  "score": 1531.0,
+  "length_sec": 60.0,
+  "why": "twitch top clip, views:1531, topic:any",
+  "status": "rejected"
+ },
+ {
+  "clip": 1097,
+  "hook": "Chlo\u00e9..... Kiss, OK, now fu@K off",
+  "category": "streamer",
+  "score": 1546.0,
+  "length_sec": 60.0,
+  "why": "twitch top clip, views:1546, topic:any",
+  "status": "rejected"
+ },
+ {
+  "clip": 1096,
+  "hook": "0/4 Relationship, Yeah Sure",
+  "category": "streamer",
+  "score": 1549.0,
+  "length_sec": 53.0,
+  "why": "twitch top clip, views:1549, topic:any",
+  "status": "rejected"
+ },
+ {
+  "clip": 1095,
+  "hook": "sorry",
+  "category": "streamer",
+  "score": 1565.0,
+  "length_sec": 38.0,
+  "why": "twitch top clip, views:1565, topic:any",
+  "status": "rejected"
+ },
+ {
+  "clip": 1094,
+  "hook": "Dexter",
+  "category": "streamer",
+  "score": 1610.0,
+  "length_sec": 56.0,
+  "why": "twitch top clip, views:1610, topic:any",
+  "status": "rejected"
+ },
+ {
+  "clip": 1093,
+  "hook": "Outfit xmas check",
+  "category": "streamer",
+  "score": 1637.0,
+  "length_sec": 22.0,
+  "why": "twitch top clip, views:1637, topic:any",
+  "status": "rejected"
+ },
+ {
+  "clip": 1092,
+  "hook": "the seagull incident",
+  "category": "streamer",
+  "score": 1646.0,
+  "length_sec": 60.0,
+  "why": "twitch top clip, views:1646, topic:any",
+  "status": "rejected"
+ },
+ {
+  "clip": 1091,
+  "hook": "TeaWithMandy found where the cops hang out when they're not chasing you \ud83d\udc6e\ud83d\ude2d",
+  "category": "streamer",
+  "score": 1653.0,
+  "length_sec": 30.0,
+  "why": "twitch top clip, views:1653, topic:any",
+  "status": "scheduled"
+ },
+ {
+  "clip": 1090,
+  "hook": "HE\u2019S BACK!",
+  "category": "streamer",
+  "score": 1663.0,
+  "length_sec": 14.0,
+  "why": "twitch top clip, views:1663, topic:any",
+  "status": "rejected"
+ },
+ {
+  "clip": 1089,
+  "hook": "wtf \ud83d\ude06\ud83d\ude06\ud83d\ude06",
+  "category": "streamer",
+  "score": 1697.0,
+  "length_sec": 30.0,
+  "why": "twitch top clip, views:1697, topic:any",
+  "status": "rejected"
+ },
+ {
+  "clip": 1088,
+  "hook": "amazing start for GTA 6",
+  "category": "streamer",
+  "score": 1712.0,
+  "length_sec": 27.0,
+  "why": "twitch top clip, views:1712, topic:any",
+  "status": "rejected"
+ },
+ {
+  "clip": 1087,
+  "hook": "parkenharbor: 'why the f*** were you standing there, Lucia?' \ud83d\udc80",
+  "category": "streamer",
+  "score": 1783.0,
+  "length_sec": 34.0,
+  "why": "twitch top clip, views:1783, topic:any",
+  "status": "scheduled"
+ },
+ {
+  "clip": 1086,
+  "hook": "WhatifJulia found a beached whale in GTA 6\u2026 then it EXPLODED \ud83d\udc0b\ud83d\udc80",
+  "category": "streamer",
+  "score": 1788.0,
+  "length_sec": 30.0,
+  "why": "twitch top clip, views:1788, topic:any",
+  "status": "scheduled"
+ },
+ {
+  "clip": 1085,
+  "hook": "Chat-Reaktion",
+  "category": "streamer",
+  "score": 1803.0,
+  "length_sec": 45.0,
+  "why": "twitch top clip, views:1803, topic:any",
+  "status": "rejected"
+ },
+ {
+  "clip": 1084,
+  "hook": "Welcome to Leonida little guy",
+  "category": "streamer",
+  "score": 1855.0,
+  "length_sec": 29.0,
+  "why": "twitch top clip, views:1855, topic:any",
+  "status": "rejected"
+ },
+ {
+  "clip": 1083,
+  "hook": "Acie: 'Papa Audacity is DOWN' \ud83d\ude2d",
+  "category": "streamer",
+  "score": 2025.0,
+  "length_sec": 60.0,
+  "why": "twitch top clip, views:2025, topic:any",
+  "status": "scheduled"
+ },
+ {
+  "clip": 1082,
+  "hook": "just a normal interaction",
+  "category": "streamer",
+  "score": 2050.0,
+  "length_sec": 54.0,
+  "why": "twitch top clip, views:2050, topic:any",
+  "status": "rejected"
+ },
+ {
+  "clip": 1081,
+  "hook": "i'll have your head",
+  "category": "streamer",
+  "score": 2335.0,
+  "length_sec": 15.0,
+  "why": "twitch top clip, views:2335, topic:any",
+  "status": "rejected"
+ },
+ {
+  "clip": 1080,
+  "hook": "That was interesting",
+  "category": "streamer",
+  "score": 2421.0,
+  "length_sec": 60.0,
+  "why": "twitch top clip, views:2421, topic:any",
+  "status": "rejected"
+ },
+ {
+  "clip": 1079,
+  "hook": "NickEh30 took a selfie in the waves\u2026 'Lucia, CHILL' \ud83d\ude2d",
+  "category": "streamer",
+  "score": 2485.0,
+  "length_sec": 60.0,
+  "why": "twitch top clip, views:2485, topic:any",
+  "status": "scheduled"
+ },
+ {
+  "clip": 1078,
+  "hook": "Massive jiggle physics",
+  "category": "streamer",
+  "score": 3174.0,
+  "length_sec": 40.0,
+  "why": "twitch top clip, views:3174, topic:any",
+  "status": "rejected"
+ },
+ {
+  "clip": 1077,
+  "hook": "Speed on a mobility scooter vs the cops\u2026 'get off me!' \ud83d\ude2d",
+  "category": "streamer",
+  "score": 697.0,
+  "length_sec": 32.0,
+  "why": "twitch top clip, views:697, topic:any",
+  "status": "scheduled"
+ },
+ {
+  "clip": 1076,
+  "hook": "julien jumped out of a helicopter\u2026 'parachute for what?' \ud83d\udc80",
+  "category": "streamer",
+  "score": 351.0,
+  "length_sec": 18.0,
+  "why": "twitch top clip, views:351, topic:side",
+  "status": "scheduled"
+ },
+ {
+  "clip": 1075,
+  "hook": "BruceDropEmOff: 'HOLY F***ING SH*T!' \ud83d\udc80",
+  "category": "streamer",
+  "score": 353.0,
+  "length_sec": 19.0,
+  "why": "twitch top clip, views:353, topic:side",
+  "status": "scheduled"
+ },
+ {
+  "clip": 1074,
+  "hook": "bike glitch",
+  "category": "streamer",
+  "score": 415.0,
+  "length_sec": 30.0,
+  "why": "twitch top clip, views:415, topic:side",
+  "status": "rejected"
+ },
+ {
+  "clip": 1073,
+  "hook": "Why is Lucia outside?",
+  "category": "streamer",
+  "score": 641.0,
+  "length_sec": 35.0,
+  "why": "twitch top clip, views:641, topic:side",
+  "status": "rejected"
+ },
+ {
+  "clip": 1072,
+  "hook": "GTA VI - Side Quests, Easter Eggs, and SWEET HEIST Strats! |  !Merch | https://sheriffeli-shop.fourthwall.com/",
+  "category": "streamer",
+  "score": 208.0,
+  "length_sec": 30.0,
+  "why": "twitch top clip, views:208, topic:robbery",
+  "status": "rejected"
+ },
+ {
   "clip": 1071,
   "hook": "Brian's A$$",
   "category": "streamer",
@@ -150,303 +447,6 @@
   "score": 2149.0,
   "length_sec": 42.0,
   "why": "twitch top clip, views:2149, topic:any",
-  "status": "rejected"
- },
- {
-  "clip": 1054,
-  "hook": "yooooo",
-  "category": "streamer",
-  "score": 2226.0,
-  "length_sec": 30.0,
-  "why": "twitch top clip, views:2226, topic:any",
-  "status": "rejected"
- },
- {
-  "clip": 1053,
-  "hook": "\ud83d\ude16STUPID TIME WITH PINGK CAT\ud83d\ude16COZY SUNDAY CRIMINAL ACTIVITY\ud83d\ude16 !merch !supps !nyanpc",
-  "category": "streamer",
-  "score": 2301.0,
-  "length_sec": 30.0,
-  "why": "twitch top clip, views:2301, topic:any",
-  "status": "rejected"
- },
- {
-  "clip": 1052,
-  "hook": "Stormfall33: 'Jason\u2026 you okay?' \ud83d\udc80",
-  "category": "streamer",
-  "score": 2473.0,
-  "length_sec": 23.0,
-  "why": "twitch top clip, views:2473, topic:any",
-  "status": "scheduled"
- },
- {
-  "clip": 1051,
-  "hook": "Sweet_Anita: 'did Lucia just eat SH*T?' \ud83d\ude2d",
-  "category": "streamer",
-  "score": 2561.0,
-  "length_sec": 36.0,
-  "why": "twitch top clip, views:2561, topic:any",
-  "status": "scheduled"
- },
- {
-  "clip": 1050,
-  "hook": "GTA 6 ENDING STREAMING BY ISHOWSPEED",
-  "category": "streamer",
-  "score": 701.0,
-  "length_sec": 30.0,
-  "why": "twitch top clip, views:701, topic:any",
-  "status": "rejected"
- },
- {
-  "clip": 1049,
-  "hook": "goin' huntin'",
-  "category": "streamer",
-  "score": 382.0,
-  "length_sec": 59.0,
-  "why": "twitch top clip, views:382, topic:side",
-  "status": "rejected"
- },
- {
-  "clip": 1048,
-  "hook": "SUPER SECRET STREAM SHHHHHHHHH",
-  "category": "streamer",
-  "score": 392.0,
-  "length_sec": 45.0,
-  "why": "twitch top clip, views:392, topic:side",
-  "status": "rejected"
- },
- {
-  "clip": 1047,
-  "hook": "proper horror story youtuber",
-  "category": "streamer",
-  "score": 396.0,
-  "length_sec": 38.0,
-  "why": "twitch top clip, views:396, topic:side",
-  "status": "rejected"
- },
- {
-  "clip": 1046,
-  "hook": "xara found the sliding NPC glitch in GTA 6 \ud83d\ude2d",
-  "category": "streamer",
-  "score": 892.0,
-  "length_sec": 29.0,
-  "why": "twitch top clip, views:892, topic:side",
-  "status": "scheduled"
- },
- {
-  "clip": 1045,
-  "hook": "JazzyGuns robbed a random man in broad daylight \ud83d\udcb0\ud83d\ude2d",
-  "category": "streamer",
-  "score": 263.0,
-  "length_sec": 60.0,
-  "why": "twitch top clip, views:263, topic:robbery",
-  "status": "scheduled"
- },
- {
-  "clip": 1044,
-  "hook": "neekduce2 in GTA 6 \ud83d\ude2d",
-  "category": "streamer",
-  "score": 0.0,
-  "length_sec": 25.0,
-  "why": "vod cut, vod:2967976140, t:12013",
-  "status": "rejected"
- },
- {
-  "clip": 1043,
-  "hook": "Santa NEEKDUCE 'literally slapped the f*** out of him' \ud83c\udf85\ud83d\udc80",
-  "category": "streamer",
-  "score": 0.0,
-  "length_sec": 25.0,
-  "why": "vod cut, vod:2967976140, t:11735",
-  "status": "scheduled"
- },
- {
-  "clip": 1042,
-  "hook": "neekduce2 in GTA 6 \ud83d\ude2d",
-  "category": "streamer",
-  "score": 0.0,
-  "length_sec": 25.0,
-  "why": "vod cut, vod:2967976140, t:10624",
-  "status": "rejected"
- },
- {
-  "clip": 1041,
-  "hook": "neekduce2 in GTA 6 \ud83d\ude2d",
-  "category": "streamer",
-  "score": 0.0,
-  "length_sec": 25.0,
-  "why": "vod cut, vod:2967976140, t:9346",
-  "status": "rejected"
- },
- {
-  "clip": 1040,
-  "hook": "neekduce2 in GTA 6 \ud83d\ude2d",
-  "category": "streamer",
-  "score": 0.0,
-  "length_sec": 25.0,
-  "why": "vod cut, vod:2967976140, t:9083",
-  "status": "rejected"
- },
- {
-  "clip": 1039,
-  "hook": "neekduce2 in GTA 6 \ud83d\ude2d",
-  "category": "streamer",
-  "score": 0.0,
-  "length_sec": 25.0,
-  "why": "vod cut, vod:2967976140, t:343",
-  "status": "rejected"
- },
- {
-  "clip": 1038,
-  "hook": "Wasted",
-  "category": "streamer",
-  "score": 1920.0,
-  "length_sec": 38.0,
-  "why": "twitch top clip, views:1920, topic:any",
-  "status": "rejected"
- },
- {
-  "clip": 1037,
-  "hook": "Commercial, first try",
-  "category": "streamer",
-  "score": 2023.0,
-  "length_sec": 41.0,
-  "why": "twitch top clip, views:2023, topic:any",
-  "status": "rejected"
- },
- {
-  "clip": 1036,
-  "hook": "throwing a cock",
-  "category": "streamer",
-  "score": 2048.0,
-  "length_sec": 52.0,
-  "why": "twitch top clip, views:2048, topic:any",
-  "status": "rejected"
- },
- {
-  "clip": 1035,
-  "hook": "jason gets jealous of dog",
-  "category": "streamer",
-  "score": 2092.0,
-  "length_sec": 30.0,
-  "why": "twitch top clip, views:2092, topic:any",
-  "status": "rejected"
- },
- {
-  "clip": 1034,
-  "hook": "8.5 hot beef",
-  "category": "streamer",
-  "score": 2093.0,
-  "length_sec": 30.0,
-  "why": "twitch top clip, views:2093, topic:any",
-  "status": "rejected"
- },
- {
-  "clip": 1033,
-  "hook": "Aryssa got jumpscared by the creepiest guy in GTA 6 \ud83d\ude2d",
-  "category": "streamer",
-  "score": 2218.0,
-  "length_sec": 16.0,
-  "why": "twitch top clip, views:2218, topic:any",
-  "status": "scheduled"
- },
- {
-  "clip": 1032,
-  "hook": "lol",
-  "category": "streamer",
-  "score": 2250.0,
-  "length_sec": 30.0,
-  "why": "twitch top clip, views:2250, topic:any",
-  "status": "rejected"
- },
- {
-  "clip": 1031,
-  "hook": "Samwitch forgot everyone in the country has guns \ud83d\ude2d",
-  "category": "streamer",
-  "score": 2261.0,
-  "length_sec": 30.0,
-  "why": "twitch top clip, views:2261, topic:any",
-  "status": "scheduled"
- },
- {
-  "clip": 1030,
-  "hook": "BobbyPoff: 'I just ate an EMPANADA!' \ud83d\ude2d",
-  "category": "streamer",
-  "score": 2267.0,
-  "length_sec": 25.0,
-  "why": "twitch top clip, views:2267, topic:any",
-  "status": "scheduled"
- },
- {
-  "clip": 1029,
-  "hook": "DAY 9 CH #3 GTA VI [PS5 Pro]",
-  "category": "streamer",
-  "score": 2334.0,
-  "length_sec": 30.0,
-  "why": "twitch top clip, views:2334, topic:any",
-  "status": "rejected"
- },
- {
-  "clip": 1028,
-  "hook": "Frame Perfect Mandy Square Press",
-  "category": "streamer",
-  "score": 2342.0,
-  "length_sec": 21.0,
-  "why": "twitch top clip, views:2342, topic:any",
-  "status": "rejected"
- },
- {
-  "clip": 1027,
-  "hook": "Elina got pulled over for drunk driving\u2026 'another Tuesday' \ud83d\ude2d",
-  "category": "streamer",
-  "score": 2436.0,
-  "length_sec": 60.0,
-  "why": "twitch top clip, views:2436, topic:any",
-  "status": "scheduled"
- },
- {
-  "clip": 1026,
-  "hook": "DAY 10 CH #3 GTA VI [PS5 Pro]",
-  "category": "streamer",
-  "score": 2545.0,
-  "length_sec": 30.0,
-  "why": "twitch top clip, views:2545, topic:any",
-  "status": "rejected"
- },
- {
-  "clip": 1025,
-  "hook": "Stormfall33: 'speak of Jason and he APPEARS' \ud83d\ude2d",
-  "category": "streamer",
-  "score": 2602.0,
-  "length_sec": 30.0,
-  "why": "twitch top clip, views:2602, topic:any",
-  "status": "scheduled"
- },
- {
-  "clip": 1024,
-  "hook": "shes so funny man Lmao",
-  "category": "streamer",
-  "score": 2645.0,
-  "length_sec": 30.0,
-  "why": "twitch top clip, views:2645, topic:any",
-  "status": "rejected"
- },
- {
-  "clip": 1023,
-  "hook": "teleporting",
-  "category": "streamer",
-  "score": 2685.0,
-  "length_sec": 60.0,
-  "why": "twitch top clip, views:2685, topic:any",
-  "status": "rejected"
- },
- {
-  "clip": 1022,
-  "hook": "a big auuaauauughh",
-  "category": "streamer",
-  "score": 2714.0,
-  "length_sec": 28.0,
-  "why": "twitch top clip, views:2714, topic:any",
   "status": "rejected"
  }
 ]
