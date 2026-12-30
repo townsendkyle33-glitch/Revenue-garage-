@@ -219,6 +219,7 @@ declare a public.transactions; b public.transactions; k text := case when p_dist
 begin
   select * into a from public.transactions where id = p_a for update; select * into b from public.transactions where id = p_b for update;
   if a.id is null or b.id is null or a.account_id is not distinct from b.account_id or a.amount_cents <> -b.amount_cents then raise exception 'NOT_A_TRANSFER_PAIR'; end if;
+  if not p_distribution and exists (select 1 from public.accounts x where x.id in (a.account_id, b.account_id) and x.type = 'credit') then k := 'card_payment'; end if;
   update public.transactions set kind = k, transfer_pair_id = p_b where id = p_a;
   update public.transactions set kind = k, transfer_pair_id = p_a where id = p_b;
 end $$;

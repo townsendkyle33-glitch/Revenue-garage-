@@ -18,12 +18,12 @@ export function Avatar({ who, size = 36 }: { who: Person; size?: number }) {
   // eslint-disable-next-line @next/next/no-img-element
   return url ? <img src={url} alt="" width={size} height={size} className="shrink-0 rounded-full object-cover" style={{ width: size, height: size, boxShadow: `0 0 0 2px ${who.color}` }} /> : <span aria-hidden className="grid shrink-0 place-items-center rounded-full font-bold" style={{ width: size, height: size, fontSize: size * 0.4, background: `color-mix(in srgb, ${who.color} 22%, var(--card))`, color: "var(--ink)", boxShadow: `inset 0 0 0 2px ${who.color}` }}>{who.display_name.slice(0, 1).toUpperCase()}</span>;
 }
-const Dot = ({ n }: { n: number }) => (n ? <span className="absolute -right-0.5 -top-0.5 grid min-w-5 place-items-center rounded-full bg-bad-soft px-1 text-xs font-bold text-bad-ink ring-2 ring-page">{n > 9 ? "9+" : n}</span> : null);
+const Dot = ({ n }: { n: number }) => (n ? <span className="absolute -right-0.5 -top-0.5 grid min-w-5 place-items-center rounded-full bg-bad-soft px-1 text-xs font-bold text-bad-ink ring-2 ring-page" aria-hidden>{n > 9 ? "9+" : n}</span> : null);
 export function Page({ title, children, action, wide }: { title: string; children: ReactNode; action?: ReactNode; wide?: boolean }) {
   const { me, data, demo } = useApp(), unread = data.notifications.filter((n) => n.user_id === me.user_id && n.in_app && !n.read_at).length;
   useEffect(() => { document.title = `${title} · ${brand.name}`; }, [title]);
   return <div className={cx("mx-auto w-full px-4 pb-32 pt-[calc(1rem+env(safe-area-inset-top))] sm:px-6 lg:pb-12 lg:pt-8", wide ? "max-w-5xl" : "max-w-3xl", demo && "max-lg:pt-4")}>
-    <header className="mb-5 flex min-h-11 items-center justify-between gap-3"><h1 className="min-w-0 truncate text-[28px] font-bold tracking-tight">{title}</h1><div className="no-print flex shrink-0 items-center gap-2">{action}<L to="/notifications" aria-label={unread ? `Notifications, ${unread} unread` : "Notifications"} className="tap relative grid place-items-center rounded-full bg-card"><Bell className="size-5" aria-hidden /><Dot n={unread} /></L><L to="/more" aria-label="Menu" className="tap grid place-items-center rounded-full lg:hidden"><Avatar who={me} size={38} /></L></div></header>
+    <header className="mb-5 flex min-h-11 items-center justify-between gap-3"><h1 className={cx("min-w-0 truncate font-bold tracking-tight", title.length > 10 && action ? "text-2xl" : "text-[28px]")}>{title}</h1><div className="no-print flex shrink-0 items-center gap-1.5">{action}<L to="/notifications" aria-label={unread ? `Notifications, ${unread > 9 ? "9+" : unread} unread` : "Notifications"} className="tap relative grid place-items-center rounded-full bg-card"><Bell className="size-5" aria-hidden /><Dot n={unread} /></L><L to="/more" aria-label="Menu" className="tap grid place-items-center rounded-full lg:hidden"><Avatar who={me} size={38} /></L></div></header>
     <main id="main" className="space-y-4">{children}</main>
   </div>;
 }
@@ -59,7 +59,8 @@ function Celebrate() {
       const best = new Map<string, number>();
       for (const m of data.goal_milestones) if (!known.current.has(`${m.goal_id}|${m.milestone}`)) best.set(m.goal_id, Math.max(best.get(m.goal_id) ?? -1, m.milestone));
       const add = [...best].flatMap(([id, m]) => { const g = data.financial_goals.find((x) => x.id === id); return g ? [{ goal: g.name, icon: g.icon, m }] : []; });
-      if (add.length) setQ((x) => [...x, ...add]); // eslint-disable-line react-hooks/set-state-in-effect
+      // Milestones can arrive a moment apart; one contribution should celebrate only the highest.
+      if (add.length) setQ((x) => add.reduce((l, n) => (l.some((y) => y.goal === n.goal) ? l.map((y) => (y.goal === n.goal && y.m < n.m ? n : y)) : [...l, n]), x)); // eslint-disable-line react-hooks/set-state-in-effect
     }
     known.current = new Set(keys);
   }, [data.goal_milestones, data.financial_goals]);

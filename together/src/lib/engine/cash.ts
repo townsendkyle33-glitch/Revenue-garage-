@@ -19,8 +19,8 @@ export function expectedIncome(data: FinanceData, from: ISODate, to: ISODate, l:
   for (const e of data.expected_income) if ((e.status === "expected" || e.status === "pending") && e.expected_date >= from && e.expected_date <= to) out.push({ date: e.expected_date, label: e.name, amount: level(e, l) });
   return out.sort((a, b) => a.date.localeCompare(b.date));
 }
-export function nextPayday(data: FinanceData, today: ISODate): FlowItem | null {
-  return expectedIncome(data, addDays(today, 1), addDays(today, 62), "expected").find((i) => i.amount > 0) ?? null;
+export function nextPayday(data: FinanceData, today: ISODate, minDays = 1): FlowItem | null {
+  return expectedIncome(data, addDays(today, minDays), addDays(today, 62), "expected").find((i) => i.amount > 0) ?? null;
 }
 
 /** Bills plus debt minimums that no bill already covers. Bills that pay a card are dropped when card balances are reserved up front. */
@@ -128,8 +128,9 @@ export type SafeToSpend = { total: number; perDay: number; perWeek: number; days
 /** Cash you can spend now without missing a bill, a reserve or planned savings. Expected income is never included. */
 export function safeToSpend(data: FinanceData, today: ISODate, period: SafePeriod): SafeToSpend {
   const hh = data.households[0], b = balances(data);
-  const payday = nextPayday(data, today);
-  const end = period === "week" ? addDays(today, 6) : period === "two_weeks" ? addDays(today, 13) : period === "month" || !payday ? addDays(addMonths(monthStart(today), 1), -1) : addDays(payday.date, -1);
+  // Look at least a week ahead. The day before a payday, "until payday" would ignore the rent due the day after it.
+  const soon = nextPayday(data, today), payday = nextPayday(data, today, 7) ?? soon, eom = addDays(addMonths(monthStart(today), 1), -1);
+  const end = period === "week" ? addDays(today, 6) : period === "two_weeks" ? addDays(today, 13) : period === "month" || !payday ? (diffDays(today, eom) < 6 ? addDays(addMonths(monthStart(today), 2), -1) : eom) : addDays(payday.date, -1);
   const days = Math.max(1, diffDays(today, end) + 1);
   const due = sum(obligations(data, today, end).map((x) => x.amount));
   const cards = hh?.reserve_card_balances ? b.cards : 0;
@@ -154,7 +155,7 @@ export function safeToSpend(data: FinanceData, today: ISODate, period: SafePerio
       ...(otherEarmark ? [{ label: "Goal money kept in checking", amount: -otherEarmark }] : []),
       { label: "Planned savings not yet set aside", amount: -savings },
     ],
-    assumptions: ["Savings, restricted and business accounts are not counted as spendable.", "Expected and pending income is not counted until it lands.", period === "payday" && payday ? `Runs until the day before ${payday.label} is expected.` : "Runs through the last day of the period."],
+    assumptions: ["Savings, restricted and business accounts are not counted as spendable.", "Expected and pending income is not counted until it lands.", period === "payday" && payday ? `Runs until the day before ${payday.label} is expected${soon && soon.date < payday.date ? `. ${soon.label} is due sooner, but this always looks at least a week ahead` : ""}.` : "Runs through the last day of the period."],
   };
 }
 

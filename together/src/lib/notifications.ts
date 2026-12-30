@@ -20,7 +20,7 @@ export function dueNotifications(d: FinanceData, p: Preferences, now: Date): Pen
   if (morning) {
     if (d.accounts.length && clock < mins(p.daily_summary_at) + 360) {
       const v = verdicts(d, today)[0], s = safeToSpend(d, today, "payday");
-      add("daily_summary", `daily:${today}`, "Good morning", `${v?.text ?? ""} Safe to spend: ${money(s.perDay)} a day.`.trim(), "Your daily summary is ready.", "/");
+      add("daily_summary", `daily:${today}`, "Your day in money", `${v?.text ?? ""} Safe to spend: ${money(s.perDay)} a day.`.trim(), "Your daily summary is ready.", "/");
     }
     for (const o of unpaidBills(d, addDays(today, 60), today)) {
       if (o.bill.is_business) continue;

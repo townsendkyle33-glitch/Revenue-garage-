@@ -51,12 +51,12 @@ export function EntityForm<T extends TableName>({ table, row, title, fields, def
     const got = f.submit(); if (!got) return;
     setBusy(true); setErr("");
     try {
-      const v = finish(got); let r: Tables[T];
+      const v = finish(opened ? got : { ...defaults, ...got }); let r: Tables[T];
       if (opened) {
         const patch = Object.fromEntries(Object.entries(v).filter(([k, x]) => JSON.stringify(x ?? null) !== JSON.stringify((opened as Values)[k] ?? null))) as Patch<T>;
         if (Object.keys(patch).length && !(await save(table, opened, patch))) return onClose();
         r = { ...opened, ...patch };
-      } else r = await store.insert(table, { ...defaults, ...v } as Patch<T>);
+      } else r = await store.insert(table, v as Patch<T>);
       await saved?.(r);
       toast(opened ? "Saved" : "Added"); onClose();
     } catch (e) { setErr(e instanceof StoreError ? e.message : toStoreError(e).message); } finally { setBusy(false); }

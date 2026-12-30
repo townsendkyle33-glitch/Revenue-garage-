@@ -14,7 +14,7 @@ export const passwordProblem = (p: string) => (p.length < 12 ? "Use at least 12 
 function Frame({ title, lead, children, foot }: { title: string; lead?: ReactNode; children: ReactNode; foot?: ReactNode }) {
   return <main className="mx-auto flex min-h-dvh w-full max-w-md flex-col justify-center px-5 py-10"><Logo size={56} /><h1 className="mt-6 text-[32px] font-bold leading-tight tracking-tight">{title}</h1>{lead && <p className="mt-2 text-lg text-muted">{lead}</p>}<div className="mt-7">{children}</div>{foot && <div className="mt-6 text-muted">{foot}</div>}</main>;
 }
-const box = cx(field, "bg-card"), Problem = ({ text }: { text: string }) => (text ? <p role="alert" className="rounded-2xl bg-bad-soft px-4 py-3 text-sm text-bad-ink">{text}</p> : null);
+const box = cx(field, "bg-card!"), Problem = ({ text }: { text: string }) => (text ? <p role="alert" className="rounded-2xl bg-bad-soft px-4 py-3 text-sm text-bad-ink">{text}</p> : null);
 const say = (m: string) => (/invalid login/i.test(m) ? "That email and password don't match." : /expired|invalid.*token|token.*invalid|otp/i.test(m) ? "That code isn't right or has expired." : /rate limit|too many/i.test(m) ? "Too many tries. Wait a few minutes, then try again." : /fetch|network/i.test(m) ? "We couldn't reach the server. Check your connection." : "That didn't work. Try again.");
 function useSubmit() {
   const [busy, setBusy] = useState(false), [err, setErr] = useState("");

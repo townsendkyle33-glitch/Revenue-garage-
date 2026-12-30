@@ -57,4 +57,3 @@ export function startPlaidMock(port = 0) {
   }
   return new Promise((ok) => server.listen(port, "127.0.0.1", () => ok({ url: `http://127.0.0.1:${server.address().port}`, state, txn, pfc, signWebhook, close: () => server.close() })));
 }
-if (process.argv[1] === import.meta.filename) startPlaidMock(Number(process.argv[2] ?? 8555)).then((m) => console.log("MOCK Plaid on", m.url));

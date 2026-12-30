@@ -26,9 +26,9 @@ export function themeVars(t: Theme, dark: boolean): Record<string, string> {
   const solid = on === "#ffffff" ? readable(accent, ["#ffffff"], 4.5) : accent, soft = mix(card, a, dark ? 0.24 : 0.11), hero = mix(dark ? "#202024" : "#121216", a, dark ? 0.16 : 0.12);
   return {
     "--page": page, "--page-bg": t.background === "gradient" ? `linear-gradient(180deg, ${mix(page, a, dark ? 0.22 : 0.16)} 0, ${mix(page, s, dark ? 0.08 : 0.08)} 22rem, ${page} 44rem)` : page,
-    "--card": card, "--sunken": sunken, "--ink": ink, "--muted": readable(dark ? "#a2a2aa" : "#65656d", [card, page, sunken], 4.6), "--line": dark ? "#303036" : "#e4e4e0",
+    "--card": card, "--raise": dark ? "#404048" : "#ffffff", "--sunken": sunken, "--ink": ink, "--muted": readable(dark ? "#a2a2aa" : "#65656d", [card, page, sunken], 4.6), "--line": dark ? "#303036" : "#e4e4e0",
     "--accent": solid, "--on-accent": on, "--accent-ink": readable(a, [card, soft, page], 4.6), "--accent-soft": soft, "--accent-2": readable(s, [card], 2),
-    "--hero": hero, "--hero-ink": "#ffffff", "--hero-muted": readable("#a9a9b4", [hero], 4.6), "--hero-bar": readable(a, [hero], 3.4), "--hero-sunken": mix(hero, "#ffffff", 0.1),
+    "--hero": hero, "--hero-ink": "#ffffff", "--hero-muted": readable("#a9a9b4", [hero, mix(hero, "#ffffff", 0.1)], 4.6), "--hero-bar": readable(a, [hero], 3.4), "--hero-sunken": mix(hero, "#ffffff", 0.1),
     "--good": dark ? "#35c24a" : "#0f9d29", "--warn": "#f0a90e", "--bad": dark ? "#f0605f" : "#d23434",
     "--good-ink": dark ? "#62d06a" : "#006c10", "--warn-ink": dark ? "#f5c14c" : "#7d5200", "--bad-ink": dark ? "#ff9391" : "#b3201f", "--good-soft": dark ? "#17301b" : "#e4f5e6", "--warn-soft": dark ? "#362a10" : "#fdf1d5", "--bad-soft": dark ? "#3c1c1c" : "#fce6e5",
     "--grid": dark ? "#303030" : "#e7e7e7", ...Object.fromEntries((dark ? CHART.dark : CHART.light).map((c, i) => [`--c${i + 1}`, c])),

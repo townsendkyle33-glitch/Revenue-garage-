@@ -1,7 +1,7 @@
 @import "tailwindcss";
 @custom-variant dark (&:where([data-mode=dark], [data-mode=dark] *));
 @theme inline {
-  --color-page: var(--page); --color-card: var(--card); --color-sunken: var(--sunken); --color-ink: var(--ink); --color-muted: var(--muted); --color-line: var(--line);
+  --color-page: var(--page); --color-card: var(--card); --color-raise: var(--raise); --color-sunken: var(--sunken); --color-ink: var(--ink); --color-muted: var(--muted); --color-line: var(--line);
   --color-accent: var(--accent); --color-on-accent: var(--on-accent); --color-accent-ink: var(--accent-ink); --color-accent-soft: var(--accent-soft);
   --color-hero: var(--hero); --color-hero-ink: var(--hero-ink); --color-hero-muted: var(--hero-muted); --color-hero-sunken: var(--hero-sunken);
   --color-good: var(--good); --color-warn: var(--warn); --color-bad: var(--bad); --color-good-ink: var(--good-ink); --color-warn-ink: var(--warn-ink); --color-bad-ink: var(--bad-ink);
@@ -11,7 +11,7 @@
   --radius-card: 22px; --radius-field: 14px;
 }
 /* Defaults shown for the instant before a person's own theme loads. */
-:root { --page:#f5f5f3; --page-bg:#f5f5f3; --card:#fff; --sunken:#eeeeec; --ink:#17171a; --muted:#65656d; --line:#e4e4e0; --accent:#1668d9; --on-accent:#fff; --accent-ink:#1560c8; --accent-soft:#e5eefb; --hero:#12181f; --hero-ink:#fff; --hero-muted:#a9a9b4; --hero-bar:#4d90ea; --hero-sunken:#2a3037; --good:#0f9d29; --warn:#f0a90e; --bad:#d23434; --good-ink:#006c10; --warn-ink:#7d5200; --bad-ink:#b3201f; --good-soft:#e4f5e6; --warn-soft:#fdf1d5; --bad-soft:#fce6e5; --grid:#e7e7e7; color-scheme: light; }
+:root { --page:#f5f5f3; --page-bg:#f5f5f3; --card:#fff; --raise:#fff; --sunken:#eeeeec; --ink:#17171a; --muted:#65656d; --line:#e4e4e0; --accent:#1668d9; --on-accent:#fff; --accent-ink:#1560c8; --accent-soft:#e5eefb; --hero:#12181f; --hero-ink:#fff; --hero-muted:#a9a9b4; --hero-bar:#4d90ea; --hero-sunken:#2a3037; --good:#0f9d29; --warn:#f0a90e; --bad:#d23434; --good-ink:#006c10; --warn-ink:#7d5200; --bad-ink:#b3201f; --good-soft:#e4f5e6; --warn-soft:#fdf1d5; --bad-soft:#fce6e5; --grid:#e7e7e7; color-scheme: light; }
 [data-mode=dark] { color-scheme: dark; }
 @layer base {
   html { background: var(--page); -webkit-text-size-adjust: 100%; }

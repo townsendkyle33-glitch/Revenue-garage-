@@ -41,14 +41,15 @@ yarn-error.log*
 next-env.d.ts
 
 # local state
-/test-results/
+
 /playwright-report/
 /supabase/.temp/
 /supabase/.branches/
 .env*
 !.env.example
 *.tsbuildinfo
-/test-results/
+
 /playwright-report/
 /supabase/.temp/
 /supabase/.branches/
+/test-results/
