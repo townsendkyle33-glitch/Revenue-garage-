@@ -212,8 +212,9 @@ def collect_metrics(con):
             hours = (datetime.now(ZoneInfo("UTC")) - datetime.fromisoformat(sent.replace("Z", "+00:00"))).total_seconds() / 3600
         con.execute("INSERT INTO metrics(post_id,read_at,hours_after,views,reach,likes,comments,shares,saves,follows,"
                     "avg_watch_sec,raw) VALUES(?,?,?,?,?,?,?,?,?,?,?,?)",
-                    (row["id"], db.now(), hours, m.get("views"), m.get("reach"), m.get("likes"), m.get("comments"),
-                     m.get("shares"), m.get("saves"), m.get("follows"), m.get("averageTimeWatched"), json.dumps(m)))
+                    (row["id"], db.now(), hours, m.get("views", m.get("impressions")), m.get("reach"),
+                     m.get("likes", m.get("reactions")), m.get("comments"),
+                     m.get("shares", m.get("reposts")), m.get("saves"), m.get("follows"), m.get("averageTimeWatched"), json.dumps(m)))
         n += 1
     con.commit()
     db.log(con, "metrics", f"Pulled metrics for {n} post(s)")

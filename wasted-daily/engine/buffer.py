@@ -51,7 +51,7 @@ def create_post(platform, copy, video_url, due_at=None, draft=True):
     return res["post"]
 
 
-def sent_posts_with_metrics(first=50):
+def sent_posts_with_metrics(first=100):
     q = """query($o:OrganizationId!,$f:Int){posts(first:$f,input:{organizationId:$o,filter:{status:[sent]}}){
              edges{node{id channelService sentAt externalLink metricsUpdatedAt
                metrics{type value}}}}}"""
