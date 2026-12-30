@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 import { violations, watch } from "./helpers";
-const SCREENS = ["", "budget", "bills", "goals", "advisor", "transactions", "accounts", "income", "business", "runway", "net-worth", "debt", "reports", "activity", "notifications", "more", "goals/simulate", "reports/meeting", "settings", "settings/appearance", "settings/notifications", "settings/household", "settings/security", "settings/data", "settings/install", "settings/profile"];
+const SCREENS = ["", "budget", "bills", "goals", "advisor", "transactions", "accounts", "income", "business", "runway", "net-worth", "debt", "reports", "activity", "notifications", "more", "goals/simulate", "reports/meeting", "settings", "settings/appearance", "settings/notifications", "settings/household", "settings/security", "settings/data", "settings/install", "settings/profile", "welcome"];
 test.describe.configure({ mode: "parallel" });
 for (const scheme of ["light", "dark"] as const) for (const half of [0, 1]) test(`every screen is labeled as a demo, fits a phone and passes accessibility checks (${scheme}, part ${half + 1})`, async ({ page }) => {
   await page.emulateMedia({ colorScheme: scheme, reducedMotion: "reduce" }); const bad = watch(page), problems: string[] = [];

@@ -13,6 +13,11 @@ export function L({ to, children, className, ...p }: { to: string; children: Rea
   const { go, base } = useApp();
   return <a {...p} href={base + (to === "/" ? "" : to)} className={className} onClick={(e) => { if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return; e.preventDefault(); go(to); }}>{children}</a>;
 }
+/** Shown on every demo screen, so invented figures can never pass for real ones. */
+export function DemoBanner() {
+  const { demo, store, partner } = useApp(); if (!demo) return null;
+  return <div className="no-print sticky top-0 z-30 flex items-center justify-center gap-3 bg-warn-soft px-4 pb-2 pt-[calc(.5rem+env(safe-area-inset-top))] text-sm text-warn-ink"><span><b>Demo.</b> Invented people and numbers. Nothing is saved.</span><button type="button" className="min-h-9 shrink-0 rounded-full bg-card px-3 font-semibold text-ink" onClick={() => (store as unknown as { switchUser: () => void }).switchUser()}>View as {partner?.display_name}</button></div>;
+}
 export function Avatar({ who, size = 36 }: { who: Person; size?: number }) {
   const url = useFile(who.avatar_path);
   // eslint-disable-next-line @next/next/no-img-element
@@ -28,7 +33,7 @@ export function Page({ title, children, action, wide }: { title: string; childre
   </div>;
 }
 export function Shell({ children }: { children: ReactNode }) {
-  const { path, snap, demo, store, me, partner, data } = useApp(), here = (to: string) => (to === "/" ? path === "/" : path.startsWith(to));
+  const { path, snap, demo, me, data } = useApp(), here = (to: string) => (to === "/" ? path === "/" : path.startsWith(to));
   const stale = data.bank_connections.filter((c) => c.status === "needs_reauth" || c.status === "error").length;
   return <div className="lg:flex">
     <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-card focus:px-4 focus:py-3">Skip to content</a>
@@ -37,7 +42,7 @@ export function Shell({ children }: { children: ReactNode }) {
       {[...MAIN, ...MORE].map(([to, name, I], i) => <L key={to} to={to} aria-current={here(to) ? "page" : undefined} className={cx("flex min-h-11 items-center gap-3 rounded-2xl px-3 font-medium", i === MAIN.length && "mt-4", here(to) ? "bg-accent-soft font-semibold text-accent-ink" : "text-muted hover:bg-sunken")}><I className="size-5" aria-hidden />{name}</L>)}
     </nav>
     <div className="min-w-0 flex-1">
-      {demo && <div className="no-print sticky top-0 z-30 flex items-center justify-center gap-3 bg-warn-soft px-4 pb-2 pt-[calc(.5rem+env(safe-area-inset-top))] text-sm text-warn-ink"><span><b>Demo.</b> Invented people and numbers. Nothing is saved.</span><button type="button" className="min-h-9 shrink-0 rounded-full bg-card px-3 font-semibold text-ink" onClick={() => (store as unknown as { switchUser: () => void }).switchUser()}>View as {partner?.display_name}</button></div>}
+      <DemoBanner />
       {!demo && !snap.online && <div role="alert" className="no-print sticky top-0 z-30 flex items-center justify-center gap-2 bg-warn-soft px-4 pb-2 pt-[calc(.5rem+env(safe-area-inset-top))] text-sm font-medium text-warn-ink"><WifiOff className="size-4" aria-hidden />You&apos;re offline. Figures are from {snap.loadedAt ? new Date(snap.loadedAt).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) : "earlier"} and changes can&apos;t be saved.</div>}
       {!demo && snap.online && !snap.connected && snap.loadedAt && <Reconnecting />}
       {stale > 0 && path === "/" && <div className="no-print mx-auto max-w-3xl px-4 pt-4 sm:px-6"><L to="/accounts" className="flex min-h-11 items-center justify-between rounded-2xl bg-warn-soft px-4 py-2 text-sm text-warn-ink"><span>{stale === 1 ? "A bank connection needs" : `${stale} bank connections need`} attention, so some balances are out of date.</span><b>Fix</b></L></div>}

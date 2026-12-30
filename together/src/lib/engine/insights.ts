@@ -134,7 +134,7 @@ export function affordability(data: FinanceData, today: ISODate, cost: number) {
   const after = runway(shifted, today, { mode: "lifestyle" });
   const reserve = data.households[0]?.emergency_reserve_cents ?? 0;
   const verdict = cost <= sts.total ? "yes" : b.liquid - b.cards - cost >= reserve + sum(unpaidBills(data, addDays(today, 30), today).map((o) => o.amount)) ? "from_savings" : "no";
-  return { verdict: verdict as "yes" | "from_savings" | "no", cost, safeTotal: sts.total, liquid: b.liquid, reserve, runwayBefore: before.days, runwayAfter: after.days, monthsToSave: (() => { const m = monthlySeries(data, today, 4).slice(0, 3); const avg = Math.floor(sum(m.map((x) => x.net)) / 3); return avg > 0 ? Math.ceil(cost / avg) : null; })() };
+  return { verdict: verdict as "yes" | "from_savings" | "no", cost, safeTotal: sts.total, safeUntil: sts.end, liquid: b.liquid, reserve, runwayBefore: before.days, runwayAfter: after.days, monthsToSave: (() => { const m = monthlySeries(data, today, 4).slice(0, 3); const avg = Math.floor(sum(m.map((x) => x.net)) / 3); return avg > 0 ? Math.ceil(cost / avg) : null; })() };
 }
 export const recentIncome = (data: FinanceData, today: ISODate) => scopedTransactions(data, HOUSEHOLD).filter((t) => isIncome(t) && t.date >= addDays(today, -60)).sort((a, b) => b.date.localeCompare(a.date));
 export { goalView, mulDiv };

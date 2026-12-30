@@ -22,7 +22,7 @@ export default function Onboarding() {
   const to = (n: number) => { setStep(n); window.scrollTo(0, 0); if (n > prefs.onboarding_step) void save("user_preferences", prefs, { onboarding_step: n }); };
   const finish = async () => { if (await save("user_preferences", prefs, { onboarding_step: STEPS.length, onboarding_completed_at: new Date().toISOString() })) go("/"); };
   const next = async () => { if (step === 0 && name.trim() && name.trim() !== h.name && !(await save("households", h, { name: name.trim() }))) return; if (step === STEPS.length - 1) return finish(); to(step + 1); };
-  const count = (n: number, one: string, many = one + "s") => `${n || "No"} ${n === 1 ? one : many}`, budgeted = data.budgets.filter((b) => b.amount_cents > 0).length;
+  const count = (n: number, one: string, many = one + "s") => `${n || "No"} ${n === 1 ? one : many}`, period = data.budget_periods.find((p) => p.month === monthStart(today))?.id, budgeted = data.budgets.filter((b) => b.period_id === period && b.amount_cents > 0).length;
   const body: ReactNode[] = [
     <Card key={0}><Field label="Household name">{(p) => <input {...p} className={field} maxLength={80} value={name} onChange={(e) => setName(e.target.value)} />}</Field><div className="mt-5 flex -space-x-2">{people.map((p) => <Avatar key={p.user_id} who={p} size={52} />)}</div></Card>,
     <Card key={1}>{partner ? <Notice tone="good">{partner.display_name} has joined.</Notice> : <Invite />}</Card>,

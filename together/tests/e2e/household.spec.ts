@@ -1,4 +1,6 @@
+import { createHmac } from "node:crypto";
 import { expect, test, type BrowserContext, type Page } from "@playwright/test";
+import { createClient } from "@supabase/supabase-js";
 import { startOneSignalMock } from "../mocks/onesignal.mjs";
 import { startPlaidMock } from "../mocks/plaid.mjs";
 import { accessible, admin, env, resetDatabase, sheet, signIn, stubVendors, watch } from "./helpers";
@@ -7,6 +9,8 @@ import { accessible, admin, env, resetDatabase, sheet, signIn, stubVendors, watc
 test.describe.configure({ mode: "serial" });
 const A = { name: "Alex", email: "alex@example.test", pw: "correct-horse-9-battery" }, B = { name: "Sam", email: "sam@example.test", pw: "another-horse-7-battery" };
 let ca: BrowserContext, cb: BrowserContext, a: Page, b: Page, errA: string[], errB: string[], invite = "", plaid: Awaited<ReturnType<typeof startPlaidMock>>, push: Awaited<ReturnType<typeof startOneSignalMock>>;
+/** What an authenticator app would show for this key. */
+const totp = (secret: string, at = Date.now()) => { const bits = [...secret.replace(/=+$/, "")].map((c) => "ABCDEFGHIJKLMNOPQRSTUVWXYZ234567".indexOf(c).toString(2).padStart(5, "0")).join(""), key = Buffer.from(bits.match(/.{8}/g)!.map((x) => parseInt(x, 2))), t = Buffer.alloc(8); t.writeBigUInt64BE(BigInt(Math.floor(at / 30000))); const h = createHmac("sha1", key).update(t).digest(), o = h[19] & 15; return String((h.readUInt32BE(o) & 0x7fffffff) % 1e6).padStart(6, "0"); };
 const later = (n: number) => new Date(Date.now() + n * 86400000).toLocaleDateString("en-CA", { timeZone: "America/New_York" });
 const tick = (p: Page) => p.request.post("/api/cron/tick", { headers: { authorization: `Bearer ${env.CRON_SECRET}` } });
 const cheer = async (p: Page, t: string) => { await expect(p.getByRole("heading", { name: t })).toBeVisible(); await p.getByRole("button", { name: "Keep going" }).click(); await expect(p.locator("dialog[open]")).toHaveCount(0); };
@@ -139,6 +143,25 @@ test("signing in with an emailed code works", async () => {
   let code = ""; await expect.poll(async () => { const l = await (await a.request.get(`http://127.0.0.1:54324/api/v1/search?query=${encodeURIComponent(`to:"${A.email}"`)}`)).json(); if (!l.messages?.length) return ""; const m = await (await a.request.get(`http://127.0.0.1:54324/api/v1/message/${l.messages[0].ID}`)).json(); return (code = /\b\d{6}\b/.exec(m.Text)?.[0] ?? ""); }).toMatch(/^\d{6}$/);
   await a.getByLabel("6-digit code").fill(code); await a.getByRole("button", { name: "Continue" }).click(); await a.waitForURL("**/app**"); await expect(a.getByRole("heading", { name: /Alex/ })).toBeVisible();
 });
+test("two-step sign-in protects the data itself, not just the screen", async () => {
+  await b.goto("/app/settings/security"); await b.getByRole("button", { name: "Set up" }).click(); const secret = await sheet(b).locator("code").innerText(); await accessible(b, "two-step setup");
+  await sheet(b).getByRole("textbox").fill(totp(secret)); await sheet(b).getByRole("button", { name: "Turn on" }).click(); await expect(b.getByText("On", { exact: true })).toBeVisible();
+  await b.goto("/app/settings"); await b.getByRole("button", { name: "Sign out" }).click(); await b.waitForURL("**/login**");
+  await b.getByLabel("Email").fill(B.email); await b.getByLabel("Password").fill(B.pw); await b.getByRole("button", { name: "Sign in", exact: true }).click(); await expect(b.getByRole("heading", { name: "Two-step sign-in" })).toBeVisible();
+  const db = createClient(env.NEXT_PUBLIC_SUPABASE_URL, env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY, { auth: { persistSession: false } }); await db.auth.signInWithPassword({ email: B.email, password: B.pw }); expect((await db.from("accounts").select("id")).data).toEqual([]); // password alone
+  await b.getByLabel("6-digit code").fill(totp(secret, Date.now() + 30000)); await b.getByRole("button", { name: "Continue" }).click(); await b.waitForURL("**/app**"); await expect(b.getByRole("heading", { name: /Sam/ })).toBeVisible();
+});
+test("disconnecting a bank revokes it and can erase what it brought in", async () => {
+  await b.goto("/app/accounts"); await expect(b.getByText("Mock Bank").first()).toBeVisible(); await expect(b.getByRole("button", { name: "Disconnect" })).toHaveCount(0); // only the person who connected it can
+  await a.goto("/app/accounts"); await a.getByRole("button", { name: "Disconnect" }).click(); await sheet(a).getByText("Also delete its accounts").click(); await sheet(a).getByRole("button", { name: "Disconnect and delete" }).click(); await expect(a.locator("dialog[open]")).toHaveCount(0);
+  expect([...plaid.state.items.values()].every((i: { removed: boolean }) => i.removed)).toBe(true); expect((await admin.from("bank_connection_secrets").select("connection_id")).data).toEqual([]); expect((await admin.from("transactions").select("id").eq("source", "plaid")).data).toEqual([]); await expect(b.getByText(/Plaid Checking/)).toHaveCount(0);
+});
 test("no screen logged an error along the way", async () => { // 401 and 403 lines come from the sign-in checks above
   const real = [...errA, ...errB].filter((e) => !/status of 40\d/.test(e)); expect(real).toEqual([]);
+});
+test("deleting the household needs the password and leaves nothing behind", async () => {
+  await a.goto("/app/settings/data"); await a.getByRole("button", { name: "Delete everything" }).click(); await sheet(a).getByLabel(/to confirm/).fill("Test home"); await sheet(a).getByLabel("Your password").fill("not-my-password-1"); await sheet(a).getByRole("button", { name: "Delete permanently" }).click(); await expect(sheet(a).getByRole("alert").or(sheet(a).getByText(/password/i).last())).toBeVisible();
+  expect((await admin.from("households").select("id")).data).toHaveLength(1);
+  await sheet(a).getByLabel("Your password").fill(A.pw); await sheet(a).getByRole("button", { name: "Delete permanently" }).click(); await a.waitForURL("**/login**");
+  for (const t of ["households", "transactions", "financial_goals", "audit_logs", "profiles"]) expect((await admin.from(t).select("*")).data, t).toEqual([]); expect((await admin.auth.admin.listUsers()).data.users).toEqual([]);
 });

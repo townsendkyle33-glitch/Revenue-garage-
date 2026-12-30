@@ -1,4 +1,4 @@
-import { fmtDayYear, monthStart } from "../dates";
+import { fmtDay, fmtDayYear, monthStart } from "../dates";
 import * as E from "../engine";
 import { money, parseMoney, sum } from "../money";
 import { afford, bills, budgets, compareMonths, goals, overview, periodRange, runwayFact, spending, subscriptions, type Ctx, type Period, type Source } from "./facts";
@@ -35,8 +35,8 @@ export function answer(q: string, c: Ctx): Reply {
     const cost = amountIn(q);
     if (!cost) return { text: "Tell me the amount, for example \"Can we afford a $2,000 vacation?\"", sources: [] };
     const a = E.affordability(data, today, cost);
-    const head = a.verdict === "yes" ? `Yes. ${money(cost)} fits within the ${money(a.safeTotal)} that's safe to spend this month.` : a.verdict === "from_savings" ? `Only by using savings. ${money(a.safeTotal)} is safe to spend this month, so the other ${money(cost - a.safeTotal)} would come out of savings. Your emergency reserve and the next 30 days of bills would still be covered.` : `Not comfortably. ${money(a.safeTotal)} is safe to spend this month, and covering ${money(cost)} would cut into your reserve or upcoming bills.`;
-    return { text: `${head}\n\nRunway without income would go from ${a.runwayBefore} to ${a.runwayAfter} days.${a.verdict !== "yes" && a.monthsToSave ? ` At your recent pace you could save it in about ${a.monthsToSave} month${a.monthsToSave > 1 ? "s" : ""}.` : ""}`, sources: [afford(c, cost).source] };
+    const head = a.verdict === "yes" ? `Yes. ${money(cost)} fits within the ${money(a.safeTotal)} that's safe to spend through ${fmtDay(a.safeUntil)}.` : a.verdict === "from_savings" ? `Only by using savings. ${money(a.safeTotal)} is safe to spend through ${fmtDay(a.safeUntil)}, so the other ${money(cost - a.safeTotal)} would come out of savings. Your emergency reserve and the next 30 days of bills would still be covered.` : `Not comfortably. ${money(a.safeTotal)} is safe to spend through ${fmtDay(a.safeUntil)}, and covering ${money(cost)} would cut into your reserve or upcoming bills.`;
+    return { text: `${head}\n\n${a.runwayBefore === a.runwayAfter ? `Runway without income would still be ${a.runwayBefore} days, because a large bill due then ends it either way.` : `Runway without income would go from ${a.runwayBefore} to ${a.runwayAfter} days.`}${a.verdict !== "yes" && a.monthsToSave ? ` At your recent pace you could save it in about ${a.monthsToSave} month${a.monthsToSave > 1 ? "s" : ""}.` : ""}`, sources: [afford(c, cost).source] };
   }
   if (/increase|went up|higher|compare|more than last/i.test(q)) {
     const f = compareMonths(c).data as { basis: string; rows: { category: string; this_month: string; last_month: string; change: string; increased: boolean }[] }, up = f.rows.filter((r) => r.increased).slice(0, 5);

@@ -9,7 +9,7 @@ import type { Store } from "@/lib/store/types";
 import { AppProvider, useApp, type Services } from "./app-context";
 import { MfaForm } from "./auth";
 import { Logo } from "./logo";
-import { Page, Shell } from "./shell";
+import { DemoBanner, Page, Shell } from "./shell";
 import { ThemePainter } from "./theme";
 import { Button, Card, Empty, Skeleton } from "./ui";
 
@@ -26,7 +26,7 @@ const Onboarding = screen(() => import("@/screens/onboarding"));
 function Routes() {
   const { path, prefs, go, demo } = useApp(), key = path.split("/")[1] ?? "", S = SCREENS[key];
   const first = !demo && !prefs.onboarding_completed_at;
-  if (path === "/welcome" || (first && path === "/")) return <><ThemePainter theme={prefs.theme} remember={!demo} /><Onboarding /></>;
+  if (path === "/welcome" || (first && path === "/")) return <><ThemePainter theme={prefs.theme} remember={!demo} /><DemoBanner /><Onboarding /></>;
   return <><ThemePainter theme={prefs.theme} remember={!demo} /><Shell>{S ? <S key={key} /> : <Page title="Not found"><Empty title="There's nothing at this address" action={<Button onClick={() => go("/")}>Go home</Button>} /></Page>}</Shell></>;
 }
 const Center = ({ children }: { children: React.ReactNode }) => <main className="mx-auto flex min-h-dvh max-w-md flex-col justify-center gap-6 px-5 py-10"><div className="flex justify-center"><Logo size={52} /></div><Card className="p-6">{children}</Card></main>;
