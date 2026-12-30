@@ -87,7 +87,7 @@ export function BillForm({ bill, onClose, subscription, defaults, saved }: { bil
 }
 const SUB: Record<Subscription["status"], ["good" | "info" | "warn", string]> = { active: ["good", "Active"], paused: ["info", "Paused"], canceled: ["info", "Canceled"], review: ["warn", "Under review"] };
 function Subscriptions() {
-  const { data, today, run, store, save } = useApp(), [open, setOpen] = useState<string | null>(null), [track, setTrack] = useState<E.Detected | null>(null), [edit, setEdit] = useState<Bill | null>(null), [skip, setSkip] = useState<string[]>([]);
+  const { data, today, run, save } = useApp(), [open, setOpen] = useState<string | null>(null), [track, setTrack] = useState<E.Detected | null>(null), [edit, setEdit] = useState<Bill | null>(null), [skip, setSkip] = useState<string[]>([]);
   const found = useCalc((d, t) => E.detectSubscriptions(d, t)).filter((f) => !skip.includes(f.key)), rows = data.subscriptions.flatMap((s) => { const b = data.bills.find((x) => x.id === s.bill_id); return b ? [{ s, b, m: E.monthlyCents(b.amount_cents, b), y: E.annualCents(b.amount_cents, b) }] : []; }).sort((a, b) => b.y - a.y), on = rows.filter((r) => r.s.status === "active" || r.s.status === "review"), cur = rows.find((r) => r.s.id === open);
   const set = (r: (typeof rows)[0], status: Subscription["status"]) => run(async () => { const live = status === "active" || status === "review"; if (await save("subscriptions", r.s, { status, canceled_at: status === "canceled" ? today : null }) && r.b.active !== live) await save("bills", r.b, { active: live }); }, `${r.b.name}: ${SUB[status][1].toLowerCase()}`);
   return <>

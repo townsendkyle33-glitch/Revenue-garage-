@@ -263,7 +263,7 @@
       "secure_password_change": false,
       // If enabled, users will need to provide their current password to change their password, unless
       // they signed in with a one-time password, magic link, or recovery link.
-      // "require_current_password": true,
+      "require_current_password": true,
       // Controls the minimum amount of time that must pass before sending another signup confirmation or password reset email.
       "max_frequency": "1s",
       // Number of characters used in the email OTP.
@@ -281,6 +281,12 @@
       //   "admin_email": "admin@email.com",
       //   "sender_name": "Admin"
       // },
+
+      // Codes instead of links, so sign-in works inside the installed iPhone app. Copy these into a hosted project's email templates.
+      "template": {
+        "magic_link": { "subject": "Your sign-in code", "content_path": "./supabase/templates/code.html" },
+        "recovery": { "subject": "Your password reset code", "content_path": "./supabase/templates/code.html" }
+      },
 
       // Uncomment to customize email template
       // "template": {

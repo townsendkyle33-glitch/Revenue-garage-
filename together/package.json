@@ -1,12 +1,19 @@
 {
   "name": "together",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run tests/unit",
+    "test:integration": "vitest run tests/integration",
+    "test:e2e": "playwright test",
+    "icons": "node scripts/make-icons.mjs",
+    "db:start": "supabase start -x studio,imgproxy,edge-runtime,logflare,vector,postgres-meta,supavisor",
+    "db:stop": "supabase stop"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.25.0",
@@ -35,5 +42,8 @@
     "tailwindcss": "4.3.3",
     "typescript": "^5.9.3",
     "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=22"
   }
 }
