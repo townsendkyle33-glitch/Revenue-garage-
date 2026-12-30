@@ -3,8 +3,8 @@ import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { admin, anon, couple, ok, sha, stranger, type Person } from "./helpers";
 import { TABLES } from "@/lib/types";
 
-let a: Person, b: Person, x: Person, hid: string, xhid: string, token: string;
-beforeAll(async () => { ({ a, b, household: hid, token } = await couple()); ({ x, household: xhid } = await stranger()); });
+let a: Person, b: Person, x: Person, hid: string, token: string;
+beforeAll(async () => { ({ a, b, household: hid, token } = await couple()); ({ x } = await stranger()); });
 afterAll(async () => { await admin.from("households").delete().neq("name", ""); });
 const one = (db: Person["db"], t: string, row: object) => ok(db.from(t).insert(row).select().single());
 
@@ -176,4 +176,3 @@ describe("two-step verification", () => {
     expect((await fresh.from("financial_goals").insert({ name: "n", target_cents: 1 })).error).toBeTruthy();
   });
 });
-void xhid;

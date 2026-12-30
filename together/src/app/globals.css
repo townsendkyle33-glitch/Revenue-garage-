@@ -1,26 +1,50 @@
 @import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
+@custom-variant dark (&:where([data-mode=dark], [data-mode=dark] *));
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-page: var(--page); --color-card: var(--card); --color-sunken: var(--sunken); --color-ink: var(--ink); --color-muted: var(--muted); --color-line: var(--line);
+  --color-accent: var(--accent); --color-on-accent: var(--on-accent); --color-accent-ink: var(--accent-ink); --color-accent-soft: var(--accent-soft);
+  --color-hero: var(--hero); --color-hero-ink: var(--hero-ink); --color-hero-muted: var(--hero-muted); --color-hero-sunken: var(--hero-sunken);
+  --color-good: var(--good); --color-warn: var(--warn); --color-bad: var(--bad); --color-good-ink: var(--good-ink); --color-warn-ink: var(--warn-ink); --color-bad-ink: var(--bad-ink);
+  --color-good-soft: var(--good-soft); --color-warn-soft: var(--warn-soft); --color-bad-soft: var(--bad-soft);
+  --font-sans: ui-sans-serif, -apple-system, "SF Pro Text", "Segoe UI", Inter, Roboto, "Helvetica Neue", sans-serif;
+  --font-figure: ui-rounded, "SF Pro Rounded", -apple-system, "Segoe UI", Inter, Roboto, sans-serif;
+  --radius-card: 22px; --radius-field: 14px;
 }
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* Defaults shown for the instant before a person's own theme loads. */
+:root { --page:#f5f5f3; --page-bg:#f5f5f3; --card:#fff; --sunken:#eeeeec; --ink:#17171a; --muted:#65656d; --line:#e4e4e0; --accent:#1668d9; --on-accent:#fff; --accent-ink:#1560c8; --accent-soft:#e5eefb; --hero:#12181f; --hero-ink:#fff; --hero-muted:#a9a9b4; --hero-bar:#4d90ea; --hero-sunken:#2a3037; --good:#0f9d29; --warn:#f0a90e; --bad:#d23434; --good-ink:#006c10; --warn-ink:#7d5200; --bad-ink:#b3201f; --good-soft:#e4f5e6; --warn-soft:#fdf1d5; --bad-soft:#fce6e5; --grid:#e7e7e7; color-scheme: light; }
+[data-mode=dark] { color-scheme: dark; }
+@layer base {
+  html { background: var(--page); -webkit-text-size-adjust: 100%; }
+  body { background: var(--page-bg) no-repeat; color: var(--ink); font-family: var(--font-sans); min-height: 100dvh; -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent; overscroll-behavior-y: none; }
+  button, a, [role=button], label { touch-action: manipulation; }
+  button:not(:disabled), select { cursor: pointer; }
+  :focus-visible { outline: 2.5px solid var(--accent-ink); outline-offset: 2px; }
+  h1, h2, h3 { text-wrap: balance; }
+  /* 16px or larger stops iOS zooming into a field. */
+  input, select, textarea { font-size: 16px; }
+  input[type=date], input[type=time] { min-height: 1.5em; -webkit-appearance: none; appearance: none; }
+  input[type=date]::-webkit-date-and-time-value { text-align: left; }
 }
+@utility fig { font-family: var(--font-figure); font-variant-numeric: tabular-nums; font-weight: 700; letter-spacing: -0.025em; }
+@utility num { font-variant-numeric: tabular-nums; }
+@utility tap { min-height: 44px; min-width: 44px; }
+@utility no-bar { scrollbar-width: none; &::-webkit-scrollbar { display: none; } }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+dialog.sheet { margin: auto auto 0; width: 100%; max-width: 100%; max-height: 92dvh; background: var(--card); color: var(--ink); border-radius: 26px 26px 0 0; padding: 0; overflow: hidden; }
+dialog.sheet[open] { display: flex; flex-direction: column; animation: rise .28s cubic-bezier(.2,.9,.3,1); }
+dialog.sheet::backdrop { background: rgb(0 0 0 / .45); animation: fade .2s; }
+@media (min-width: 640px) { dialog.sheet { margin: auto; max-width: 33rem; border-radius: 26px; max-height: 86dvh; } dialog.sheet[open] { animation: pop .2s ease-out; } }
+@keyframes rise { from { transform: translateY(100%); } }
+@keyframes pop { from { transform: scale(.96); opacity: 0; } }
+@keyframes fade { from { opacity: 0; } }
+@keyframes shimmer { 50% { opacity: .45; } }
+@keyframes fall { to { transform: translate3d(var(--dx), 105dvh, 0) rotate(var(--r)); } }
+.confetti { position: absolute; top: -20px; width: 9px; height: 15px; border-radius: 3px; animation: fall var(--t) cubic-bezier(.3,.2,.7,1) var(--d) forwards; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } .confetti { display: none; } }
+@media print {
+  .no-print { display: none !important; }
+  body, html { background: #fff !important; }
+  .card { break-inside: avoid; border: 1px solid #ddd; box-shadow: none !important; }
+  .print-plain { background: #fff !important; color: #111 !important; border: 1px solid #ddd; }
+  .print-plain * { color: #111 !important; }
 }

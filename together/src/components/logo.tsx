@@ -1,0 +1,3 @@
+import { brand } from "@/config";
+/** Two circles, one overlap. Colours come from src/config.ts. */
+export const Logo = ({ size = 32, name = false }: { size?: number; name?: boolean }) => <span className="inline-flex items-center gap-2.5"><svg width={size} height={size} viewBox="0 0 48 48" role="img" aria-label={brand.name}><rect width="48" height="48" rx="12" fill={brand.colors.background} /><circle cx="19" cy="24" r="10.5" fill={brand.colors.left} /><circle cx="29" cy="24" r="10.5" fill={brand.colors.right} /><path d="M24 14.77a10.5 10.5 0 0 1 0 18.46 10.5 10.5 0 0 1 0-18.46Z" fill="#fff" /></svg>{name && <span className="text-xl font-bold tracking-tight">{brand.name}</span>}</span>;
