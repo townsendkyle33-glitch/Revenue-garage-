@@ -42,4 +42,5 @@ Plaid and OneSignal were replaced by small local servers in `tests/mocks`, writt
 - A card payment between linked accounts was labeled as a plain transfer. Totals were right.
 - The onboarding summary counted three months of budgets as one.
 - The guided setup didn't carry the demo label.
+- Budget cards ran a few pixels past the margin on a phone.
 - The first backup instructions couldn't be restored.

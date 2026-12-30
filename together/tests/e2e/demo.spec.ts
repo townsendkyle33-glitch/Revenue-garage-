@@ -7,6 +7,9 @@ for (const scheme of ["light", "dark"] as const) for (const half of [0, 1]) test
   for (const s of SCREENS.filter((_, i) => i % 2 === half)) {
     await page.goto(`/demo/${s}`); await expect(page.locator("h1").first()).toBeVisible(); await expect(page.getByText("Nothing is saved")).toBeVisible(); await page.waitForTimeout(250);
     if (await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)) problems.push(`${s}: scrolls sideways`);
+    // Cards must also stop at the page margin, even when they are too narrow to make the page scroll.
+    const wide = await page.evaluate(() => [...document.querySelectorAll("main .card")].filter((e) => e.getBoundingClientRect().right > innerWidth - 12).map((e) => e.textContent!.slice(0, 40)));
+    if (wide.length) problems.push(`${s}: past the margin: ${wide.join(" | ")}`);
     problems.push(...(await violations(page, s || "home")));
   }
   expect([...problems, ...bad]).toEqual([]);
